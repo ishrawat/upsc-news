@@ -1320,6 +1320,8 @@ def parse_feed(raw, src, today_str, now_ts):
             g = child_text(it, ("guid",))
             if g.startswith("http"):
                 link = g
+        if "news.google.com/" in link:
+            title = re.sub(r"\s+[-\u2013\u2014|]\s+(The Indian Express|Ministry of External Affairs|MEA)\s*$", "", title).strip()
         desc = child_text(it, ("description", "encoded", "summary", "content"))
         pub = parse_date(child_text(it, ("pubdate", "published", "updated", "date")))
         ts = int(pub.timestamp()) if pub else now_ts
@@ -1330,22 +1332,37 @@ def parse_feed(raw, src, today_str, now_ts):
 
 
 def fetch_rss_source(src, cfg, now_ts, today_str):
-    errors, items, ok_feeds, tried = [], [], 0, 0
+    """Read feeds. If every main feed fails, try fallback_feeds (e.g. a Google News site feed)."""
+    errors, items, ok_feeds, tried, used_fallback = [], [], 0, 0, False
     timeout = int(cfg.get("timeout", 30))
     attempts = int(cfg.get("attempts", 3))
-    feeds = src.get("feeds") or ([src["url"]] if src.get("url") else [])
-    for url in feeds:
-        tried += 1
-        try:
-            raw = http_get(url, timeout=timeout, attempts=attempts)
-            got = parse_feed(raw, src, today_str, now_ts)
-            if not got:
-                raise ValueError("feed had no usable items")
-            ok_feeds += 1
-            items.extend(got)
-        except Exception as e:  # noqa
-            errors.append(short_err(e) + " [" + feed_label(url) + "]")
-    note = f"{ok_feeds}/{tried} feeds OK" if tried > 1 else ""
+    primary = src.get("feeds") or ([src["url"]] if src.get("url") else [])
+    fallbacks = src.get("fallback_feeds") or []
+    for stage, feeds in (("primary", primary), ("fallback", fallbacks)):
+        if not feeds:
+            continue
+        stage_ok = 0
+        for url in feeds:
+            tried += 1
+            try:
+                raw = http_get(url, timeout=timeout, attempts=attempts)
+                got = parse_feed(raw, src, today_str, now_ts)
+                if not got:
+                    raise ValueError("feed had no usable items")
+                ok_feeds += 1
+                stage_ok += 1
+                items.extend(got)
+            except Exception as e:  # noqa
+                errors.append(short_err(e) + " [" + feed_label(url) + "]")
+        if stage_ok > 0:
+            used_fallback = stage == "fallback"
+            break
+    if used_fallback:
+        note = f"{ok_feeds}/{tried} fallback feed(s) OK - main feed blocked"
+    elif tried > 1:
+        note = f"{ok_feeds}/{tried} feeds OK"
+    else:
+        note = ""
     return {"ok": ok_feeds > 0, "items": items, "errors": errors, "note": note}
 
 
@@ -1483,6 +1500,12 @@ def run_source(src, cfg, now_ts, today_str):
             res = {"ok": False, "items": [], "errors": ["unknown source type: " + typ], "note": ""}
     except Exception as e:  # noqa
         res = {"ok": False, "items": [], "errors": [short_err(e)], "note": ""}
+    if not res.get("ok") and src.get("fallback_feeds"):
+        fb = fetch_rss_source({"id": src.get("id"), "name": src.get("name"), "kind": src.get("kind"),
+                               "feeds": [], "fallback_feeds": src.get("fallback_feeds")}, cfg, now_ts, today_str)
+        if fb.get("ok"):
+            fb["errors"] = (res.get("errors") or []) + (fb.get("errors") or [])
+            res = fb
     res["ms"] = int((time.time() - t0) * 1000)
     return res
 
@@ -1519,15 +1542,23 @@ def load_wire_days():
     return days
 
 
+def norm_title(s):
+    return re.sub(r"[^a-z0-9]+", " ", html.unescape(s or "").lower()).strip()
+
+
 def add_wire_items(wire_days, day_str, items):
-    """Add items never stored before to today's wire file. Returns the new items."""
+    """Add items never stored before to today's wire file. Returns the new items.
+    Same-source items with the same title count as one item (fallback feeds may repeat them)."""
     seen = {it["i"] for lst in wire_days.values() for it in lst}
+    seen_titles = {(it.get("sid"), norm_title(it.get("t"))) for lst in wire_days.values() for it in lst}
     existing = wire_days.get(day_str) or []
     added = []
     for it in items:
-        if not it.get("i") or it["i"] in seen:
+        key = (it.get("sid"), norm_title(it.get("t")))
+        if not it.get("i") or it["i"] in seen or key in seen_titles:
             continue
         seen.add(it["i"])
+        seen_titles.add(key)
         it["d"] = day_str
         added.append(it)
     if added:

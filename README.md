@@ -103,6 +103,7 @@ Edit `sources.json`:
 
 - **Turn a source off/on:** set `"enabled": false` or `true` on its entry. Off sources show as `OFF` in the sync panel.
 - **Add an RSS source:** copy an RSS entry and change `id`, `name`, `kind` (`news`, `official`, `prep` or `analysis`) and `feeds` (list of feed URLs). Put it anywhere in `sources`; order sets the row order in the sync panel.
+- **Fallback feed:** some sites block cloud servers (GitHub Actions IPs) with HTTP 403. Indian Express and MEA have a `fallback_feeds` entry: a Google News RSS search for that site. The build uses it only when the main feeds fail, and the sync panel shows `PARTIAL` with the reason. Add `fallback_feeds` to any source if its main feeds fail in the cloud.
 - **Add another site without RSS:** add a parser in `build.py` (see `fetch_mea_source`, `fetch_isro_source`, `fetch_prs_source`) and a new `type` value.
 - **PIB retry and timeout:** edit `pib.timeout` (seconds), `pib.attempts` and `pib.enrich_limit` (max release pages read for publish times per run).
 - **LLM settings:** edit `llm.model`, `llm.base_url`, `llm.max_items_per_call`, `llm.max_calls_per_run`, `llm.timeout`.

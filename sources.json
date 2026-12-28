@@ -56,6 +56,9 @@
         "https://indianexpress.com/section/economy/feed/",
         "https://indianexpress.com/section/science/feed/",
         "https://indianexpress.com/section/upsc-current-affairs/feed/"
+      ],
+      "fallback_feeds": [
+        "https://news.google.com/rss/search?q=site:indianexpress.com+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
       ]
     },
     {
@@ -123,7 +126,10 @@
       "type": "mea",
       "enabled": true,
       "url": "https://www.mea.gov.in/FrontEnd/FetchPublicationListingData",
-      "page_size": 30
+      "page_size": 30,
+      "fallback_feeds": [
+        "https://news.google.com/rss/search?q=site:mea.gov.in+when:7d&hl=en-IN&gl=IN&ceid=IN:en"
+      ]
     },
     {
       "id": "isro",
