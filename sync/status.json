@@ -1,9 +1,9 @@
 {
-"updated_ist": "28 Dec 2026, 6:55 PM IST",
-"updated_iso": "2026-12-28T18:55:00+05:30",
+"updated_ist": "28 Dec 2026, 7:01 PM IST",
+"updated_iso": "2026-12-28T19:01:40+05:30",
 "day": "2026-12-28",
-"overall": "ok",
-"sources_ok": 14,
+"overall": "warn",
+"sources_ok": 12,
 "sources_total": 14,
 "sources": [
 {
@@ -12,11 +12,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 65,
-"new": 4,
+"new": 0,
 "errors": [],
-"note": "65 releases (5 without publish time)",
-"ms": 86162,
-"last_ok_ist": "28 Dec 2026, 6:55 PM IST",
+"note": "65 releases",
+"ms": 12450,
+"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
 "kind": "official"
 },
 {
@@ -25,23 +25,28 @@
 "state": "OK",
 "ok": true,
 "fetched": 235,
-"new": 7,
+"new": 3,
 "errors": [],
 "note": "4/4 feeds OK",
-"ms": 12654,
-"last_ok_ist": "28 Dec 2026, 6:55 PM IST",
+"ms": 272,
+"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
 "kind": "news"
 },
 {
 "id": "indian-express",
 "name": "Indian Express",
-"state": "OK",
-"ok": true,
-"fetched": 1200,
+"state": "FAILED",
+"ok": false,
+"fetched": 0,
 "new": 0,
-"errors": [],
-"note": "6/6 feeds OK",
-"ms": 24464,
+"errors": [
+"HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]",
+"HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]",
+"HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]",
+"HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]"
+],
+"note": "0/6 feeds OK",
+"ms": 27461,
 "last_ok_ist": "28 Dec 2026, 6:55 PM IST",
 "kind": "news"
 },
@@ -54,8 +59,8 @@
 "new": 0,
 "errors": [],
 "note": "20 articles",
-"ms": 1271,
-"last_ok_ist": "28 Dec 2026, 6:55 PM IST",
+"ms": 1411,
+"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
 "kind": "analysis"
 },
 {
@@ -67,8 +72,8 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 2610,
-"last_ok_ist": "28 Dec 2026, 6:55 PM IST",
+"ms": 191,
+"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
 "kind": "news"
 },
 {
@@ -80,8 +85,8 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 3022,
-"last_ok_ist": "28 Dec 2026, 6:55 PM IST",
+"ms": 98,
+"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
 "kind": "news"
 },
 {
@@ -93,8 +98,8 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 2339,
-"last_ok_ist": "28 Dec 2026, 6:55 PM IST",
+"ms": 88,
+"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
 "kind": "news"
 },
 {
@@ -106,8 +111,8 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 2647,
-"last_ok_ist": "28 Dec 2026, 6:55 PM IST",
+"ms": 52,
+"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
 "kind": "news"
 },
 {
@@ -119,20 +124,22 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 5284,
-"last_ok_ist": "28 Dec 2026, 6:55 PM IST",
+"ms": 44,
+"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
 "kind": "official"
 },
 {
 "id": "mea",
 "name": "MEA",
-"state": "OK",
-"ok": true,
-"fetched": 30,
-"new": 1,
-"errors": [],
-"note": "30 releases",
-"ms": 11641,
+"state": "FAILED",
+"ok": false,
+"fetched": 0,
+"new": 0,
+"errors": [
+"HTTPError: HTTP Error 403: Forbidden"
+],
+"note": "",
+"ms": 5097,
 "last_ok_ist": "28 Dec 2026, 6:55 PM IST",
 "kind": "official"
 },
@@ -145,8 +152,8 @@
 "new": 0,
 "errors": [],
 "note": "25 press releases",
-"ms": 16689,
-"last_ok_ist": "28 Dec 2026, 6:55 PM IST",
+"ms": 1453,
+"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
 "kind": "official"
 },
 {
@@ -158,8 +165,8 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 5125,
-"last_ok_ist": "28 Dec 2026, 6:55 PM IST",
+"ms": 796,
+"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
 "kind": "prep"
 },
 {
@@ -171,8 +178,8 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 7206,
-"last_ok_ist": "28 Dec 2026, 6:55 PM IST",
+"ms": 1943,
+"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
 "kind": "prep"
 },
 {
@@ -184,8 +191,8 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 11165,
-"last_ok_ist": "28 Dec 2026, 6:55 PM IST",
+"ms": 318,
+"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
 "kind": "prep"
 }
 ],
@@ -194,7 +201,7 @@
 "today": true,
 "day": "2026-12-28",
 "count": 65,
-"last_ok_ist": "28 Dec 2026, 6:55 PM IST"
+"last_ok_ist": "28 Dec 2026, 7:01 PM IST"
 },
 "llm": {
 "enabled": true,
@@ -209,5 +216,5 @@
 "mode": "fallback",
 "stories_today": 0
 },
-"wire_items_today": 1711
+"wire_items_today": 1714
 }
