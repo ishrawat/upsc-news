@@ -1,9 +1,9 @@
 {
-"updated_ist": "28 Dec 2026, 7:01 PM IST",
-"updated_iso": "2026-12-28T19:01:40+05:30",
+"updated_ist": "28 Dec 2026, 7:09 PM IST",
+"updated_iso": "2026-12-28T19:09:56+05:30",
 "day": "2026-12-28",
 "overall": "warn",
-"sources_ok": 12,
+"sources_ok": 14,
 "sources_total": 14,
 "sources": [
 {
@@ -11,12 +11,12 @@
 "name": "PIB",
 "state": "OK",
 "ok": true,
-"fetched": 65,
-"new": 0,
+"fetched": 66,
+"new": 1,
 "errors": [],
-"note": "65 releases",
-"ms": 12450,
-"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
+"note": "66 releases",
+"ms": 9966,
+"last_ok_ist": "28 Dec 2026, 7:09 PM IST",
 "kind": "official"
 },
 {
@@ -28,26 +28,26 @@
 "new": 3,
 "errors": [],
 "note": "4/4 feeds OK",
-"ms": 272,
-"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
+"ms": 1771,
+"last_ok_ist": "28 Dec 2026, 7:09 PM IST",
 "kind": "news"
 },
 {
 "id": "indian-express",
 "name": "Indian Express",
-"state": "FAILED",
-"ok": false,
-"fetched": 0,
-"new": 0,
+"state": "PARTIAL",
+"ok": true,
+"fetched": 100,
+"new": 71,
 "errors": [
 "HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]",
 "HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]",
 "HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]",
 "HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]"
 ],
-"note": "0/6 feeds OK",
-"ms": 27461,
-"last_ok_ist": "28 Dec 2026, 6:55 PM IST",
+"note": "1/7 fallback feed(s) OK - main feed blocked",
+"ms": 28377,
+"last_ok_ist": "28 Dec 2026, 7:09 PM IST",
 "kind": "news"
 },
 {
@@ -59,8 +59,8 @@
 "new": 0,
 "errors": [],
 "note": "20 articles",
-"ms": 1411,
-"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
+"ms": 1594,
+"last_ok_ist": "28 Dec 2026, 7:09 PM IST",
 "kind": "analysis"
 },
 {
@@ -72,8 +72,8 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 191,
-"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
+"ms": 448,
+"last_ok_ist": "28 Dec 2026, 7:09 PM IST",
 "kind": "news"
 },
 {
@@ -85,8 +85,8 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 98,
-"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
+"ms": 145,
+"last_ok_ist": "28 Dec 2026, 7:09 PM IST",
 "kind": "news"
 },
 {
@@ -98,8 +98,8 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 88,
-"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
+"ms": 334,
+"last_ok_ist": "28 Dec 2026, 7:09 PM IST",
 "kind": "news"
 },
 {
@@ -111,8 +111,8 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 52,
-"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
+"ms": 152,
+"last_ok_ist": "28 Dec 2026, 7:09 PM IST",
 "kind": "news"
 },
 {
@@ -124,23 +124,23 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 44,
-"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
+"ms": 888,
+"last_ok_ist": "28 Dec 2026, 7:09 PM IST",
 "kind": "official"
 },
 {
 "id": "mea",
 "name": "MEA",
-"state": "FAILED",
-"ok": false,
-"fetched": 0,
-"new": 0,
+"state": "PARTIAL",
+"ok": true,
+"fetched": 64,
+"new": 29,
 "errors": [
 "HTTPError: HTTP Error 403: Forbidden"
 ],
-"note": "",
-"ms": 5097,
-"last_ok_ist": "28 Dec 2026, 6:55 PM IST",
+"note": "1/1 fallback feed(s) OK - main feed blocked",
+"ms": 6682,
+"last_ok_ist": "28 Dec 2026, 7:09 PM IST",
 "kind": "official"
 },
 {
@@ -152,8 +152,8 @@
 "new": 0,
 "errors": [],
 "note": "25 press releases",
-"ms": 1453,
-"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
+"ms": 952,
+"last_ok_ist": "28 Dec 2026, 7:09 PM IST",
 "kind": "official"
 },
 {
@@ -165,8 +165,8 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 796,
-"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
+"ms": 714,
+"last_ok_ist": "28 Dec 2026, 7:09 PM IST",
 "kind": "prep"
 },
 {
@@ -178,8 +178,8 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 1943,
-"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
+"ms": 1901,
+"last_ok_ist": "28 Dec 2026, 7:09 PM IST",
 "kind": "prep"
 },
 {
@@ -191,8 +191,8 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 318,
-"last_ok_ist": "28 Dec 2026, 7:01 PM IST",
+"ms": 1328,
+"last_ok_ist": "28 Dec 2026, 7:09 PM IST",
 "kind": "prep"
 }
 ],
@@ -200,8 +200,8 @@
 "enabled": true,
 "today": true,
 "day": "2026-12-28",
-"count": 65,
-"last_ok_ist": "28 Dec 2026, 7:01 PM IST"
+"count": 66,
+"last_ok_ist": "28 Dec 2026, 7:09 PM IST"
 },
 "llm": {
 "enabled": true,
@@ -216,5 +216,5 @@
 "mode": "fallback",
 "stories_today": 0
 },
-"wire_items_today": 1714
+"wire_items_today": 1818
 }
