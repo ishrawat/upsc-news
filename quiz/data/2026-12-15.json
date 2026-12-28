@@ -1,0 +1,166 @@
+{
+"date": "2026-12-15",
+"url": "https://www.insightsonindia.com/2026/12/15/upsc-current-affairs-quiz-15-december-2026-daily-prelims-quiz/",
+"quiz_id": "516",
+"title": "UPSC Current Affairs Quiz : 15 December 2026",
+"time_limit": 960,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>A Himalayan State experiences a declared natural disaster resulting in the prolonged closure of government schools. With reference to the published operational guidelines of the PM POSHAN scheme, which one of the following measures is appropriate?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Transportation assistance follows the same Centre–State sharing ratio as material costs, while nutritional entitlements continue during school closures.</p>",
+"b": "<p>The Central Government finances transportation assistance according to prescribed norms, while eligible children may receive cooked meals or food security allowances during school closures.</p>",
+"c": "<p>Transportation assistance becomes a fully funded central component only upon the declaration of a natural disaster.</p>",
+"d": "<p>Food security allowances during disaster-induced school closures are restricted to children studying in primary classes.</p>",
+"ans": "b",
+"expl": "<ul>\n<li>The <strong>Pradhan Mantri Poshan Shakti Nirman (PM POSHAN)</strong>scheme is administered by the Department of School Education and Literacy under the Ministry of Education. It provides nutritional support to eligible children in government and government aided schools.</li>\n<li><strong>Option (b) is correct:</strong>The Union Government finances the approved expenditure on foodgrains, transportation assistance, and management, monitoring and evaluation. Transport reimbursement follows prescribed norms rather than an unlimited reimbursement of actual expenditure.</li>\n<li>During school closures resulting from a formally declared disaster, the guidelines provide for cooked meals or food security allowances to protect children's nutritional entitlements.</li>\n<li>The usual sharing arrangements for material costs and remuneration of cooks differ from those applicable to centrally financed components. States cannot apply a uniform sharing ratio to every component.</li>\n<li>The scheme also covers eligible Bal Vatika children and permits supplementary nutrition interventions, particularly in aspirational districts and districts with substantial malnutrition burdens as identified by authorities.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the Juvenile Justice (Care and Protection of Children) Act, 2015, consider the following statements:</p>",
+"parts": [
+"<p>A child accused of committing a heinous offence may be jointly tried with an adult co-accused upon transfer of the case to the Children's Court.</p>",
+"<p>An apprehended child may be temporarily placed in a police lock-up with the prior approval of the Juvenile Justice Board.</p>",
+"<p>A Children's Court may impose life imprisonment without the possibility of release upon a child tried as an adult for a heinous offence.</p>"
+],
+"prompt": "<p>How many of the statements given above are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect:</strong>Section 23 of the Juvenile Justice Act prohibits joint proceedings involving a child alleged to have committed an offence and an adult accused. Separate proceedings protect the child even where both allegedly participated in the same offence.</li>\n<li><strong>Statement 2 is incorrect:</strong>Section 10 prohibits placing apprehended children in police lockups or jails. They must be produced before the Juvenile Justice Board within twenty four hours, excluding the necessary travelling time.</li>\n<li><strong>Statement 3 is incorrect:</strong>Section 21 bars capital punishment and life imprisonment without the possibility of release for offences committed by children. This safeguard continues even when an eligible adolescent faces trial as an adult.</li>\n<li>For children aged sixteen or above accused of heinous offences, the Board conducts a preliminary assessment before deciding whether transfer to the Children's Court is appropriate. Such an assessment is not itself a trial.</li>\n<li>The legislation prioritises rehabilitation, dignity and reintegration.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements:</p>",
+"parts": [
+"<p>Statement-I: Mandatory SIM binding requirements for messaging applications can reduce the remote misuse of accounts linked to Indian mobile numbers.</p>",
+"<p>Statement-II: The directions mandating SIM binding for messaging applications have been issued under the statutory powers of the Reserve Bank of India governing digital payment systems.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I.</p>",
+"b": "<p>Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I.</p>",
+"c": "<p>Statement-I is correct but Statement-II is incorrect.</p>",
+"d": "<p>Statement-I is incorrect but Statement-II is correct.</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Statement-I is correct:</strong>SIM binding links a messaging account using an Indian mobile number to the corresponding active Subscriber Identity Module installed in the mobile device. This reduces opportunities for remote misuse of accounts after removal of the associated SIM.</li>\n<li><strong>Statement-II is incorrect:</strong>The Department of Telecommunications, functioning under the Ministry of Communications, issued the directions under the Telecommunications (Telecom Cyber Security) Rules, 2024, as amended. They were not issued under banking legislation by the Reserve Bank of India.</li>\n<li>The original directions were issued in November 2025. The December 2026 clarification provides for implementation from January 2027, with automated verification and phased restrictions for existing accounts.</li>\n<li>The requirement does not prohibit users from accessing properly linked desktop or web versions of messaging services. Computers need not contain the associated SIM.</li>\n<li>SIM binding aims to improve traceability and reduce impersonation, although it cannot eliminate every form of digital fraud.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the Rome Statute of the International Criminal Court (ICC), consider the following countries:</p>",
+"parts": [
+"<p>India</p>",
+"<p>China</p>",
+"<p>United States of America</p>",
+"<p>Japan</p>"
+],
+"prompt": "<p>Which of the above countries are not States Parties to the Rome Statute?</p>",
+"a": "<p>1, 2 and 3 only</p>",
+"b": "<p>1 and 2 only</p>",
+"c": "<p>2, 3 and 4 only</p>",
+"d": "<p>1, 3 and 4 only</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Option (a) is correct:</strong>India and China are not parties to the Rome Statute. The United States also remains outside the treaty regime, having signed but subsequently communicated its intention not to become a party.</li>\n<li>Japan, however, is a State Party. This illustrates that membership of major international organisations or economic groupings does not automatically determine membership of the International Criminal Court (ICC).</li>\n<li>The Rome Statute established the ICC as a permanent criminal court with jurisdiction over individuals accused of genocide, crimes against humanity, war crimes and aggression, subject to applicable jurisdictional rules.</li>\n<li>The Court differs from the International Court of Justice, which primarily adjudicates legal disputes between states and provides advisory opinions.</li>\n<li>Nonmembership does not necessarily protect nationals of a country from ICC proceedings. For example, crimes committed in the territory of a State Party may fall within its jurisdiction.</li>\n<li>The United Nations Secretary General serves as treaty depositary.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>As part of the Trans-Caspian International Transport Route, a consignment originating in Kazakhstan is transported by ship to Baku before proceeding westwards through the South Caucasus. Which one of the following waterbodies must the consignment cross during this maritime journey?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Black Sea</p>",
+"b": "<p>Aral Sea</p>",
+"c": "<p>Caspian Sea</p>",
+"d": "<p>Mediterranean Sea</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Option (c) is correct:</strong> Baku lies along the western shore of the Caspian Sea on the southern side of the Absheron Peninsula. The Caspian is the largest inland waterbody on Earth and lacks a natural outlet to the oceans.</li>\n<li>The Trans-Caspian International Transport Route, commonly called the <strong>Middle Corridor</strong>, connects Central Asia with Azerbaijan across this waterbody. Its onward links extend through Georgia and Türkiye towards European markets.</li>\n<li><strong>Option (a) is incorrect:</strong> The Black Sea lies west of Azerbaijan, beyond Georgia, and Azerbaijan has no Black Sea coastline. Georgian ports provide onward connectivity along the Middle Corridor.</li>\n<li><strong>Option (b) is incorrect:</strong> The Aral Sea lies farther east, between Kazakhstan and Uzbekistan. It has experienced shrinkage associated with diversion of its feeder rivers for irrigation.</li>\n<li><strong>Option (d) is incorrect:</strong> The Mediterranean Sea lies beyond Türkiye and cannot be reached directly from Baku by natural maritime navigation.</li>\n<li>The corridor uses multimodal transport.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/trans_caspin.png' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/trans_caspin.png' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to nutritional interventions under the PM POSHAN scheme, consider the following statements:</p>",
+"parts": [
+"<p>States are encouraged to incorporate millets into school meals in accordance with local dietary preferences.</p>",
+"<p>School Nutrition Gardens are eligible for support only when established within the physical boundaries of school premises.</p>",
+"<p>School Nutrition Gardens are intended to provide both nutritional supplementation and experiential learning opportunities.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>1 and 3 only</p>",
+"c": "<p>2 and 3 only</p>",
+"d": "<p>3 only</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong>PM POSHAN promotes the inclusion of locally acceptable nutritious foods in school menus. The Ministry of Education has encouraged States and Union Territories to introduce millets, particularly where their consumption is traditionally established.</li>\n<li><strong>Statement 2 is incorrect:</strong>School Nutrition Gardens need not be confined to land within school boundaries. The guidelines permit suitable spaces outside school premises and encourage container gardening where adequate land is unavailable.</li>\n<li><strong>Statement 3 is correct:</strong>School Nutrition Gardens can supplement meals through fresh produce while providing practical opportunities for children to learn about cultivation, nutrition and environmental conservation.</li>\n<li>The gardens may be established through convergence with agricultural departments, local authorities and institutions such as Krishi Vigyan Kendras.</li>\n<li>The scheme is administered by the Ministry of Education rather than the Ministry of Women and Child Development.</li>\n<li>Its approach combines dietary diversity, practical learning and community participation with existing nutritional entitlements for children.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements regarding Juvenile Justice (Care and Protection of Children) Amendment Act, 2021:</p>",
+"parts": [
+"<p>Statement-I: The Juvenile Justice (Care and Protection of Children) Amendment Act, 2021 strengthened the role of district administration in child protection governance.</p>",
+"<p>Statement-II: District Magistrates, including Additional District Magistrates, have been empowered to issue adoption orders under the Act.</p>",
+"<p>Statement-III: The amendment enhanced the supervisory responsibilities of District Magistrates concerning institutions and agencies involved in child protection.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-II and Statement-III are correct and both of them explain Statement-I.</p>",
+"b": "<p>Both Statement-II and Statement-III are correct, but only one of them explains Statement-I.</p>",
+"c": "<p>Only one of Statement-II and Statement-III is correct and that explains Statement-I.</p>",
+"d": "<p>Neither Statement-II nor Statement-III is correct.</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement-I is correct:</strong>The Juvenile Justice (Care and Protection of Children) Amendment Act, 2021 expanded the responsibilities of District Magistrates to strengthen child protection administration and improve institutional accountability.</li>\n<li><strong>Statement-II is correct and explains Statement-I:</strong>The amendment transferred responsibility for issuing adoption orders under Section 61 from courts to District Magistrates, including Additional District Magistrates. This constituted an additional statutory responsibility intended to streamline adoption proceedings.</li>\n<li><strong>Statement-III is correct and explains Statement-I:</strong>The amended framework strengthened district supervision of agencies implementing the legislation. Recommendations of District Magistrates are considered when registering child care institutions.</li>\n<li>The District Magistrate must also ensure that adoption serves the child's welfare and that statutory safeguards are respected. An aggrieved person can challenge an adoption order before the Divisional Commissioner.</li>\n<li>These changes became operational in September 2022 and aimed to improve coordination, oversight and accountability without abandoning substantive child protection safeguards.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the mandatory SIM binding framework for app-based communication services in India, consider the following statements:</p>",
+"parts": [
+"<p>It seeks to maintain an association between the registered mobile connection and the device operating the messaging application.</p>",
+"<p>It can improve the traceability of mobile numbers associated with fraudulent communication.</p>",
+"<p>Accessing the web version of a messaging application requires the registered SIM to be installed in the computer itself.</p>",
+"<p>The regulatory framework provides for a graded approach towards compliance by existing user accounts.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2, 3 and 4 only</p>",
+"c": "<p>1 and 3 only</p>",
+"d": "<p>1, 2 and 4 only</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong>SIM binding requires the registered mobile connection to remain associated with the device running the messaging application. This reduces opportunities for remote operation of accounts independently of the corresponding SIM.</li>\n<li><strong>Statement 2 is correct:</strong>Linking account access to a verified mobile connection can improve traceability and assist authorities in investigating impersonation and digital fraud. It does not establish conclusively who operated an account.</li>\n<li><strong>Statement 3 is incorrect:</strong>The directions do not require desktop computers to contain the registered SIM. Web access may continue through linking with the mobile device.</li>\n<li><strong>Statement 4 is correct:</strong>The December 2026 clarification requires a graded transition for existing users, involving automated verification, appropriate assistance and phased restrictions where necessary.</li>\n<li>These directions address vulnerabilities arising from messaging accounts operating independently of their associated mobile connections. They complement rather than replace other security measures, such as fraud reporting, account verification and public awareness.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the institutional framework of the International Criminal Court (ICC), consider the following pairs:</p>\n<table>\n<thead>\n<tr>\n<th>Component / Principle</th>\n<th>Function / Feature</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Principle of Complementarity</td>\n<td>Accordance of primacy to genuine domestic criminal proceedings</td>\n</tr>\n<tr>\n<td>2. Assembly of States Parties</td>\n<td>Administrative oversight and election of ICC judges</td>\n</tr>\n<tr>\n<td>3. United Nations General Assembly</td>\n<td>Participation in the election of ICC judges alongside the Assembly of States Parties</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>How many of the pairs given above are correctly matched?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Pair 1 is correctly matched:</strong> Complementarity preserves the primary responsibility of domestic criminal justice systems. Under Article 17 of the Rome Statute, genuine national investigations or prosecutions generally render a case inadmissible before the Court.</li>\n<li><strong>Pair 2 is correctly matched:</strong> The Assembly of States Parties oversees the administration of the International Criminal Court (ICC), approves its budget and elects its judges pursuant to the Rome Statute.</li>\n<li><strong>Pair 3 is incorrectly matched:</strong> The United Nations General Assembly does not elect ICC judges. It participates in electing judges of the International Court of Justice alongside the Security Council, under a distinct institutional framework.</li>\n<li>The ICC is an independent court created through a multilateral treaty, rather than a principal organ established by the United Nations Charter.</li>\n<li>The Assembly's administrative and electoral functions must be distinguished from judicial decision making. Judges independently determine cases according to the Statute and relevant applicable rules of procedure.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<ul>\n<li>A national of a State Party to the Rome Statute is accused of committing crimes against humanity entirely within the territory of a non-party State. The territorial State has neither accepted the jurisdiction of the International Criminal Court (ICC) nor been the subject of a relevant United Nations Security Council referral.</li>\n</ul>\n<p>Which one of the following correctly describes the jurisdictional position of the ICC?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>The nationality of the accused may provide a jurisdictional basis for the ICC, subject to other statutory requirements.</p>",
+"b": "<p>The ICC can exercise jurisdiction only after obtaining the consent of the State in whose territory the alleged crimes occurred.</p>",
+"c": "<p>The ICC can exercise jurisdiction only if the accused is subsequently transferred to the territory of a State Party.</p>",
+"d": "<p>Jurisdiction depends upon whether the victims of the alleged crimes possess the nationality of a State Party.</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Option (a) is correct:</strong>Article 12 of the Rome Statute permits the International Criminal Court (ICC) to exercise jurisdiction over certain crimes committed in a nonparty country where the accused is a national of a State Party.</li>\n<li>A State Party may refer a situation or the Prosecutor may initiate proceedings according to statutory requirements. Nationality therefore provides an independent jurisdictional connection even when territorial membership is absent.</li>\n<li>Alternatively, the United Nations Security Council may refer a situation under Chapter VII of the UN Charter pursuant to Article 13. A nonparty state may also accept jurisdiction through a declaration under Article 12.</li>\n<li>Jurisdiction must be distinguished from admissibility. The Court considers whether genuine domestic proceedings exist and whether the case meets other statutory conditions, including gravity.</li>\n<li>Neither the General Assembly nor the International Court of Justice can confer criminal jurisdiction through mechanisms outside the Rome Statute.</li>\n<li>Membership alone is not decisive.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}

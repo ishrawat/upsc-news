@@ -1,0 +1,160 @@
+{
+"date": "2026-12-19",
+"url": "https://www.insightsonindia.com/2026/12/19/upsc-current-affairs-quiz-19-december-2026-daily-prelims-quiz/",
+"quiz_id": "531",
+"title": "UPSC Current Affairs Quiz : 19 December 2026",
+"time_limit": 960,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>A farmer grows rice in a field that is periodically drained and irrigated. During the aerated phases, which one of the following effects of neem coating on urea helps reduce nitrogen loss through nitrate leaching?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>It slows the conversion of nitrate into gaseous nitrogen by denitrifying bacteria.</p>",
+"b": "<p>It increases the retention of nitrate on negatively charged clay surfaces.</p>",
+"c": "<p>It slows the microbial oxidation of ammonium, delaying nitrate formation.</p>",
+"d": "<p>It promotes the conversion of nitrate into organic nitrogen in microbial cells.</p>",
+"ans": "c",
+"expl": "<ul>\n<li>Urea undergoes <strong>hydrolysis in moist soil</strong>. The resulting ammonium carries a positive charge and can be held on negatively charged surfaces of clay and organic matter. Plant roots can absorb ammonium directly. They can also absorb nitrate while it remains within their reach.</li>\n<li>When oxygen becomes available during drainage, nitrifying microorganisms oxidise ammonium to nitrite and subsequently to nitrate. Nitrate carries a negative charge and generally moves more readily with water percolating through the soil.</li>\n<li><strong>Neem compounds inhibit nitrification.</strong> Slowing this process keeps more nitrogen in the ammonium form for longer, giving roots an opportunity to absorb it before subsequent irrigation carries nitrate below the root zone.</li>\n<li>Denitrification occurs mainly under oxygen deficiency and converts nitrate into gases. Suppressing it would leave more nitrate available for leaching. Microbial incorporation of nitrogen into organic matter is called immobilisation. Neither immobilisation nor stronger nitrate adsorption explains the principal effect of neem coating.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the Public Accounts Committee of Parliament, consider the following statements:</p>",
+"parts": [
+"<p>Statement I: A Lok Sabha member elected to the Committee ceases to be a member of the Committee on appointment as a Minister.</p>",
+"<p>Statement II: Lok Sabha elects its representatives to the Committee annually by proportional representation through the single transferable vote.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement I and Statement II are correct and Statement II explains Statement I</p>",
+"b": "<p>Both Statement I and Statement II are correct but Statement II does not explain Statement I</p>",
+"c": "<p>Statement I is correct but Statement II is incorrect</p>",
+"d": "<p>Statement I is incorrect but Statement II is correct</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement I is correct.</strong> Rule 309 of the Rules of Procedure and Conduct of Business in Lok Sabha bars a Minister from election to the Public Accounts Committee. If an elected member subsequently joins the Union Council of Ministers, committee membership ends on the date of appointment.</li>\n<li>The Committee examines how the executive has used money authorised by Parliament. Excluding Ministers prevents members of the executive from participating as committee members in parliamentary scrutiny of expenditure for which the executive is accountable.</li>\n<li><strong>Statement II is correct.</strong> Lok Sabha elects its representatives annually from among its members. Proportional representation through the single transferable vote allows different political groups to secure representation broadly in proportion to their strength in the House.</li>\n<li>The electoral method determines how seats are distributed. A separate eligibility provision determines whether an elected member may continue after joining the ministry. Consequently, <strong>Statement II does not explain Statement I.</strong></li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Match List I with List II and select the correct answer using the code given below.</p>\n<table>\n<thead>\n<tr>\n<th>List I – Initiative</th>\n<th>List II – Feature</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>A. PM-PRANAM</td>\n<td>1. Participatory certification of organic farming clusters</td>\n</tr>\n<tr>\n<td>B. Soil Health Card Scheme</td>\n<td>2. Incentives for States linked to savings in fertiliser subsidy</td>\n</tr>\n<tr>\n<td>C. Paramparagat Krishi Vikas Yojana</td>\n<td>3. Nutrient recommendations based on analysis of a farmer’s soil</td>\n</tr>\n<tr>\n<td>D. National Mission on Natural Farming</td>\n<td>4. Bio-input Resource Centres for natural farming preparations</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>Code:</p>",
+"a": "<p>A–2, B–3, C–1, D–4</p>",
+"b": "<p>A–3, B–2, C–1, D–4</p>",
+"c": "<p>A–2, B–3, C–4, D–1</p>",
+"d": "<p>A–3, B–2, C–4, D–1</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>PM-PRANAM</strong> rewards States and Union Territories for reducing consumption of specified chemical fertilisers relative to a prescribed baseline. A share of the resulting fertiliser subsidy savings is returned as a grant to the participating State or Union Territory.</li>\n<li>The <strong>Soil Health Card Scheme</strong> provides farmers with information about the nutrient status of their soil. Testing helps identify deficiencies and guides decisions about the quantities of fertilisers and soil amendments required for particular crops.</li>\n<li><strong>Paramparagat Krishi Vikas Yojana</strong> promotes organic farming through groups of farmers. Under the Participatory Guarantee System, farmers assess one another’s practices against organic production standards and maintain records to support certification.</li>\n<li>The <strong>National Mission on Natural Farming</strong> encourages farmers to prepare biological inputs using locally available materials. Bio-input Resource Centres make these preparations available to farmers who may lack the resources or facilities to produce them on their own farms. These centres also support local input production.</li>\n</ul>\n<p>&nbsp;</p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to fertiliser subsidies in India, consider the following statements:</p>",
+"parts": [
+"<p>The nitrogen content of di-ammonium phosphate is taken into account under the Nutrient Based Subsidy scheme.</p>",
+"<p>Agricultural urea is covered under the Nutrient Based Subsidy scheme on the basis of its nitrogen content.</p>",
+"<p>A statutory maximum retail price applies to agricultural urea.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2 and 3 only</p>",
+"c": "<p>1, 2 and 3</p>",
+"d": "<p>1 and 3 only</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> Under the Nutrient Based Subsidy scheme, the Government notifies subsidy rates per kilogram of nitrogen, phosphate, potash and sulphur for eligible phosphatic and potassic fertilisers. The subsidy for a particular grade depends on its specified nutrient composition and the applicable notified rates.</li>\n<li><strong>Di-ammonium phosphate</strong> supplies both nitrogen and phosphate. Both components contribute to the subsidy calculation. Consequently, nitrogen can attract support under this scheme even though the principal nitrogenous fertiliser, urea, falls outside its coverage.</li>\n<li><strong>Statement 2 is incorrect.</strong> Agricultural urea is excluded from the Nutrient Based Subsidy scheme despite its high nitrogen content. It is subsidised separately under the <strong>Urea Subsidy Scheme</strong>, which operates through a government-controlled pricing mechanism.</li>\n<li><strong>Statement 3 is correct.</strong> Farmers purchase agricultural urea at a statutorily controlled maximum retail price. The Government reimburses manufacturers or importers for the difference between the recognised delivered cost and the applicable market realisation.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to parliamentary scrutiny of Union expenditure, consider the following statements:</p>",
+"parts": [
+"<p>The Comptroller and Auditor General of India submits Union audit reports to the President, who causes them to be laid before both Houses of Parliament.</p>",
+"<p>The Public Accounts Committee examines the circumstances leading to expenditure in excess of a voted grant and makes recommendations.</p>",
+"<p>A favourable recommendation by the Public Accounts Committee enables the excess to be regularised through a supplementary grant for the following financial year.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> Article 151 requires the Comptroller and Auditor General of India to submit reports relating to Union accounts to the President. The President arranges for these reports to be laid before each House of Parliament.</li>\n<li><strong>Statement 2 is correct.</strong> Appropriation Accounts compare actual expenditure with amounts authorised by Parliament. Where expenditure exceeds a grant, the Public Accounts Committee examines the circumstances, considers the ministry’s explanation and reports its recommendations to the House.</li>\n<li><strong>Statement 3 is incorrect.</strong> A supplementary grant addresses an inadequacy in the provision for a service during the current financial year. Increasing the following year’s provision cannot retrospectively authorise expenditure incurred against an earlier grant.</li>\n<li><strong>Article 115 provides for an excess grant</strong> when money has already been spent beyond the amount granted for a service. The demand goes before Lok Sabha for a vote, followed by the appropriation procedure under Article 114 of the Constitution.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to green ammonia, consider the following statements:</p>",
+"parts": [
+"<p>It can be produced using hydrogen obtained by splitting water with renewable electricity.</p>",
+"<p>Carbon dioxide is an essential raw material for its production.</p>",
+"<p>It can be used in the manufacture of nitrogenous fertilisers.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 3 only</p>",
+"b": "<p>2 and 3 only</p>",
+"c": "<p>1 and 2 only</p>",
+"d": "<p>3 only</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> Green ammonia is produced by combining green hydrogen with nitrogen obtained from the atmosphere. Green hydrogen can be generated through electrolysis of water using electricity derived from renewable energy sources such as solar and wind.</li>\n<li><strong>Statement 2 is incorrect.</strong> Ammonia consists of nitrogen and hydrogen. Carbon dioxide is not an essential raw material for ammonia synthesis. However, carbon dioxide is used in combination with ammonia for manufacturing urea, an important nitrogenous fertiliser.</li>\n<li><strong>Statement 3 is correct.</strong> Green ammonia can serve as a raw material for manufacturing nitrogenous fertilisers such as urea and ammonium nitrate. Its adoption can help reduce the carbon footprint associated with conventional fertiliser manufacturing.</li>\n<li>Green ammonia is also being explored as an alternative marine fuel and a carrier for transporting hydrogen. Its production can contribute to industrial decarbonisation, reduce dependence on fossil fuels and support the transition towards cleaner energy systems globally.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>A Union Ministry submits an interim reply to a recommendation of the Public Accounts Committee. Which one of the following best describes the procedure available to the Committee?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>It may treat the interim reply as a fresh audit objection and require its inclusion in the next Union audit report.</p>",
+"b": "<p>It may refer the recommendation to the Estimates Committee for a final decision on compliance.</p>",
+"c": "<p>It may record the interim reply in its Action Taken Report and seek a final reply from the Ministry.</p>",
+"d": "<p>It may require the Ministry to obtain a vote of Lok Sabha on the reply before submitting further information</p>",
+"ans": "c",
+"expl": "<ul>\n<li>After the <strong>Public Accounts Committee</strong> presents a report, the ministries concerned submit replies describing the action taken on its recommendations. The Committee examines these replies to determine whether the government has addressed the issues raised in its original report.</li>\n<li>An <strong>Action Taken Report</strong> distinguishes recommendations accepted by the government from those the Committee decides to pursue further. It can also identify recommendations for which the government has supplied interim replies or has yet to furnish final replies.</li>\n<li>An interim reply may indicate that an inquiry is underway or that a decision remains pending. The Committee can seek a final response and examine whether the measures eventually adopted address the original concern.</li>\n<li>The Committee conducts this review through its own reporting procedure. It need not transfer the matter to the Estimates Committee, secure a vote on the ministry’s reply or require the auditor to reproduce the observation in a subsequent report.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Manila, the capital of the Philippines, is situated on which one of the following islands?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Mindanao</p>",
+"b": "<p>Palawan</p>",
+"c": "<p>Cebu</p>",
+"d": "<p>Luzon</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Option (d) is correct.</strong> Manila, the capital of the Philippines, is located on the western coast of Luzon Island, along Manila Bay, which opens into the South China Sea. Luzon is the largest and most populous island of the Philippines.</li>\n<li>The Philippine archipelago is broadly divided into three major geographical groups, namely <strong>Luzon in the north, Visayas in the centre and Mindanao in the south.</strong></li>\n<li><strong>Mindanao</strong> is the second-largest island of the Philippines and lies in the southern part of the archipelago, facing the Celebes Sea towards the south.</li>\n<li><strong>Palawan</strong> is an elongated island situated between the South China Sea and the Sulu Sea. It extends southwestwards towards the island of Borneo.</li>\n<li><strong>Cebu</strong> forms part of the Central Visayas region and is an important commercial centre.</li>\n<li>Luzon is separated from Taiwan by the <strong>Luzon Strait</strong>, which connects the South China Sea with the Philippine Sea.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/Luzon.png' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Luzon.png' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>A commercial vessel travelling from the South China Sea towards the open waters of the Indian Ocean follows a route through the Strait of Malacca. Which one of the following correctly represents the geographical sequence of major water bodies encountered along this route?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>South China Sea – Andaman Sea – Strait of Malacca – Indian Ocean</p>",
+"b": "<p>South China Sea – Strait of Malacca – Gulf of Thailand – Indian Ocean</p>",
+"c": "<p>South China Sea – Singapore Strait – Strait of Malacca – Andaman Sea – Indian Ocean</p>",
+"d": "<p>South China Sea – Singapore Strait – Andaman Sea – Strait of Malacca – Indian Ocean</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>South China Sea:</strong>This marginal sea of the western Pacific Ocean connects major East Asian and Southeast Asian maritime economies with international shipping networks.</li>\n<li><strong>Singapore Strait:</strong>Situated between Singapore and adjoining Indonesian islands, this maritime passage connects the southern approaches of the South China Sea with the Strait of Malacca.</li>\n<li><strong>Strait of Malacca:</strong>Located between the Malay Peninsula and Sumatra, it constitutes a major maritime corridor linking the Pacific and Indian Ocean regions through adjoining seas.</li>\n<li><strong>Andaman Sea:</strong>Situated east of the Andaman and Nicobar Islands, this marginal sea connects the northwestern approaches of the Strait of Malacca with the wider Indian Ocean.</li>\n<li><strong>Strategic significance:</strong>This maritime corridor facilitates international merchandise trade and energy transportation between Asian economies and other regions. Its geographical configuration creates navigational constraints, making maritime security, uninterrupted commercial movement and alternative shipping routes important considerations for regional economic stability and international supply chains.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/South-China-Sea_1.png' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/South-China-Sea_1.png' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements:</p>",
+"parts": [
+"<p>Statement-I: Peninsular Malaysia and East Malaysia possess distinct geographical patterns of terrestrial connectivity with neighbouring countries.</p>",
+"<p>Statement-II: Peninsular Malaysia shares a land boundary with Thailand, whereas East Malaysia shares land boundaries with Indonesia and Brunei.</p>",
+"<p>Statement-III: Peninsular Malaysia and East Malaysia are geographically separated by the South China Sea.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-II and Statement-III are correct, but neither of them explains Statement-I.</p>",
+"b": "<p>Both Statement-II and Statement-III are correct and both of them explain Statement-I.</p>",
+"c": "<p>Only one of Statement-II and Statement-III is correct and that explains Statement-I.</p>",
+"d": "<p>Neither Statement-II nor Statement-III is correct.</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement-I is correct:</strong>Malaysia consists of two geographically separated regions, Peninsular Malaysia and East Malaysia. Their locations produce distinct patterns of terrestrial connectivity, regional interaction and access to neighbouring countries.</li>\n<li><strong>Statement-II is correct:</strong>Peninsular Malaysia occupies the southern portion of the Malay Peninsula and shares a land boundary with Thailand. East Malaysia occupies northern Borneo, sharing terrestrial boundaries with Indonesia and Brunei.</li>\n<li><strong>Statement-III is correct:</strong>The South China Sea separates these two Malaysian regions, preventing continuous terrestrial connectivity between them and necessitating maritime or aerial transportation for direct movement.</li>\n<li><strong>Relationship between statements:</strong>Statement-II identifies their different terrestrial neighbours, while Statement-III explains the geographical separation underlying these distinct connectivity patterns. Both statements therefore explain Statement-I.</li>\n<li>Malaysia's geographical configuration connects mainland and maritime Southeast Asia. Its strategic location facilitates international shipping, regional economic integration and participation in important maritime trade networks linking the Indian and Pacific Oceans.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/malasia.png' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/malasia.png' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}

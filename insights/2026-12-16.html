@@ -1,0 +1,616 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>InsightsIAS Prelims — 16 Dec 2026</title>
+<style>
+:root{--ink:#1a1a1a;--muted:#6b6b6b;--line:#e6e2da;--paper:#fcfbf8;--accent:#a4261f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Georgia,'Times New Roman',serif}
+.wrap{max-width:992px;margin:0 auto;padding:28px 20px 60px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 224px;gap:28px;align-items:start}
+.main{min-width:0;max-width:700px}
+.side{position:sticky;top:12px;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.side-links{font-size:12px;line-height:1.9;margin-top:10px}
+.side-links a{color:var(--accent);text-decoration:none;display:block}
+.side-links a:hover{text-decoration:underline}
+.cal{border:1px solid var(--line);border-radius:10px;padding:10px 10px 8px;background:#fff}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.cal-title{font-weight:700;font-size:13px}
+.cal button{font:600 14px/1 inherit;color:var(--muted);background:#fff;border:1px solid #d8d3c8;border-radius:6px;width:26px;height:26px;cursor:pointer;padding:0}
+.cal button:hover{border-color:var(--accent);color:var(--accent)}
+.cal-wd,.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
+.cal-wd span{font-size:10px;color:var(--muted);text-transform:uppercase;padding:2px 0}
+.cal-day{position:relative;display:flex;align-items:center;justify-content:center;height:27px;border-radius:6px;color:#a6a299;font-size:12px;text-decoration:none}
+.cal-has{background:#fbeae8;color:var(--accent);font-weight:700}
+.cal-has:hover{background:var(--accent);color:#fff}
+.cal-has i{position:absolute;top:1px;right:2px;font-style:normal;font-size:8px;font-weight:600;line-height:1;opacity:.85}
+.cal-today{outline:1px solid var(--accent)}
+.cal-note{font-size:11px;line-height:1.4;color:var(--muted);margin-top:6px}
+.tlist{list-style:none;padding:0;margin:10px 0 0;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.tlist li{border-bottom:1px solid var(--line);padding:9px 0}
+.tlist a{color:var(--ink);text-decoration:none;font-size:16px;line-height:1.35}
+.tlist a:hover{color:var(--accent)}
+.tlist .tg{display:inline-block;font:600 10px/1 inherit;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+.insights,.quizbox{font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.topic{border-bottom:1px solid var(--line);padding:18px 0}
+.topic .tg{font:600 10px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:5px}
+.topic h3{margin:0 0 4px;font-family:Georgia,'Times New Roman',serif;font-size:21px;line-height:1.3}
+.topic.read h3{color:#9a968e}
+.topic .tmeta{font:12px/1.5 inherit;color:var(--muted)}
+.topic .tmeta a{color:var(--accent);text-decoration:none}
+.topic .tbody{font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.6;color:#2b2925;margin-top:8px}
+.topic .tbody p{margin:8px 0}
+.topic .tbody ul,.topic .tbody ol{margin:8px 0;padding-left:22px}
+.topic .tbody li{margin:4px 0}
+.topic .tbody img{max-width:100%;height:auto;border-radius:6px}
+.topic .tbody figure{margin:10px 0}
+.topic .tbody figcaption{font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin-top:3px}
+.topic .tbody table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0;display:block;overflow-x:auto}
+.topic .tbody th,.topic .tbody td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.topic .tbody a{color:var(--accent)}
+.row-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:10px;font:12px/1.4 inherit}
+.row-actions a{color:var(--accent);text-decoration:none}
+.row-actions button{font:600 12px/1 inherit;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:7px;padding:7px 9px;cursor:pointer}
+.row-actions button:hover{border-color:var(--accent);color:var(--accent)}
+.topic.read .row-actions button{background:#f3f1ec}
+.q{border-bottom:1px solid var(--line);padding:16px 0}
+.qnum{font:600 10px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.qtext{font-family:Georgia,serif;font-size:17px;line-height:1.5}
+.qtext p,.qpart p,.qprompt p{margin:4px 0}
+.qpart{font-family:Georgia,serif;font-size:16px;line-height:1.5;color:#3d3a35;padding-left:12px;border-left:2px solid var(--line);margin:6px 0}
+.qprompt{font-family:Georgia,serif;font-size:16px;line-height:1.5;margin:6px 0 2px}
+.opts{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.opt{display:flex;gap:9px;align-items:flex-start;border:1px solid #e2ded6;border-radius:8px;padding:9px 10px;cursor:pointer;font-size:15px;line-height:1.45;background:#fff}
+.opt:hover{border-color:#c9c3b8}
+.opt input{margin:3px 0 0;flex:0 0 auto}
+.opt .ltr{font-weight:700;color:var(--muted);flex:0 0 auto}
+.opt .otxt p{margin:0}
+.opt.picked{border-color:#8b877f}
+.opt.correct{border-color:#2e7d32;background:#eef7ee}
+.opt.correct .ltr{color:#2e7d32}
+.opt.wrong{border-color:#b3261e;background:#fbeeee}
+.opt.wrong .ltr{color:#b3261e}
+.qa{display:flex;align-items:center;gap:12px;margin-top:9px}
+.qa button{font:600 12px/1 inherit;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:7px;padding:7px 9px;cursor:pointer}
+.qa button:hover{border-color:var(--accent);color:var(--accent)}
+.qres{font-size:12px;color:var(--muted)}
+.q .expl{margin-top:10px;padding:10px 12px;background:#f6f3ed;border-radius:8px;font-size:15px;line-height:1.55;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.q .expl .ansline{font-weight:700;color:var(--accent);margin-bottom:4px}
+.q .expl ul{margin:6px 0;padding-left:20px}
+.q .expl p{margin:6px 0}
+.q .expl img{max-width:100%;height:auto}
+.qres-box{border:1px solid var(--line);border-radius:10px;padding:14px;margin:16px 0;background:#fff}
+.qres-big{font:700 30px/1.1 inherit;color:var(--accent)}
+.qres-big small{font-size:14px;color:var(--muted);font-weight:400}
+.qres-sub{font-size:13px;color:#444;margin-top:4px}
+.qres-msg{font-size:14px;margin-top:6px}
+.qres-box button{margin-top:10px;font:600 13px/1 inherit;color:#fff;background:var(--accent);border:0;border-radius:8px;padding:9px 12px;cursor:pointer}
+.quizbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.quizbar .timer{font:700 18px/1 inherit;font-variant-numeric:tabular-nums;color:var(--ink);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:7px 10px}
+.quizbar .timer.low{color:var(--accent);border-color:var(--accent)}
+.quizbar button[type=submit],.quizbar .submit{font:600 13px/1 inherit;color:#fff;background:var(--accent);border:0;border-radius:8px;padding:10px 14px;cursor:pointer}
+.quizbar .submit:disabled{opacity:.55;cursor:default}
+.qhist{list-style:none;padding:0;margin:8px 0 0}
+.qhist li{border-bottom:1px solid var(--line)}
+.qhist a{display:flex;justify-content:space-between;gap:10px;padding:10px 0;color:var(--ink);text-decoration:none;font-size:14px}
+.qhist a:hover{color:var(--accent)}
+.qhist span{color:var(--muted)}
+header{border-bottom:2px solid var(--ink);padding-bottom:14px}
+.kicker{font:600 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+h1{font-size:30px;line-height:1.15;margin:0 0 8px;font-weight:700}
+.date{font:14px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted)}
+nav{font:13px/1 -apple-system,'Segoe UI',Arial,sans-serif;margin:12px 0 0}
+nav a{color:var(--muted);text-decoration:none;margin-right:16px}
+nav a:hover{color:var(--ink)}
+.notice{font:14px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);padding:14px 0 0}
+h2{font:700 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:34px 0 4px;padding-bottom:8px;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+h2.must{color:var(--accent);border-bottom-color:var(--accent)}
+h2 span{font-weight:400}
+h3.sub{font:700 11px/1.3 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#444;margin:22px 0 0}
+.note{font:13px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin:8px 0 0}
+article{padding:16px 0;border-bottom:1px solid var(--line)}
+.tag{font:600 11px/1 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+article a.title{color:var(--ink);text-decoration:none;font-size:19px;line-height:1.3;font-weight:700}
+article a.title:hover{color:var(--accent)}
+article p{margin:6px 0 0;color:#3d3a35;font-size:16px;line-height:1.55}
+.meta{font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin-top:8px}
+.meta .src{font-weight:600;color:#444;text-transform:uppercase;letter-spacing:.04em}
+.meta a{color:var(--accent);text-decoration:none;margin-left:10px}
+.cover{font:12px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;margin-top:5px;color:#555}
+.cover .also{font-weight:600}
+.cover .prep{color:var(--accent);margin-left:6px}
+footer{margin-top:44px;font:13px/1.6 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+ul.archive{list-style:none;padding:0;margin:24px 0 0;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+ul.archive li{border-bottom:1px solid var(--line)}
+ul.archive a{display:flex;justify-content:space-between;padding:13px 0;color:var(--ink);text-decoration:none;font-size:16px}
+ul.archive a:hover{color:var(--accent)}
+ul.archive span{color:var(--muted);font-size:13px}
+.pib-note{font:13px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin:8px 0 2px}
+.pib-note a{color:var(--accent);text-decoration:none;margin-left:4px}
+.pib,.news{font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);padding:10px 0 8px;border-bottom:1px solid var(--line);margin-top:14px}
+.bar .row{display:flex;gap:8px;flex-wrap:wrap}
+.bar input[type=search]{flex:1 1 200px;min-width:0;font:15px/1.4 inherit;color:var(--ink);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:8px 10px;outline:none;-webkit-appearance:none}
+.bar input[type=search]:focus{border-color:var(--accent);box-shadow:0 0 0 2px rgba(164,38,31,.12)}
+.bar select{font:14px/1.4 inherit;color:var(--ink);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:8px;max-width:100%}
+.bar button{font:600 13px/1 -apple-system,'Segoe UI',Arial,sans-serif;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:9px 11px;cursor:pointer}
+.bar button:hover{border-color:var(--accent);color:var(--accent)}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.bar-status{font:13px/1.4 inherit;color:var(--muted);margin-top:7px}
+.pib details{border-bottom:1px solid var(--line)}
+.pib details>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;font:700 11px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:13px 0 10px;user-select:none}
+.pib details>summary::-webkit-details-marker{display:none}
+.pib details>summary:hover{color:var(--accent)}
+.pib details>summary .chev{display:inline-block;width:13px;transition:transform .15s;color:var(--accent)}
+.pib details[open]>summary .chev{transform:rotate(90deg)}
+.pib details>summary .cnt{font-weight:600;letter-spacing:0;color:var(--muted);font-size:12px}
+.pib ul{list-style:none;margin:0;padding:0 0 6px}
+.pib li{border-top:1px solid var(--line)}
+.pib li a{display:block;padding:9px 0;color:var(--ink);text-decoration:none;font-size:16px;line-height:1.4}
+.pib li a:hover{color:var(--accent)}
+.pib li.read a{color:#9a968e}
+.pib li.read a:hover{color:var(--accent)}
+.pib .min{display:block;font:600 10px/1.3 inherit;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.empty{font:14px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);padding:18px 0}
+mark{background:#fde9a8;color:inherit;padding:0 1px;border-radius:2px}
+@media(max-width:880px){.layout{display:flex;flex-direction:column;align-items:stretch;gap:10px}.side{order:-1;position:static;width:auto}.main{max-width:none;width:auto;align-self:stretch}}
+@media(max-width:520px){h1{font-size:25px}article a.title{font-size:18px}body{font-size:16px}}
+
+[hidden]{display:none!important}
+.sync{position:relative;font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;margin-top:8px;color:var(--muted);font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.sync>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:#fff;color:#555;user-select:none;max-width:100%}
+.sync>summary::-webkit-details-marker{display:none}
+.sync>summary:hover{border-color:var(--accent);color:var(--ink)}
+.sync .dot{width:7px;height:7px;border-radius:50%;background:#2e7d32;flex:0 0 auto}
+.sync .dot.warn{background:#c77700}
+.sync-panel{position:absolute;left:0;top:calc(100% + 6px);z-index:40;width:min(720px,88vw);background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);padding:12px 14px;color:var(--ink);font-size:12px;line-height:1.45}
+.sync-line{margin-bottom:7px}
+.sync-wrap{overflow-x:auto}
+.sync-panel table{width:100%;border-collapse:collapse;font-size:11.5px}
+.sync-panel th,.sync-panel td{text-align:left;border-top:1px solid var(--line);padding:5px 6px;vertical-align:top}
+.sync-panel th{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;border-top:0;white-space:nowrap}
+.sync-panel td.st-ok{color:#2e7d32;font-weight:600}
+.sync-panel td.st-warn{color:#b26a00;font-weight:600}
+.sync-panel td.st-fail{color:#b3261e;font-weight:600}
+.sync-panel td.st-off{color:#9a968e}
+.sync-panel .err{color:#8a2a22;min-width:140px}
+.sync-note{margin-top:8px;color:var(--muted);font-size:11px}
+.reader{font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.reader .bar{margin-top:8px}
+.seg{display:inline-flex;border:1px solid #d8d3c8;border-radius:8px;overflow:hidden;background:#fff}
+.seg button{font:600 13px/1 inherit;border:0;background:transparent;color:#555;padding:9px 12px;border-radius:0;cursor:pointer}
+.seg button+button{border-left:1px solid #d8d3c8}
+.seg button:hover{color:var(--accent)}
+.seg button.on{background:var(--accent);color:#fff}
+.bar select#day-nav{max-width:200px}
+.rev-btn{white-space:nowrap}
+.rev-panel{border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px 14px;margin:12px 0;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.rev-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font:13px/1.4 inherit}
+.rev-head .rev-acts{display:inline-flex;gap:6px;flex-wrap:wrap}
+.rev-head button,.rev-item button{font:600 12px/1 inherit;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:7px;padding:7px 9px;cursor:pointer}
+.rev-head button:hover,.rev-item button:hover{border-color:var(--accent);color:var(--accent)}
+.rev-item{border-top:1px solid var(--line);padding:10px 0;font-size:14px;margin-top:6px}
+.rev-item .rt{font-weight:700;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.4}
+.rev-item .rt:hover{color:var(--accent)}
+.rev-item .rmeta{font-size:11px;color:var(--muted);margin:3px 0;text-transform:capitalize}
+.rev-item p{margin:4px 0;font-size:13px;color:#3d3a35}
+.rev-item ul{margin:4px 0 4px 18px;padding:0;font-size:13px}
+.rev-item .rlinks{font-size:12px;margin:4px 0}
+.rev-item .rlinks a{color:var(--accent);text-decoration:none;margin-right:10px}
+.rev-item button{margin-top:5px}
+.story{padding:18px 0;border-bottom:1px solid var(--line)}
+.story.read h3 a{color:#9a968e}
+.story h3{margin:0 0 6px;font-family:Georgia,'Times New Roman',serif;font-size:21px;line-height:1.3}
+.story h3 a{color:var(--ink);text-decoration:none}
+.story h3 a:hover{color:var(--accent)}
+.story .sum{margin:4px 0 0;font-size:16px;line-height:1.55;color:#3d3a35;font-family:Georgia,'Times New Roman',serif}
+.take{border-left:3px solid var(--accent);background:#faf6f0;border-radius:0 8px 8px 0;padding:9px 12px;margin:10px 0;font-size:14px;line-height:1.5;color:#3a352e}
+.take .th{font:700 10px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
+.take p{margin:0 0 4px}
+.take ul{margin:4px 0 0;padding-left:18px}
+.take li{margin:2px 0}
+.imp{display:inline-block;font:700 9px/1 inherit;letter-spacing:.08em;text-transform:uppercase;padding:3px 6px;border-radius:999px;border:1px solid #d8d3c8;color:#666;background:#fff;margin-left:6px;vertical-align:1px}
+.imp.major{background:#a4261f;border-color:#a4261f;color:#fff}
+.imp.standard{color:var(--accent);border-color:#e3b7b3}
+.story .srcs{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.6}
+.story .srcs .lbl{font-weight:600;color:#555}
+.story .srcs a{color:var(--accent);text-decoration:none;margin-right:8px}
+.story .srcs a:hover{text-decoration:underline}
+.story details.reps{font-size:12px;color:var(--muted);margin-top:4px}
+.story details.reps summary{cursor:pointer;color:#555}
+.story details.reps summary:hover{color:var(--accent)}
+.story details.reps ul{margin:6px 0 0;padding-left:18px;line-height:1.53}
+.story details.reps li{margin:3px 0}
+.story details.reps a{color:var(--ink);text-decoration:none}
+.story details.reps a:hover{color:var(--accent)}
+.story.promoted{border-bottom-color:#e3d6c2}
+.notice-box{border:1px solid #e6c98a;background:#fdf7e8;border-radius:9px;padding:11px 12px;font-size:13px;line-height:1.5;margin:14px 0;color:#5a4a24}
+.notice-box button{font:600 12px/1 inherit;color:#fff;background:var(--accent);border:0;border-radius:7px;padding:8px 10px;cursor:pointer;margin-left:4px}
+#smart-list h3.sub{margin:18px 0 0}
+.tray{margin:26px 0 0;border:1px solid var(--line);border-radius:10px;background:#fff}
+.tray>summary{cursor:pointer;list-style:none;padding:11px 13px;font:700 12px/1.4 inherit;letter-spacing:.03em;color:#555;display:flex;justify-content:space-between;gap:8px;align-items:center;user-select:none}
+.tray>summary::-webkit-details-marker{display:none}
+.tray>summary .cnt{font-weight:400;color:var(--muted);letter-spacing:0;font-size:11px}
+.tray>summary:hover{color:var(--accent)}
+#tray-list{padding:0 13px 4px}
+.wire{list-style:none;margin:8px 0 0;padding:0}
+.wire li.wi{border-bottom:1px solid var(--line);padding:12px 0}
+.wire li.wi:last-child{border-bottom:0}
+.wi-top{font:600 10px/1.3 inherit;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;margin-bottom:3px}
+.wi-top .wtag{color:var(--accent)}
+.wi.read .wt{color:#9a968e}
+.wt{display:block;color:var(--ink);text-decoration:none;font:700 16px/1.38 -apple-system,'Segoe UI',Arial,sans-serif}
+.wt:hover{color:var(--accent)}
+.wx{margin:4px 0 0;color:#3d3a35;font-size:14px;line-height:1.5}
+.wi .row-actions{margin-top:6px;gap:8px}
+.row-actions button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+#full-view .wire{margin-top:14px}
+.more-row{padding:12px 0;text-align:center}
+.more-row button{font:600 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--accent);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:8px 12px;cursor:pointer}
+.more-row button:hover{border-color:var(--accent)}
+</style></head><body><div class='wrap'>
+<header><div class='kicker'>UPSC Daily · InsightsIAS</div>
+<h1>InsightsIAS Prelims</h1><div class='date'>Wednesday, 16 December 2026 · 7 topics</div>
+<details class='sync'><summary><span class='dot'></span>Synced 28 Dec 2026, 6:55 PM IST · 14/14 sources OK · AI off</summary><div class='sync-panel'><div class='sync-line'><b>Last sync:</b> 28 Dec 2026, 6:55 PM IST · <b>Raw items in today's wire:</b> 1711</div><div class='sync-line'><b>AI curation:</b> off — no API key found. Add LLM_API_KEY to turn on Smart Exam View (see README).</div><div class='sync-line'><b>PIB freshness:</b> 65 releases stored for today (28 Dec 2026).</div><div class='sync-wrap'><table><thead><tr><th>Source</th><th>Status</th><th>Fetched</th><th>New</th><th>Last OK (IST)</th><th>Note</th></tr></thead><tbody><tr><td><b>PIB</b></td><td class='st-ok'>OK</td><td>65</td><td>4</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>today: 65 releases · 65 releases (5 without publish time)</td></tr><tr><td><b>The Hindu</b></td><td class='st-ok'>OK</td><td>235</td><td>7</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>4/4 feeds OK</td></tr><tr><td><b>Indian Express</b></td><td class='st-ok'>OK</td><td>1200</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>6/6 feeds OK</td></tr><tr><td><b>PRS Legislative Research</b></td><td class='st-ok'>OK</td><td>20</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>20 articles</td></tr><tr><td><b>Down To Earth</b></td><td class='st-ok'>OK</td><td>4</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Mongabay India</b></td><td class='st-ok'>OK</td><td>20</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Business Standard</b></td><td class='st-ok'>OK</td><td>35</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Mint</b></td><td class='st-ok'>OK</td><td>35</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>RBI</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>MEA</b></td><td class='st-ok'>OK</td><td>30</td><td>1</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>30 releases</td></tr><tr><td><b>ISRO</b></td><td class='st-ok'>OK</td><td>25</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>25 press releases</td></tr><tr><td><b>InsightsIAS</b></td><td class='st-ok'>OK</td><td>5</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>ForumIAS</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Civilsdaily</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr></tbody></table></div><div class='sync-note'>Fetched = items returned by this run. New = items added to the wire today. No fetched item is deleted: older items stay in the archive and in Full Wire for their day.</div></div></details>
+<nav><a href='../index.html'>Today</a><a href='../pib.html'>PIB</a><a href='../insights.html'>Insights</a><a href='../quiz.html'>Quiz</a><a href='../archive/index.html'>Archive</a></nav>
+</header>
+<div class='layout'><main class='main'>
+<p class='pib-note'><b>Today's InsightsIAS post is not out yet.</b> This is the latest, from 16 Dec 2026. Only Prelims in Focus and Mapping are copied. <a href='https://www.insightsonindia.com/2026/12/16/upsc-current-affairs-16-december-2026/' target='_blank' rel='noopener'>Open the full post on InsightsIAS →</a></p>
+<div class='insights' id='ins'><div class='bar'><div class='row'>
+<input id='ins-q' type='search' placeholder='Search these prelims notes: keyword, scheme, place…' aria-label='Search InsightsIAS prelims notes'>
+<select id='ins-group' aria-label='Filter by section'></select>
+<button type='button' id='ins-hide' aria-pressed='false'>Hide read</button>
+</div><div class='bar-status' id='ins-status'>Showing 7 of 7 topics</div></div>
+<div id='ins-view'>
+<article id='ffp-ca4' class='topic' data-k='2026-12-16|ffp-ca4' data-day='2026-12-16' data-group='Prelims in Focus' data-title='sardar vallabhbhai patel'><div class='tg'>Prelims in Focus</div><h3>Sardar Vallabhbhai Patel</h3><div class='tmeta'>Modern Indian History · <a href='https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349670&amp;#038;reg=48&amp;#038;lang=1&amp;#038;_gl=1*1jbty5*_up*MQ..*_ga*MTgwMjU2MDM0OS4xNzk3Mzk0ODU3*_ga_Q414Y0X6EE*czE3OTczOTQ4NTckbzEkZzAkdDE3OTczOTQ4NTckajYwJGwwJGgw*_ga_QJJ6LZ8LHV*czE3OTczOTQ4NTckbzEkZzAkdDE3OTczOTQ4NTckajYwJGwwJGgw' target='_blank' rel='noopener'>PIB</a></div><div class='tbody'><p><strong><u>Context:</u></strong> On 15 December 2026, the Prime Minister paid homage to <a href='https://www.insightsonindia.com/2025/08/26/sardar-vallabhbhai-patel/' target='_blank' rel='noopener'>Sardar Vallabhbhai Patel</a> on his 76th death anniversary, remembering his contribution to national integration, good governance and the consolidation of independent India.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Sardar-Vallabhbhai-Patel_2.jpg' alt='Sardar Vallabhbhai Patel' loading='lazy'><figcaption>Sardar Vallabhbhai Patel</figcaption></figure>
+<p><strong><u>About </u></strong><a href='https://www.insightsonindia.com/2025/08/26/sardar-vallabhbhai-patel/' target='_blank' rel='noopener'>Sardar Vallabhbhai Patel:</a></p>
+<ul>
+<li><strong>Born on 31 October 1875</strong> at Nadiad, Gujarat, he was a lawyer, freedom fighter and INC leader influenced by Mahatma Gandhi.</li>
+<li>Popularly known as the <strong>Iron Man of India</strong> and <strong>Bismarck of India</strong>, he served as independent India&#8217;s first Deputy Prime Minister and Home Minister, integrating princely states into the Indian Union.</li>
+<li>He died on <strong>15 December 1950</strong> in Bombay and was posthumously awarded the <strong>Bharat Ratna in 1991</strong>.</li>
+</ul>
+<p><strong><u>Major contributions</u></strong></p>
+<ul>
+<li><strong><u>Early life</u>:</strong> Born into an agriculturist family, Patel studied law at Middle Temple, London, and entered municipal politics in Ahmedabad in 1917.</li>
+<li><strong><u>Political career</u>:</strong> Served as Secretary of the Gujarat Sabha and President of Ahmedabad Municipality (1924–28), promoting sanitation, public health and civic infrastructure.</li>
+<li><strong><u>Freedom struggle</u>:</strong> Played a prominent role in the Kheda Satyagraha (1918), Non-Cooperation Movement, Nagpur Flag Satyagraha (1923) and Borsad Satyagraha (1923–24).</li>
+<li><a href='https://www.insightsonindia.com/modern-indian-history/national-movement-1919-1939/bardoli-satyagraha-1928/' target='_blank' rel='noopener'>Bardoli Satyagraha (1928):</a> Successfully led a non-violent peasant movement against a 22% increase in land revenue, earning the title <strong>‘Sardar’</strong>.</li>
+<li><a href='https://www.insightsonindia.com/modern-indian-history/national-movement-1919-1939/karachi-session1931/' target='_blank' rel='noopener'>Karachi Session (1931):</a> Presided over the INC session that ratified the Gandhi–Irwin Pact and adopted the <strong>Resolution on Fundamental Rights and National Economic Programme</strong>, influencing the Fundamental Rights and DPSPs.</li>
+<li><strong><u>Civil Disobedience and Quit India Movements</u>:</strong> Actively mobilised public support against British rule and was imprisoned for his nationalist activities.</li>
+<li><strong><u>Integration of princely states</u>:</strong> Along with <strong>P. Menon</strong>, integrated over 560 princely states through Instruments of Accession, Standstill Agreements, Merger Agreements and privy purse arrangements.</li>
+<li><strong><u>Constituent Assembly:</u></strong> Represented Bombay Province and chaired the <strong>Advisory Committee on Fundamental Rights, Minorities and Tribal and Excluded Areas</strong> and the <strong>Provincial Constitution Committee</strong>.</li>
+<li><strong><u>Administrative integration:</u></strong> Advocated the All India Services (IAS and IPS) as the <strong>‘Steel Frame of India’</strong>; Civil Services Day is observed on 21 April, commemorating his address to probationers in 1947.</li>
+<li><strong><u>Statue of Unity:</u></strong> The world&#8217;s tallest statue (182 metres), designed by <strong>Ram V. Sutar</strong>, was inaugurated on 31 October 2018 at Sadhu Bet on the Narmada River, Gujarat.</li>
+<li><strong><u>Rashtriya Ekta Diwas</u>:</strong> Observed annually on <strong>31 October since 2014</strong> to promote national unity, integrity and security through activities such as the Run for Unity and National Unity Pledge.</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/16/upsc-current-affairs-16-december-2026/#ffp-ca4' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='ffp-ca5' class='topic' data-k='2026-12-16|ffp-ca5' data-day='2026-12-16' data-group='Prelims in Focus' data-title='rare earth permanent magnets'><div class='tg'>Prelims in Focus</div><h3>Rare earth permanent magnets</h3><div class='tmeta'>Science and Technology · <a href='https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349783' target='_blank' rel='noopener'>PIB</a></div><div class='tbody'><p><strong><u>Context:</u></strong> On 14 December 2026, India&#8217;s first commercial-scale sintered <a href='https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349783' target='_blank' rel='noopener'>Neodymium-Iron-Boron (NdFeB) rare earth permanent magnet</a> manufacturing facility was inaugurated at IDA Bollaram near Hyderabad, Telangana.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/permanent-magnets.jpg' alt='rare earth permanent magnets' loading='lazy'><figcaption>rare earth permanent magnets</figcaption></figure>
+<p><strong><u>About </u></strong><a href='https://www.bbc.com/news/articles/c9qe1d8p5xgo' target='_blank' rel='noopener'>rare earth permanent magnets:</a></p>
+<ul>
+<li><strong><u>What are they?</u></strong> High-strength permanent magnets manufactured using alloys containing rare earth elements, particularly neodymium and samarium.</li>
+<li><strong><u>Major constituents</u>:</strong> Neodymium, praseodymium, samarium, iron, boron, cobalt, dysprosium and terbium, depending on the type of magnet.</li>
+<li><strong><u>Magnetic strength</u>:</strong> Possess significantly higher magnetic strength and energy density than conventional ferrite magnets.</li>
+<li><strong><u>Permanent magnetism:</u></strong> Retain their magnetic properties without requiring a continuous external power supply.</li>
+<li><strong><u>Applications:</u></strong> Electric vehicles, wind turbines, industrial automation, consumer electronics, defence equipment, aerospace systems and medical devices.</li>
+<li><strong><u>Strategic significance</u>:</strong> Essential for clean energy technologies, advanced manufacturing and national security.</li>
+</ul>
+<p><strong><u>Types of rare earth permanent magnets</u></strong></p>
+<div class="su-table su-table-alternate">
+<table>
+<tbody>
+<tr>
+<td><strong>Parameter</strong></td>
+<td><strong>Neodymium magnets (NdFeB)</strong></td>
+<td><strong>Samarium–Cobalt magnets (SmCo)</strong></td>
+</tr>
+<tr>
+<td>Major composition</td>
+<td>Neodymium, iron and boron</td>
+<td>Samarium and cobalt</td>
+</tr>
+<tr>
+<td>Magnetic strength</td>
+<td>Extremely high</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Thermal stability</td>
+<td>Relatively lower</td>
+<td>Higher</td>
+</tr>
+<tr>
+<td>Corrosion resistance</td>
+<td>Generally requires protective coating</td>
+<td>Generally higher</td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Relatively lower</td>
+<td>Relatively higher</td>
+</tr>
+<tr>
+<td>Major applications</td>
+<td>EV motors, wind turbines, electronics</td>
+<td>Aerospace, defence and high-temperature applications</td>
+</tr>
+</tbody>
+</table></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/16/upsc-current-affairs-16-december-2026/#ffp-ca5' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='ffp-ca6' class='topic' data-k='2026-12-16|ffp-ca6' data-day='2026-12-16' data-group='Prelims in Focus' data-title='australia-canada-india technology and innovation partnership (aciti)'><div class='tg'>Prelims in Focus</div><h3>Australia-Canada-India Technology and Innovation Partnership (ACITI)</h3><div class='tmeta'>International Relations · <a href='https://www.newindianexpress.com/india/2026/Dec/16/india-hosts-first-aciti-summit-in-miami-pm-modi-proposes-trilateral-innovation-platform' target='_blank' rel='noopener'>TNIE</a></div><div class='tbody'><p><strong><u>Context:</u></strong> India hosted the first Leaders&#8217; Summit of the <a href='https://www.newindianexpress.com/india/2026/Dec/16/india-hosts-first-aciti-summit-in-miami-pm-modi-proposes-trilateral-innovation-platform' target='_blank' rel='noopener'>Australia-Canada-India Technology and Innovation Partnership (ACITI)</a> in Miami, United States, on the sidelines of the G20 Leaders&#8217; Summit.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/ACITI.jpg' alt='Australia-Canada-India Technology' loading='lazy'><figcaption>Australia-Canada-India Technology</figcaption></figure>
+<p><strong><u>About the </u></strong><a href='https://www.mea.gov.in/bilateral-documents?dtl/42067/Joint_Statement_ACITI_Trilateral_Meeting_at_Leaders_Level' target='_blank' rel='noopener'>Australia-Canada-India Technology and Innovation Partnership (ACITI):</a></p>
+<ul>
+<li><strong>L<u>aunched</u>:</strong> November 2025, on the sidelines of the G20 Leaders&#8217; Summit in Johannesburg, South Africa.</li>
+<li><strong><u>Member countries</u>:</strong> Australia, Canada and India.</li>
+<li><strong><u>Nature:</u></strong> Trilateral technology and innovation partnership.</li>
+<li><strong><u>Objective:</u></strong> To strengthen cooperation in critical and emerging technologies, promote innovation and develop diversified and resilient supply chains.</li>
+<li><strong><u>Institutional framework:</u></strong> Memorandum of Understanding (MoU) on Cooperation in Technology and Innovation, signed in June 2026, and constitution of a Joint Working Group (JWG).</li>
+<li><strong><u>First Leaders&#8217; Summit</u>:</strong> Hosted by India in Miami in December 2026.</li>
+<li><strong><u>Approach:</u></strong> Human-centric technological development, responsible innovation and collaboration among governments, industries, academic institutions and research organisations.</li>
+</ul>
+<p><strong><u>Major areas of cooperation under ACITI</u></strong></p>
+<ul>
+<li><strong>AI and semiconductors:</strong> Promotes responsible AI, technological collaboration, semiconductor supply-chain resilience and investment facilitation.</li>
+<li><strong>Innovation and talent development:</strong> Encourages research exchanges, industry–academia collaboration, hackathons and digital interoperability.</li>
+<li><strong>Critical minerals and green energy:</strong> Focuses on diversifying critical mineral supply chains, clean energy technologies, sustainable manufacturing and energy transition.</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/16/upsc-current-affairs-16-december-2026/#ffp-ca6' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='ffp-ca7' class='topic' data-k='2026-12-16|ffp-ca7' data-day='2026-12-16' data-group='Prelims in Focus' data-title='foreign currency non-resident (bank) deposits'><div class='tg'>Prelims in Focus</div><h3>Foreign Currency Non-Resident (Bank) deposits</h3><div class='tmeta'>Indian Economy · <a href='https://bfsi.economictimes.indiatimes.com/articles/rbi-allows-banks-to-settle-fcnrb-claims-before-one-year-lock-in-in-case-of-depositors-death/136758357' target='_blank' rel='noopener'>ET</a></div><div class='tbody'><p><strong><u>Context:</u></strong> On 15 December 2026, the Reserve Bank of India (RBI) clarified that banks must settle claims relating to <a href='https://www.insightsonindia.com/2026/08/18/the-foreign-currency-non-resident-bank-fcnrb-deposits/' target='_blank' rel='noopener'>Foreign Currency Non-Resident (Bank) [FCNR(B)</a>] deposits mobilised under its special swap scheme if a depositor dies within the one-year lock-in period.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Foreign-Currency.jpg' alt='Foreign  Currency Non-Resident (Bank) deposits' loading='lazy'><figcaption>Foreign  Currency Non-Resident (Bank) deposits</figcaption></figure>
+<p><strong><u>About </u></strong><a href='https://www.insightsonindia.com/2026/08/18/the-foreign-currency-non-resident-bank-fcnrb-deposits/' target='_blank' rel='noopener'>Foreign  Currency Non-Resident (Bank) deposits</a><strong><u>:</u></strong></p>
+<ul>
+<li><strong><u>What are they</u>?</strong> Foreign currency-denominated term deposits maintained by eligible non-resident individuals with authorised banks in India.</li>
+<li><strong><u>Eligibility</u>:</strong> Non-Resident Indians (NRIs) and Persons of Indian Origin (PIOs), including eligible Overseas Citizens of India (OCIs).</li>
+<li><strong><u>Currency:</u></strong> Maintained in permitted foreign currencies rather than Indian rupees.</li>
+<li><strong><u>Nature:</u></strong> Term deposits; cannot be maintained as savings or current accounts.</li>
+<li><strong><u>Maturity period</u>:</strong> Minimum one year and maximum five years under the regular FCNR(B) deposit framework.</li>
+<li><strong><u>Repatriability:</u></strong> Both principal and interest are freely repatriable.</li>
+<li><strong><u>Exchange rate risk</u>:</strong> Depositors are protected against fluctuations in the Indian rupee relative to the currency in which the deposit is maintained.</li>
+<li><strong><u>Regulatory framework</u>:</strong> Foreign Exchange Management Act (FEMA), 1999, and relevant RBI directions.</li>
+</ul>
+<p><a href='https://www.insightsonindia.com/2026/08/18/the-foreign-currency-non-resident-bank-fcnrb-deposits/' target='_blank' rel='noopener'>Recent RBI clarification on FCNR(B) deposits</a></p>
+<ul>
+<li><strong><u>Premature settlement:</u></strong> Banks may settle claims before completion of the one-year lock-in period in the event of the depositor&#8217;s death.</li>
+<li><strong><u>Continuity of swap</u>:</strong> The corresponding foreign exchange swap between the bank and the RBI cannot be cancelled.</li>
+<li><strong><u>Ordinary premature withdrawal</u>:</strong> After completion of the one-year lock-in period, banks may permit premature withdrawal according to their internal policies.</li>
+<li><strong><u>Applicability:</u></strong> The clarification specifically concerns FCNR(B) deposits mobilised under the special swap facility introduced in June 2026.</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/16/upsc-current-affairs-16-december-2026/#ffp-ca7' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='ffp-ca8' class='topic' data-k='2026-12-16|ffp-ca8' data-day='2026-12-16' data-group='Prelims in Focus' data-title='securities and exchange board of india (sebi)'><div class='tg'>Prelims in Focus</div><h3>Securities and Exchange Board of India (SEBI)</h3><div class='tmeta'>Indian Economy · <a href='https://www.thehindu.com/business/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/article71819678.ece' target='_blank' rel='noopener'>TH</a></div><div class='tbody'><p><strong><u>Context:</u></strong> The Securities and Exchange Board of India (SEBI) has proposed uniform norms for classifying inactive demat and trading accounts.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/SEBI_2.jpg' alt='the Securities and Exchange Board of India (SEBI)' loading='lazy'><figcaption>the Securities and Exchange Board of India (SEBI)</figcaption></figure>
+<p><strong><u>About </u></strong><a href='https://www.thehindu.com/business/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/article71819678.ece' target='_blank' rel='noopener'>the Securities and Exchange Board of India (SEBI):</a></p>
+<ul>
+<li><strong><u>Establishment:</u></strong> 12 April 1988 as a non-statutory body.</li>
+<li><strong><u>Statutory status</u>:</strong> Granted in 1992 under the Securities and Exchange Board of India Act, 1992.</li>
+<li><strong><u>Headquarters:</u></strong> Mumbai, Maharashtra.</li>
+<li><strong><u>Administrative ministry</u>:</strong> Ministry of Finance.</li>
+<li><strong><u>Nature:</u></strong> Statutory regulatory body for the securities market in India.</li>
+<li><strong>Primary objectives:</strong>
+<ul>
+<li>Protect the interests of investors in securities.</li>
+<li>Promote the development of the securities market.</li>
+<li>Regulate the securities market and associated intermediaries.</li>
+</ul>
+</li>
+</ul>
+<p><a href='https://www.thehindu.com/business/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/article71819678.ece' target='_blank' rel='noopener'>Composition of SEBI</a></p>
+<p>Under Section 4 of the SEBI Act, 1992, the Board comprises nine members:</p>
+<div class="su-table su-table-alternate">
+<table>
+<tbody>
+<tr>
+<td><strong>Members</strong></td>
+<td><strong>Appointment or nomination</strong></td>
+</tr>
+<tr>
+<td>One Chairperson</td>
+<td>Appointed by the Central Government</td>
+</tr>
+<tr>
+<td>Two officials dealing with finance and company affairs</td>
+<td>Nominated by the Central Government</td>
+</tr>
+<tr>
+<td>One official of the RBI</td>
+<td>Nominated by the RBI</td>
+</tr>
+<tr>
+<td>Five other members, of whom at least three are whole-time members</td>
+<td>Appointed by the Central Government</td>
+</tr>
+</tbody>
+</table>
+
+<p><a href='https://www.insightsonindia.com/2024/08/12/discuss-the-powers-and-functions-of-sebi-what-are-the-major-issues-faced-by-the-regulatory-body-for-securities-and-commodity-markets-in-india/' target='_blank' rel='noopener'>Major functions of SEBI</a></p>
+<ul>
+<li><strong><u>Investor protection:</u></strong> Protects investors against fraudulent practices, market manipulation and unfair trading activities.</li>
+<li><strong><u>Market regulation</u>:</strong> Regulates stock exchanges, depositories, mutual funds, stockbrokers, credit rating agencies and other securities market intermediaries.</li>
+<li><strong><u>Prohibition of insider trading</u>:</strong> Prevents trading based on unpublished price-sensitive information in violation of applicable regulations.</li>
+<li><strong><u>Corporate takeovers</u>:</strong> Regulates substantial acquisition of shares and takeover of listed companies.</li>
+<li><strong><u>Investor education</u>:</strong> Promotes financial literacy, investor awareness and training of market intermediaries.</li>
+<li><strong><u>Market development:</u></strong> Encourages innovation, transparency, technological advancement and efficiency in securities markets.</li>
+<li><strong><u>Capital mobilisation:</u></strong> Regulates public issues, listing requirements and disclosure norms for companies raising capital.</li>
+</ul>
+<p>.</p></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/16/upsc-current-affairs-16-december-2026/#ffp-ca8' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='ffp-ca9' class='topic' data-k='2026-12-16|ffp-ca9' data-day='2026-12-16' data-group='Prelims in Focus' data-title='battery pack aadhaar system'><div class='tg'>Prelims in Focus</div><h3>Battery Pack Aadhaar System</h3><div class='tmeta'>Science and Technology · <a href='https://www.newindianexpress.com/business/2026/Jan/03/centre-proposes-unique-id-for-ev-batteries-to-boost-traceability-and-recycling' target='_blank' rel='noopener'>TNIE</a></div><div class='tbody'><p><strong><u>Context:</u></strong> The Ministry of Road Transport and Highways (MoRTH) has proposed a <a href='https://www.insightsonindia.com/2026/01/05/battery-pack-aadhaar-number-bpan/' target='_blank' rel='noopener'>Battery Pack Aadhaar Number (BPAN)</a> system to track electric and hybrid vehicle batteries throughout their lifecycle, from manufacturing to recycling.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Battery-Pack-Aadhaar-System.png' alt='Battery Pack Aadhaar System' loading='lazy'><figcaption>Battery Pack Aadhaar System</figcaption></figure>
+<p><strong><u>About the </u></strong><a href='https://www.insightsonindia.com/2026/01/05/battery-pack-aadhaar-number-bpan/' target='_blank' rel='noopener'>Battery Pack Aadhaar System</a></p>
+<ul>
+<li><strong><u>Nodal Ministry</u>:</strong> Ministry of Road Transport and Highways (MoRTH).</li>
+<li><strong><u>Legal framework</u>:</strong> Proposed through the insertion of Rule 137A in the Central Motor Vehicles Rules, 1989.</li>
+<li><strong><u>Objective:</u></strong> To ensure end-to-end traceability, transparency, accountability and sustainability in the battery ecosystem.</li>
+<li><strong><u>Unique identification:</u></strong> Each battery pack will receive a unique <strong>21-character alphanumeric Battery Pack Aadhaar Number (BPAN)</strong> linked to a QR code.</li>
+<li><strong><u>Coverage:</u></strong> Traction battery packs manufactured in India or imported for use in specified categories of electric and hybrid vehicles.</li>
+<li><strong><u>Technical standard</u>:</strong> Automotive Industry Standard (AIS-227) governs battery identification, digital architecture, data exchange and access requirements.</li>
+<li><strong><u>National registry:</u></strong> The Union Government will designate an agency to establish and operate the national battery registry.</li>
+<li><strong><u>Present status:</u></strong> The proposed rules are at the draft stage and have not yet acquired legal force.</li>
+</ul>
+<p><a href='https://www.thehindu.com/business/Industry/why-does-the-government-want-to-give-every-ev-battery-a-digital-identity-explained/article71817084.ece' target='_blank' rel='noopener'>Key features of the Battery Pack Aadhaar System</a></p>
+<ul>
+<li><strong><u>Lifecycle tracking</u>:</strong> Tracks batteries from raw material sourcing and manufacturing to usage, reuse, recycling and disposal.</li>
+<li><strong><u>Producer responsibility</u>:</strong> Battery producers will generate the BPAN, affix the QR code and upload prescribed information to the digital system.</li>
+<li><strong><u>Individual identification</u>:</strong> Each battery pack in a vehicle containing multiple battery packs will require a separate BPAN.</li>
+<li><strong><u>Circular economy</u>:</strong> Facilitates second-life applications, refurbishment, repurposing, remanufacturing and efficient recycling of batteries.</li>
+<li><strong><u>Vehicle registration:</u></strong> Form 20, used for vehicle registration, will include a declaration regarding traction battery fitment and its BPAN.</li>
+<li><strong><u>Carbon footprint:</u></strong> Records lifecycle emissions in kilograms of carbon dioxide equivalent per kilowatt-hour (kg CO₂e/kWh).</li>
+</ul>
+<p><strong><u>Types of data under the Battery Pack Aadhaar System</u></strong></p>
+<div class="su-table su-table-alternate">
+<table>
+<tbody>
+<tr>
+<td><strong>Data category</strong></td>
+<td><strong>Information covered</strong></td>
+</tr>
+<tr>
+<td>Static data</td>
+<td>Manufacturer, manufacturing date, battery chemistry, capacity, material composition and carbon footprint.</td>
+</tr>
+<tr>
+<td>Dynamic data</td>
+<td>Battery status, state of health and other parameters that change during its lifecycle.</td>
+</tr>
+</tbody>
+</table>
+
+<p><strong><u>Global initiatives for battery traceability</u></strong></p>
+<ul>
+<li><strong><u>European Union:</u></strong> Its Batteries Regulation mandates digital battery passports for EV batteries from February 2027.</li>
+<li><strong><u>China</u>:</strong> Introduced a national battery traceability framework in April 2026 to track power batteries throughout their lifecycle.</li>
+<li><strong><u>Global Battery Alliance (GBA):</u></strong> An industry-led global platform planning to launch its Battery Passport certification scheme in early 2027, focusing on responsible sourcing and sustainability.</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/16/upsc-current-affairs-16-december-2026/#ffp-ca9' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='map-ca9' class='topic' data-k='2026-12-16|map-ca9' data-day='2026-12-16' data-group='Mapping' data-title='colombia'><div class='tg'>Mapping</div><h3>Colombia</h3><div class='tmeta'>Geography — Places in the News · <a href='https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a' target='_blank' rel='noopener'>WSJ</a></div><div class='tbody'><p><strong><u>Context:</u></strong> Colombia has severed diplomatic relations with Cuba and Nicaragua, citing alleged human rights violations in the two countries, and directed their diplomatic personnel to leave.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Colombia_3.jpg' alt='Colombia' loading='lazy'><figcaption>Colombia</figcaption></figure>
+<p><strong><u>About </u></strong><strong><u>Colombia</u></strong><strong><u><a href='https://www.britannica.com/place/Colombia' target='_blank' rel='noopener'>:</a></u></strong></p>
+<ul>
+<li><a href='https://www.britannica.com/place/Colombia' target='_blank' rel='noopener'> Officia</a><strong><u>l name and location:</u></strong> Republic of Colombia, situated in northwestern South America and traversed by the Equator.</li>
+<li><strong><u>Capital and largest city</u>:</strong> Bogotá, located on a high plateau in the Eastern Andes.</li>
+<li><strong><u>Borders:</u></strong> Panama (northwest), Venezuela and Brazil (east), Ecuador and Peru (south); Caribbean Sea (north) and Pacific Ocean (west).</li>
+<li><strong><u>Independence</u>:</strong> 20 July 1810 (declaration of independence from Spanish rule); official language is Spanish and currency is the Colombian peso.</li>
+<li><strong><u>Administration:</u></strong> Comprises 32 departments and the Capital District of Bogotá.</li>
+<li><strong><u>Unique geographical feature</u>:</strong> It is the only South American country with coastlines along both the Pacific Ocean and the Caribbean Sea</li>
+</ul>
+<p><strong><u>Major geographical features</u></strong></p>
+<ul>
+<li><a href='https://www.britannica.com/place/Andes-Mountains' target='_blank' rel='noopener'>Andes Mountains:</a> Divided into three parallel ranges—Cordillera Occidental, Cordillera Central and Cordillera Oriental.</li>
+<li><strong><u>Highest peak:</u></strong> Pico Cristóbal Colón (approximately 5,730 m), situated in the Sierra Nevada de Santa Marta, an isolated coastal mountain range.</li>
+<li><strong><u>Llanos:</u></strong> Extensive tropical savanna grasslands in eastern Colombia, extending into Venezuela within the Orinoco Basin.</li>
+<li><strong><u>Amazon Basin</u>:</strong> Occupies southern and southeastern Colombia, characterised by dense tropical rainforests and rich biodiversity.</li>
+<li><strong><u>Darién Gap</u>:</strong> A densely forested and swampy region along the Colombia–Panama border that interrupts the Pan-American Highway.</li>
+<li><strong><u>Major rivers:</u></strong> Magdalena drains into the Caribbean Sea; Cauca is its major tributary. Meta and Guaviare belong to the Orinoco river system, while Putumayo and Caquetá belong to the Amazon river system.</li>
+<li><strong><u>Major volcanoes:</u></strong> Nevado del Ruiz, Galeras, Nevado del Huila and Nevado del Tolima; western Colombia forms part of the Pacific Ring of Fire.</li>
+<li><strong><u>Important islands</u>:</strong> San Andrés, Providencia and Santa Catalina in the Caribbean Sea; Malpelo and Gorgona in the Pacific Ocean.</li>
+<li><strong><u>Other geographical features:</u></strong> La Guajira Peninsula, Gulf of Urabá and the Chocó rainforest region.</li>
+</ul>
+<p><strong><u>Strategic and economic significance</u></strong></p>
+<ul>
+<li><strong><u>Petroleum resources</u>:</strong> Colombia is a significant South American producer of crude oil, with major reserves in the Llanos and Magdalena Valley basins.</li>
+<li><strong><u>Agricultural resources:</u></strong> Major agricultural products include coffee, bananas, sugarcane, oil palm, rice and cut flowers.</li>
+<li><strong><u>Maritime significance</u>:</strong> Its access to both the Caribbean Sea and Pacific Ocean facilitates international trade; Cartagena, Barranquilla and Buenaventura are important ports.</li>
+<li><strong>Biodiversity:</strong> Colombia is one of the world&#8217;s 17 megadiverse countries, encompassing Andean, Amazonian, Caribbean and Pacific ecosystems.</li>
+<li><strong><u>Andean Community (CAN):</u></strong><u> A</u> founding member of the regional organisation comprising Bolivia, Colombia, Ecuador and Peru.</li>
+<li><strong><u>Pacific Alliance</u>:</strong> A founding member of the economic integration grouping established in 2011, comprising Chile, Colombia, Mexico and Peru.</li>
+<li><strong><u>OECD membership:</u></strong> Joined the Organisation for Economic Co-operation and Development in 2020 as its 37th member.</li>
+<li><strong><u>Maritime dispute</u>:</strong> Colombia and Nicaragua have longstanding disputes over maritime boundaries surrounding the San Andrés and Providencia Archipelago in the western Caribbean Sea</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/16/upsc-current-affairs-16-december-2026/#map-ca9' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article>
+</div></div>
+<script>(function(){
+  var view=document.getElementById('ins-view');
+  if(!view||!window.JSON) return;
+  var cards=Array.prototype.slice.call(view.querySelectorAll('.topic'));
+  var q=document.getElementById('ins-q'), grp=document.getElementById('ins-group'), dayEl=document.getElementById('ins-day'), sortEl=document.getElementById('ins-sort'), hideEl=document.getElementById('ins-hide'), status=document.getElementById('ins-status');
+  var read={}; try{read=JSON.parse(localStorage.getItem('insights-read')||'{}')||{};}catch(e){read={};}
+  function save(){try{localStorage.setItem('insights-read',JSON.stringify(read));}catch(e){}}
+  var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function dayName(d){var p=String(d||'').split('-'); if(p.length!==3) return d||''; return parseInt(p[2],10)+' '+MON[parseInt(p[1],10)-1]+' '+p[0];}
+  function paint(c){
+    var on=!!read[c._k];
+    c.classList.toggle('read',on);
+    var btn=c.querySelector('.mark-read'); if(btn) btn.textContent=on?'Read ✓':'Mark read';
+  }
+  function toggleRead(c){ if(read[c._k]) delete read[c._k]; else read[c._k]=1; save(); paint(c); render(); }
+  cards.forEach(function(c,i){
+    c._day=c.getAttribute('data-day')||''; c._grp=c.getAttribute('data-group')||''; c._title=c.getAttribute('data-title')||''; c._k=c.getAttribute('data-k')||''; c._order=i;
+    c._hay=(c.textContent||'').toLowerCase();
+    var btn=c.querySelector('.mark-read');
+    if(btn) btn.addEventListener('click',function(){ toggleRead(c); });
+    c.addEventListener('click',function(e){ var a=e.target&&e.target.closest?e.target.closest('a'):null; if(a&&!read[c._k]){ read[c._k]=1; save(); paint(c); render(); } });
+    paint(c);
+  });
+  if(grp){
+    var groups=[], seenG={};
+    cards.forEach(function(c){ if(c._grp&&!seenG[c._grp]){seenG[c._grp]=1; groups.push(c._grp);} });
+    var og=document.createElement('option'); og.value=''; og.textContent='All sections ('+cards.length+')'; grp.appendChild(og);
+    groups.forEach(function(g){var o=document.createElement('option'); o.value=g; o.textContent=g; grp.appendChild(o);});
+  }
+  if(dayEl){
+    var ds=[], seenD={};
+    cards.forEach(function(c){ if(c._day&&!seenD[c._day]){seenD[c._day]=1; ds.push(c._day);} });
+    ds.sort().reverse();
+    var od=document.createElement('option'); od.value=''; od.textContent='All days ('+cards.length+')'; dayEl.appendChild(od);
+    ds.forEach(function(d){ var n=cards.filter(function(c){return c._day===d;}).length; var o=document.createElement('option'); o.value=d; o.textContent=dayName(d)+' ('+n+')'; dayEl.appendChild(o); });
+  }
+  function sortCards(){
+    if(!sortEl) return;
+    var list=cards.slice();
+    if(sortEl.value==='az') list.sort(function(a,b){return a._title.localeCompare(b._title);});
+    else if(sortEl.value==='old') list.sort(function(a,b){return a._day.localeCompare(b._day)||(a._order-b._order);});
+    else list.sort(function(a,b){return b._day.localeCompare(a._day)||(a._order-b._order);});
+    list.forEach(function(c){ view.appendChild(c); });
+  }
+  var hideRead=false;
+  function render(){
+    var terms=(q&&q.value||'').trim().toLowerCase().split(/\s+/).filter(Boolean);
+    var g=grp?grp.value:'', d=dayEl?dayEl.value:'', shown=0, nRead=0;
+    cards.forEach(function(c){
+      if(read[c._k]) nRead++;
+      var ok=true;
+      if(g&&c._grp!==g) ok=false;
+      if(d&&c._day!==d) ok=false;
+      if(hideRead&&read[c._k]) ok=false;
+      for(var k=0;ok&&k<terms.length;k++){ if(c._hay.indexOf(terms[k])===-1) ok=false; }
+      c.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    if(status) status.textContent='Showing '+shown+' of '+cards.length+' topics'+(nRead?' · '+nRead+' read':'');
+  }
+  if(q) q.addEventListener('input',render);
+  if(q) q.addEventListener('keydown',function(e){if(e.key==='Escape'){q.value='';render();}});
+  if(grp) grp.addEventListener('change',render);
+  if(dayEl) dayEl.addEventListener('change',render);
+  if(sortEl) sortEl.addEventListener('change',function(){sortCards();render();});
+  if(hideEl) hideEl.addEventListener('click',function(){hideRead=!hideRead; hideEl.classList.toggle('on',hideRead); hideEl.setAttribute('aria-pressed',hideRead?'true':'false'); render();});
+  sortCards(); render();
+})();</script>
+</main>
+<aside class='side'><div class='cal'><div class='cal-head'><button type='button' class='cal-prev' aria-label='Previous month'>‹</button><span class='cal-title'>Insights calendar</span><button type='button' class='cal-next' aria-label='Next month'>›</button></div><div class='cal-wd'><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div><div class='cal-grid'></div><div class='cal-note'>Number = items on that day. Click a highlighted day to open it.</div><script class='cal-data' type='application/json'>{"days": [["2026-12-28", 7], ["2026-12-26", 7], ["2026-12-25", 6], ["2026-12-24", 7], ["2026-12-23", 7], ["2026-12-22", 7], ["2026-12-21", 7], ["2026-12-19", 7], ["2026-12-18", 7], ["2026-12-17", 7], ["2026-12-16", 7], ["2026-12-15", 7], ["2026-12-14", 7], ["2026-12-12", 7], ["2026-12-11", 6]], "hrefs": {"2026-12-28": "2026-12-28.html", "2026-12-26": "2026-12-26.html", "2026-12-25": "2026-12-25.html", "2026-12-24": "2026-12-24.html", "2026-12-23": "2026-12-23.html", "2026-12-22": "2026-12-22.html", "2026-12-21": "2026-12-21.html", "2026-12-19": "2026-12-19.html", "2026-12-18": "2026-12-18.html", "2026-12-17": "2026-12-17.html", "2026-12-16": "2026-12-16.html", "2026-12-15": "2026-12-15.html", "2026-12-14": "2026-12-14.html", "2026-12-12": "2026-12-12.html", "2026-12-11": "2026-12-11.html"}, "today": "2026-12-28"}</script><div class='side-links'><a href='index.html'>All Insights days →</a></div></div><script>(function(){
+  var MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var roots=document.querySelectorAll('.cal');
+  if(!roots.length||!window.JSON) return;
+  Array.prototype.forEach.call(roots,function(root){
+    var dataEl=root.querySelector('script.cal-data');
+    if(!dataEl) return;
+    var cfg={}; try{cfg=JSON.parse(dataEl.textContent||'{}');}catch(e){return;}
+    var grid=root.querySelector('.cal-grid'), titleEl=root.querySelector('.cal-title');
+    if(!grid) return;
+    var byDay={}; (cfg.days||[]).forEach(function(row){byDay[row[0]]=row[1];});
+    var hrefs=cfg.hrefs||{}, today=cfg.today||'';
+    var start=today||Object.keys(byDay).sort().pop()||'';
+    var cur=start?parseInt(start.slice(0,4),10):new Date().getFullYear();
+    var mon=start?parseInt(start.slice(5,7),10)-1:new Date().getMonth();
+    function pad(n){return n<10?'0'+n:''+n;}
+    function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+    function draw(){
+      if(titleEl) titleEl.textContent=MON[mon]+' '+cur;
+      var first=new Date(cur,mon,1), lead=(first.getDay()+6)%7, dim=new Date(cur,mon+1,0).getDate();
+      var h='';
+      for(var i=0;i<lead;i++) h+='<span class="cal-day cal-blank"></span>';
+      for(var d=1;d<=dim;d++){
+        var ds=cur+'-'+pad(mon+1)+'-'+pad(d), n=byDay[ds]||0;
+        var cls='cal-day'+(ds===today?' cal-today':'');
+        if(n){h+='<a class="'+cls+' cal-has" href="'+esc(hrefs[ds]||'#')+'" title="'+n+' items on '+ds+'"><span>'+d+'</span><i>'+n+'</i></a>';}
+        else{h+='<span class="'+cls+'">'+d+'</span>';}
+      }
+      grid.innerHTML=h;
+    }
+    var prev=root.querySelector('.cal-prev'), next=root.querySelector('.cal-next');
+    if(prev) prev.addEventListener('click',function(){mon--; if(mon<0){mon=11;cur--;} draw();});
+    if(next) next.addEventListener('click',function(){mon++; if(mon>11){mon=0;cur++;} draw();});
+    draw();
+  });
+})();</script></aside>
+</div>
+<footer>InsightsIAS Prelims notes are copied from the daily current affairs post on insightsonindia.com for personal reading. <a href='../index.html'>Today</a> · <a href='../pib.html'>PIB</a> · <a href='index.html'>All Insights days</a> · <a href='../quiz.html'>Quiz</a> · <a href='../archive/index.html'>Archive</a></footer>
+</div></body></html>

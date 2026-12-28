@@ -1,0 +1,482 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>InsightsIAS Daily Quiz — 22 Dec 2026</title>
+<style>
+:root{--ink:#1a1a1a;--muted:#6b6b6b;--line:#e6e2da;--paper:#fcfbf8;--accent:#a4261f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Georgia,'Times New Roman',serif}
+.wrap{max-width:992px;margin:0 auto;padding:28px 20px 60px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 224px;gap:28px;align-items:start}
+.main{min-width:0;max-width:700px}
+.side{position:sticky;top:12px;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.side-links{font-size:12px;line-height:1.9;margin-top:10px}
+.side-links a{color:var(--accent);text-decoration:none;display:block}
+.side-links a:hover{text-decoration:underline}
+.cal{border:1px solid var(--line);border-radius:10px;padding:10px 10px 8px;background:#fff}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.cal-title{font-weight:700;font-size:13px}
+.cal button{font:600 14px/1 inherit;color:var(--muted);background:#fff;border:1px solid #d8d3c8;border-radius:6px;width:26px;height:26px;cursor:pointer;padding:0}
+.cal button:hover{border-color:var(--accent);color:var(--accent)}
+.cal-wd,.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
+.cal-wd span{font-size:10px;color:var(--muted);text-transform:uppercase;padding:2px 0}
+.cal-day{position:relative;display:flex;align-items:center;justify-content:center;height:27px;border-radius:6px;color:#a6a299;font-size:12px;text-decoration:none}
+.cal-has{background:#fbeae8;color:var(--accent);font-weight:700}
+.cal-has:hover{background:var(--accent);color:#fff}
+.cal-has i{position:absolute;top:1px;right:2px;font-style:normal;font-size:8px;font-weight:600;line-height:1;opacity:.85}
+.cal-today{outline:1px solid var(--accent)}
+.cal-note{font-size:11px;line-height:1.4;color:var(--muted);margin-top:6px}
+.tlist{list-style:none;padding:0;margin:10px 0 0;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.tlist li{border-bottom:1px solid var(--line);padding:9px 0}
+.tlist a{color:var(--ink);text-decoration:none;font-size:16px;line-height:1.35}
+.tlist a:hover{color:var(--accent)}
+.tlist .tg{display:inline-block;font:600 10px/1 inherit;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+.insights,.quizbox{font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.topic{border-bottom:1px solid var(--line);padding:18px 0}
+.topic .tg{font:600 10px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:5px}
+.topic h3{margin:0 0 4px;font-family:Georgia,'Times New Roman',serif;font-size:21px;line-height:1.3}
+.topic.read h3{color:#9a968e}
+.topic .tmeta{font:12px/1.5 inherit;color:var(--muted)}
+.topic .tmeta a{color:var(--accent);text-decoration:none}
+.topic .tbody{font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.6;color:#2b2925;margin-top:8px}
+.topic .tbody p{margin:8px 0}
+.topic .tbody ul,.topic .tbody ol{margin:8px 0;padding-left:22px}
+.topic .tbody li{margin:4px 0}
+.topic .tbody img{max-width:100%;height:auto;border-radius:6px}
+.topic .tbody figure{margin:10px 0}
+.topic .tbody figcaption{font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin-top:3px}
+.topic .tbody table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0;display:block;overflow-x:auto}
+.topic .tbody th,.topic .tbody td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.topic .tbody a{color:var(--accent)}
+.row-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:10px;font:12px/1.4 inherit}
+.row-actions a{color:var(--accent);text-decoration:none}
+.row-actions button{font:600 12px/1 inherit;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:7px;padding:7px 9px;cursor:pointer}
+.row-actions button:hover{border-color:var(--accent);color:var(--accent)}
+.topic.read .row-actions button{background:#f3f1ec}
+.q{border-bottom:1px solid var(--line);padding:16px 0}
+.qnum{font:600 10px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.qtext{font-family:Georgia,serif;font-size:17px;line-height:1.5}
+.qtext p,.qpart p,.qprompt p{margin:4px 0}
+.qpart{font-family:Georgia,serif;font-size:16px;line-height:1.5;color:#3d3a35;padding-left:12px;border-left:2px solid var(--line);margin:6px 0}
+.qprompt{font-family:Georgia,serif;font-size:16px;line-height:1.5;margin:6px 0 2px}
+.opts{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.opt{display:flex;gap:9px;align-items:flex-start;border:1px solid #e2ded6;border-radius:8px;padding:9px 10px;cursor:pointer;font-size:15px;line-height:1.45;background:#fff}
+.opt:hover{border-color:#c9c3b8}
+.opt input{margin:3px 0 0;flex:0 0 auto}
+.opt .ltr{font-weight:700;color:var(--muted);flex:0 0 auto}
+.opt .otxt p{margin:0}
+.opt.picked{border-color:#8b877f}
+.opt.correct{border-color:#2e7d32;background:#eef7ee}
+.opt.correct .ltr{color:#2e7d32}
+.opt.wrong{border-color:#b3261e;background:#fbeeee}
+.opt.wrong .ltr{color:#b3261e}
+.qa{display:flex;align-items:center;gap:12px;margin-top:9px}
+.qa button{font:600 12px/1 inherit;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:7px;padding:7px 9px;cursor:pointer}
+.qa button:hover{border-color:var(--accent);color:var(--accent)}
+.qres{font-size:12px;color:var(--muted)}
+.q .expl{margin-top:10px;padding:10px 12px;background:#f6f3ed;border-radius:8px;font-size:15px;line-height:1.55;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.q .expl .ansline{font-weight:700;color:var(--accent);margin-bottom:4px}
+.q .expl ul{margin:6px 0;padding-left:20px}
+.q .expl p{margin:6px 0}
+.q .expl img{max-width:100%;height:auto}
+.qres-box{border:1px solid var(--line);border-radius:10px;padding:14px;margin:16px 0;background:#fff}
+.qres-big{font:700 30px/1.1 inherit;color:var(--accent)}
+.qres-big small{font-size:14px;color:var(--muted);font-weight:400}
+.qres-sub{font-size:13px;color:#444;margin-top:4px}
+.qres-msg{font-size:14px;margin-top:6px}
+.qres-box button{margin-top:10px;font:600 13px/1 inherit;color:#fff;background:var(--accent);border:0;border-radius:8px;padding:9px 12px;cursor:pointer}
+.quizbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.quizbar .timer{font:700 18px/1 inherit;font-variant-numeric:tabular-nums;color:var(--ink);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:7px 10px}
+.quizbar .timer.low{color:var(--accent);border-color:var(--accent)}
+.quizbar button[type=submit],.quizbar .submit{font:600 13px/1 inherit;color:#fff;background:var(--accent);border:0;border-radius:8px;padding:10px 14px;cursor:pointer}
+.quizbar .submit:disabled{opacity:.55;cursor:default}
+.qhist{list-style:none;padding:0;margin:8px 0 0}
+.qhist li{border-bottom:1px solid var(--line)}
+.qhist a{display:flex;justify-content:space-between;gap:10px;padding:10px 0;color:var(--ink);text-decoration:none;font-size:14px}
+.qhist a:hover{color:var(--accent)}
+.qhist span{color:var(--muted)}
+header{border-bottom:2px solid var(--ink);padding-bottom:14px}
+.kicker{font:600 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+h1{font-size:30px;line-height:1.15;margin:0 0 8px;font-weight:700}
+.date{font:14px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted)}
+nav{font:13px/1 -apple-system,'Segoe UI',Arial,sans-serif;margin:12px 0 0}
+nav a{color:var(--muted);text-decoration:none;margin-right:16px}
+nav a:hover{color:var(--ink)}
+.notice{font:14px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);padding:14px 0 0}
+h2{font:700 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:34px 0 4px;padding-bottom:8px;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+h2.must{color:var(--accent);border-bottom-color:var(--accent)}
+h2 span{font-weight:400}
+h3.sub{font:700 11px/1.3 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#444;margin:22px 0 0}
+.note{font:13px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin:8px 0 0}
+article{padding:16px 0;border-bottom:1px solid var(--line)}
+.tag{font:600 11px/1 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+article a.title{color:var(--ink);text-decoration:none;font-size:19px;line-height:1.3;font-weight:700}
+article a.title:hover{color:var(--accent)}
+article p{margin:6px 0 0;color:#3d3a35;font-size:16px;line-height:1.55}
+.meta{font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin-top:8px}
+.meta .src{font-weight:600;color:#444;text-transform:uppercase;letter-spacing:.04em}
+.meta a{color:var(--accent);text-decoration:none;margin-left:10px}
+.cover{font:12px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;margin-top:5px;color:#555}
+.cover .also{font-weight:600}
+.cover .prep{color:var(--accent);margin-left:6px}
+footer{margin-top:44px;font:13px/1.6 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+ul.archive{list-style:none;padding:0;margin:24px 0 0;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+ul.archive li{border-bottom:1px solid var(--line)}
+ul.archive a{display:flex;justify-content:space-between;padding:13px 0;color:var(--ink);text-decoration:none;font-size:16px}
+ul.archive a:hover{color:var(--accent)}
+ul.archive span{color:var(--muted);font-size:13px}
+.pib-note{font:13px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin:8px 0 2px}
+.pib-note a{color:var(--accent);text-decoration:none;margin-left:4px}
+.pib,.news{font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);padding:10px 0 8px;border-bottom:1px solid var(--line);margin-top:14px}
+.bar .row{display:flex;gap:8px;flex-wrap:wrap}
+.bar input[type=search]{flex:1 1 200px;min-width:0;font:15px/1.4 inherit;color:var(--ink);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:8px 10px;outline:none;-webkit-appearance:none}
+.bar input[type=search]:focus{border-color:var(--accent);box-shadow:0 0 0 2px rgba(164,38,31,.12)}
+.bar select{font:14px/1.4 inherit;color:var(--ink);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:8px;max-width:100%}
+.bar button{font:600 13px/1 -apple-system,'Segoe UI',Arial,sans-serif;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:9px 11px;cursor:pointer}
+.bar button:hover{border-color:var(--accent);color:var(--accent)}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.bar-status{font:13px/1.4 inherit;color:var(--muted);margin-top:7px}
+.pib details{border-bottom:1px solid var(--line)}
+.pib details>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;font:700 11px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:13px 0 10px;user-select:none}
+.pib details>summary::-webkit-details-marker{display:none}
+.pib details>summary:hover{color:var(--accent)}
+.pib details>summary .chev{display:inline-block;width:13px;transition:transform .15s;color:var(--accent)}
+.pib details[open]>summary .chev{transform:rotate(90deg)}
+.pib details>summary .cnt{font-weight:600;letter-spacing:0;color:var(--muted);font-size:12px}
+.pib ul{list-style:none;margin:0;padding:0 0 6px}
+.pib li{border-top:1px solid var(--line)}
+.pib li a{display:block;padding:9px 0;color:var(--ink);text-decoration:none;font-size:16px;line-height:1.4}
+.pib li a:hover{color:var(--accent)}
+.pib li.read a{color:#9a968e}
+.pib li.read a:hover{color:var(--accent)}
+.pib .min{display:block;font:600 10px/1.3 inherit;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.empty{font:14px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);padding:18px 0}
+mark{background:#fde9a8;color:inherit;padding:0 1px;border-radius:2px}
+@media(max-width:880px){.layout{display:flex;flex-direction:column;align-items:stretch;gap:10px}.side{order:-1;position:static;width:auto}.main{max-width:none;width:auto;align-self:stretch}}
+@media(max-width:520px){h1{font-size:25px}article a.title{font-size:18px}body{font-size:16px}}
+
+[hidden]{display:none!important}
+.sync{position:relative;font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;margin-top:8px;color:var(--muted);font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.sync>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:#fff;color:#555;user-select:none;max-width:100%}
+.sync>summary::-webkit-details-marker{display:none}
+.sync>summary:hover{border-color:var(--accent);color:var(--ink)}
+.sync .dot{width:7px;height:7px;border-radius:50%;background:#2e7d32;flex:0 0 auto}
+.sync .dot.warn{background:#c77700}
+.sync-panel{position:absolute;left:0;top:calc(100% + 6px);z-index:40;width:min(720px,88vw);background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);padding:12px 14px;color:var(--ink);font-size:12px;line-height:1.45}
+.sync-line{margin-bottom:7px}
+.sync-wrap{overflow-x:auto}
+.sync-panel table{width:100%;border-collapse:collapse;font-size:11.5px}
+.sync-panel th,.sync-panel td{text-align:left;border-top:1px solid var(--line);padding:5px 6px;vertical-align:top}
+.sync-panel th{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;border-top:0;white-space:nowrap}
+.sync-panel td.st-ok{color:#2e7d32;font-weight:600}
+.sync-panel td.st-warn{color:#b26a00;font-weight:600}
+.sync-panel td.st-fail{color:#b3261e;font-weight:600}
+.sync-panel td.st-off{color:#9a968e}
+.sync-panel .err{color:#8a2a22;min-width:140px}
+.sync-note{margin-top:8px;color:var(--muted);font-size:11px}
+.reader{font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.reader .bar{margin-top:8px}
+.seg{display:inline-flex;border:1px solid #d8d3c8;border-radius:8px;overflow:hidden;background:#fff}
+.seg button{font:600 13px/1 inherit;border:0;background:transparent;color:#555;padding:9px 12px;border-radius:0;cursor:pointer}
+.seg button+button{border-left:1px solid #d8d3c8}
+.seg button:hover{color:var(--accent)}
+.seg button.on{background:var(--accent);color:#fff}
+.bar select#day-nav{max-width:200px}
+.rev-btn{white-space:nowrap}
+.rev-panel{border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px 14px;margin:12px 0;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.rev-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font:13px/1.4 inherit}
+.rev-head .rev-acts{display:inline-flex;gap:6px;flex-wrap:wrap}
+.rev-head button,.rev-item button{font:600 12px/1 inherit;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:7px;padding:7px 9px;cursor:pointer}
+.rev-head button:hover,.rev-item button:hover{border-color:var(--accent);color:var(--accent)}
+.rev-item{border-top:1px solid var(--line);padding:10px 0;font-size:14px;margin-top:6px}
+.rev-item .rt{font-weight:700;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.4}
+.rev-item .rt:hover{color:var(--accent)}
+.rev-item .rmeta{font-size:11px;color:var(--muted);margin:3px 0;text-transform:capitalize}
+.rev-item p{margin:4px 0;font-size:13px;color:#3d3a35}
+.rev-item ul{margin:4px 0 4px 18px;padding:0;font-size:13px}
+.rev-item .rlinks{font-size:12px;margin:4px 0}
+.rev-item .rlinks a{color:var(--accent);text-decoration:none;margin-right:10px}
+.rev-item button{margin-top:5px}
+.story{padding:18px 0;border-bottom:1px solid var(--line)}
+.story.read h3 a{color:#9a968e}
+.story h3{margin:0 0 6px;font-family:Georgia,'Times New Roman',serif;font-size:21px;line-height:1.3}
+.story h3 a{color:var(--ink);text-decoration:none}
+.story h3 a:hover{color:var(--accent)}
+.story .sum{margin:4px 0 0;font-size:16px;line-height:1.55;color:#3d3a35;font-family:Georgia,'Times New Roman',serif}
+.take{border-left:3px solid var(--accent);background:#faf6f0;border-radius:0 8px 8px 0;padding:9px 12px;margin:10px 0;font-size:14px;line-height:1.5;color:#3a352e}
+.take .th{font:700 10px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
+.take p{margin:0 0 4px}
+.take ul{margin:4px 0 0;padding-left:18px}
+.take li{margin:2px 0}
+.imp{display:inline-block;font:700 9px/1 inherit;letter-spacing:.08em;text-transform:uppercase;padding:3px 6px;border-radius:999px;border:1px solid #d8d3c8;color:#666;background:#fff;margin-left:6px;vertical-align:1px}
+.imp.major{background:#a4261f;border-color:#a4261f;color:#fff}
+.imp.standard{color:var(--accent);border-color:#e3b7b3}
+.story .srcs{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.6}
+.story .srcs .lbl{font-weight:600;color:#555}
+.story .srcs a{color:var(--accent);text-decoration:none;margin-right:8px}
+.story .srcs a:hover{text-decoration:underline}
+.story details.reps{font-size:12px;color:var(--muted);margin-top:4px}
+.story details.reps summary{cursor:pointer;color:#555}
+.story details.reps summary:hover{color:var(--accent)}
+.story details.reps ul{margin:6px 0 0;padding-left:18px;line-height:1.53}
+.story details.reps li{margin:3px 0}
+.story details.reps a{color:var(--ink);text-decoration:none}
+.story details.reps a:hover{color:var(--accent)}
+.story.promoted{border-bottom-color:#e3d6c2}
+.notice-box{border:1px solid #e6c98a;background:#fdf7e8;border-radius:9px;padding:11px 12px;font-size:13px;line-height:1.5;margin:14px 0;color:#5a4a24}
+.notice-box button{font:600 12px/1 inherit;color:#fff;background:var(--accent);border:0;border-radius:7px;padding:8px 10px;cursor:pointer;margin-left:4px}
+#smart-list h3.sub{margin:18px 0 0}
+.tray{margin:26px 0 0;border:1px solid var(--line);border-radius:10px;background:#fff}
+.tray>summary{cursor:pointer;list-style:none;padding:11px 13px;font:700 12px/1.4 inherit;letter-spacing:.03em;color:#555;display:flex;justify-content:space-between;gap:8px;align-items:center;user-select:none}
+.tray>summary::-webkit-details-marker{display:none}
+.tray>summary .cnt{font-weight:400;color:var(--muted);letter-spacing:0;font-size:11px}
+.tray>summary:hover{color:var(--accent)}
+#tray-list{padding:0 13px 4px}
+.wire{list-style:none;margin:8px 0 0;padding:0}
+.wire li.wi{border-bottom:1px solid var(--line);padding:12px 0}
+.wire li.wi:last-child{border-bottom:0}
+.wi-top{font:600 10px/1.3 inherit;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;margin-bottom:3px}
+.wi-top .wtag{color:var(--accent)}
+.wi.read .wt{color:#9a968e}
+.wt{display:block;color:var(--ink);text-decoration:none;font:700 16px/1.38 -apple-system,'Segoe UI',Arial,sans-serif}
+.wt:hover{color:var(--accent)}
+.wx{margin:4px 0 0;color:#3d3a35;font-size:14px;line-height:1.5}
+.wi .row-actions{margin-top:6px;gap:8px}
+.row-actions button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+#full-view .wire{margin-top:14px}
+.more-row{padding:12px 0;text-align:center}
+.more-row button{font:600 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--accent);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:8px 12px;cursor:pointer}
+.more-row button:hover{border-color:var(--accent)}
+</style></head><body><div class='wrap'>
+<header><div class='kicker'>UPSC Daily · Quiz</div>
+<h1>InsightsIAS Daily Quiz</h1><div class='date'>Tuesday, 22 December 2026 · 10 questions</div>
+<details class='sync'><summary><span class='dot'></span>Synced 28 Dec 2026, 6:55 PM IST · 14/14 sources OK · AI off</summary><div class='sync-panel'><div class='sync-line'><b>Last sync:</b> 28 Dec 2026, 6:55 PM IST · <b>Raw items in today's wire:</b> 1711</div><div class='sync-line'><b>AI curation:</b> off — no API key found. Add LLM_API_KEY to turn on Smart Exam View (see README).</div><div class='sync-line'><b>PIB freshness:</b> 65 releases stored for today (28 Dec 2026).</div><div class='sync-wrap'><table><thead><tr><th>Source</th><th>Status</th><th>Fetched</th><th>New</th><th>Last OK (IST)</th><th>Note</th></tr></thead><tbody><tr><td><b>PIB</b></td><td class='st-ok'>OK</td><td>65</td><td>4</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>today: 65 releases · 65 releases (5 without publish time)</td></tr><tr><td><b>The Hindu</b></td><td class='st-ok'>OK</td><td>235</td><td>7</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>4/4 feeds OK</td></tr><tr><td><b>Indian Express</b></td><td class='st-ok'>OK</td><td>1200</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>6/6 feeds OK</td></tr><tr><td><b>PRS Legislative Research</b></td><td class='st-ok'>OK</td><td>20</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>20 articles</td></tr><tr><td><b>Down To Earth</b></td><td class='st-ok'>OK</td><td>4</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Mongabay India</b></td><td class='st-ok'>OK</td><td>20</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Business Standard</b></td><td class='st-ok'>OK</td><td>35</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Mint</b></td><td class='st-ok'>OK</td><td>35</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>RBI</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>MEA</b></td><td class='st-ok'>OK</td><td>30</td><td>1</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>30 releases</td></tr><tr><td><b>ISRO</b></td><td class='st-ok'>OK</td><td>25</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>25 press releases</td></tr><tr><td><b>InsightsIAS</b></td><td class='st-ok'>OK</td><td>5</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>ForumIAS</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Civilsdaily</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr></tbody></table></div><div class='sync-note'>Fetched = items returned by this run. New = items added to the wire today. No fetched item is deleted: older items stay in the archive and in Full Wire for their day.</div></div></details>
+<nav><a href='../index.html'>Today</a><a href='../pib.html'>PIB</a><a href='../insights.html'>Insights</a><a href='../quiz.html'>Quiz</a><a href='../archive/index.html'>Archive</a></nav>
+</header>
+<div class='layout'><main class='main'>
+<p class='pib-note'><b>Today's quiz is not out yet.</b> This is the latest quiz, from 22 Dec 2026. Pick an option, then submit to see your score and full solutions. <a href='https://www.insightsonindia.com/2026/12/22/upsc-current-affairs-quiz-22-december-2026-daily-prelims-quiz/' target='_blank' rel='noopener'>Open on InsightsIAS →</a></p>
+<div class='quizbox' id='quiz' data-day='2026-12-22' data-tl='960'>
+<div class='quizbar'>
+<span class='timer' id='quiz-timer'>16:00</span>
+<button type='button' class='submit' id='quiz-submit'>Submit answers</button>
+<span class='qres' id='quiz-status'></span>
+</div>
+<div id='quiz-result' hidden></div>
+<p class='pib-note' id='quiz-best'></p>
+<div id='quiz-view'>
+<div class='q' data-i='0' data-ans='c' data-pos='2' data-neg='0.66'><div class='qnum'>Question 1</div><div class='qtext'><p>With reference to the Rajya Sabha in India and the House of Lords in the United Kingdom, consider the following statements:</p></div><div class='qpart'><p>In both countries, a Money Bill can become law without the upper House agreeing to its contents.</p></div><div class='qpart'><p>In both countries, the lower House can resolve a deadlock over an ordinary public Bill by passing it again under the same procedure used for Money Bills.</p></div><div class='qpart'><p>Most members of the Rajya Sabha are indirectly elected, whereas most members of the House of Lords are appointed.</p></div><div class='qprompt'><p>Which of the statements given above are correct?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q0' value='a'><span class='ltr'>A</span><span class='otxt'><p>1 and 2 only</p></span></label><label class='opt' data-k='b'><input type='radio' name='q0' value='b'><span class='ltr'>B</span><span class='otxt'><p>2 and 3 only</p></span></label><label class='opt' data-k='c'><input type='radio' name='q0' value='c'><span class='ltr'>C</span><span class='otxt'><p>1 and 3 only</p></span></label><label class='opt' data-k='d'><input type='radio' name='q0' value='d'><span class='ltr'>D</span><span class='otxt'><p>1, 2 and 3</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: C</div><ul>
+<li><strong>Statement 1 is correct.</strong> Under Article 109 of India’s Constitution, the Rajya Sabha may recommend changes to a Money Bill. The Lok Sabha may reject them. If the Bill is not returned within fourteen days, it is deemed passed in the form approved by the Lok Sabha.</li>
+<li>In the United Kingdom, a certified Money Bill satisfying the Parliament Act conditions may proceed to Royal Assent if the Lords do not pass it unchanged within one month.</li>
+<li><strong>Statement 2 is incorrect.</strong> In India, an ordinary Bill generally requires agreement between the Houses. Article 108 permits a joint sitting in specified circumstances. In Britain, overriding the Lords on eligible ordinary public Bills requires a different procedure involving successive sessions.</li>
+<li><strong>Statement 3 is correct.</strong> Elected members of State Legislative Assemblies elect State representatives to the Rajya Sabha. The President nominates some members. Appointed life peers constitute the majority in the House of Lords.</li>
+</ul></div></div><div class='q' data-i='1' data-ans='b' data-pos='2' data-neg='0.66'><div class='qnum'>Question 2</div><div class='qtext'><p>An eligible rural worker applies in advance for employment under the VB–G RAM G Act, 2025. The requested work period falls outside the notified agricultural break. In this context Consider the following statements:</p></div><div class='qpart'><p>The period for providing work runs from the date of receipt of the application even if work is sought from a later date.</p></div><div class='qpart'><p>If work is provided beyond five kilometres from the applicant’s village, it must be within the same block and attract extra wages.</p></div><div class='qpart'><p>The State Government bears expenditure exceeding its normative allocation.</p></div><div class='qprompt'><p>Which of the statements given above are correct?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q1' value='a'><span class='ltr'>A</span><span class='otxt'><p>1 and 2 only</p></span></label><label class='opt' data-k='b'><input type='radio' name='q1' value='b'><span class='ltr'>B</span><span class='otxt'><p>2 and 3 only</p></span></label><label class='opt' data-k='c'><input type='radio' name='q1' value='c'><span class='ltr'>C</span><span class='otxt'><p>1 and 3 only</p></span></label><label class='opt' data-k='d'><input type='radio' name='q1' value='d'><span class='ltr'>D</span><span class='otxt'><p>1, 2 and 3</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: B</div><ul>
+<li><strong>Statement 1 is incorrect.</strong> Section 11 compares the date of receipt of the application with the date from which work is sought. The later date determines when the period of fifteen days begins.</li>
+<li>If a worker applies in March for a period of employment beginning in April, the administration need not offer work in March. Failure to provide work within the applicable period creates an entitlement to unemployment allowance, subject to statutory conditions. The State Government bears this liability.</li>
+<li><strong>Statement 2 is correct.</strong> Schedule II directs authorities to provide work within five kilometres of the village wherever possible. Beyond that radius, work must remain within the block. Workers receive an additional ten per cent of the wage rate towards transport and living expenses.</li>
+<li><strong>Statement 3 is correct.</strong> The Centre and States share programme costs under the prescribed formula. The State concerned bears expenditure above its normative allocation under the Act.</li>
+</ul></div></div><div class='q' data-i='2' data-ans='a' data-pos='2' data-neg='0.66'><div class='qnum'>Question 3</div><div class='qtext'><p>A State supports an armed group operating abroad. The group uses inexpensive commercial drones to attack a conventionally superior force. India’s PRAHAAR strategy identifies cross-border use of drones as a security concern. Which one of the following best describes the situation given above?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q2' value='a'><span class='ltr'>A</span><span class='otxt'><p>The sponsorship illustrates proxy warfare, while the choice of tactics may illustrate asymmetric warfare.</p></span></label><label class='opt' data-k='b'><input type='radio' name='q2' value='b'><span class='ltr'>B</span><span class='otxt'><p>The sponsorship illustrates asymmetric warfare, while the use of remotely operated equipment establishes proxy warfare.</p></span></label><label class='opt' data-k='c'><input type='radio' name='q2' value='c'><span class='ltr'>C</span><span class='otxt'><p>The group’s operational autonomy rules out proxy warfare, although its tactics may be asymmetric.</p></span></label><label class='opt' data-k='d'><input type='radio' name='q2' value='d'><span class='ltr'>D</span><span class='otxt'><p>The commercial origin of the drones establishes proxy warfare, while the sponsor’s military strength determines whether the tactics are asymmetric.</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: A</div><ul>
+<li><strong>Option (a) is correct.</strong> Proxy warfare concerns the relationship between a sponsor and an intermediary. A State may support an armed group with money, training, equipment or intelligence to pursue its objectives abroad without committing its own forces directly.</li>
+<li><strong>Asymmetric warfare</strong> concerns how opponents exploit differences in capabilities. An armed group may use inexpensive equipment to threaten assets that are costly to protect. The relevant feature is the advantage gained by avoiding a direct contest of conventional strength.</li>
+<li><strong>Options (b) and (d)</strong> confuse the equipment with the relationship. Remote operation describes how a drone is controlled. Its commercial origin tells us little about who sponsors the operator.</li>
+<li><strong>Option (c) is incorrect</strong> because a sponsored group can retain discretion over individual operations. The Ministry of Home Affairs issued PRAHAAR as India’s national counterterrorism policy and strategy. It recognises the use of drones by handlers across the border to facilitate terrorist activities.</li>
+</ul></div></div><div class='q' data-i='3' data-ans='d' data-pos='2' data-neg='0.66'><div class='qnum'>Question 4</div><div class='qtext'><p>With reference to Chilika Lake and the Ramsar Convention, consider the following statements:</p></div><div class='qpart'><p>A wetland must be placed on the Montreux Record before it can be designated a Ramsar Site.</p></div><div class='qpart'><p>Chilika Lake ceased to be a Ramsar Site when it was removed from the Montreux Record.</p></div><div class='qpart'><p>A wetland can enter the Montreux Record only after a change in its ecological character has been documented as having occurred.</p></div><div class='qprompt'><p>How many of the above statements are correct?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q3' value='a'><span class='ltr'>A</span><span class='otxt'><p>Only one</p></span></label><label class='opt' data-k='b'><input type='radio' name='q3' value='b'><span class='ltr'>B</span><span class='otxt'><p>Only two</p></span></label><label class='opt' data-k='c'><input type='radio' name='q3' value='c'><span class='ltr'>C</span><span class='otxt'><p>All three</p></span></label><label class='opt' data-k='d'><input type='radio' name='q3' value='d'><span class='ltr'>D</span><span class='otxt'><p>None</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: D</div><ul>
+<li><strong>Statement 1 is incorrect.</strong> The Ramsar List identifies wetlands of international importance. The Montreux Record draws attention to particular wetlands already included in that list where human activities threaten their ecological character.</li>
+<li><strong>Statement 2 is incorrect.</strong> Chilika Lake retained its designation as a wetland of international importance after leaving the Montreux Record. The two registers serve different purposes, so removal from one does not entail removal from the other.</li>
+<li>At Chilika, sediment accumulation restricted water exchange with the sea. Changes in salinity affected fisheries and other ecological processes. Restoration measures included opening a new mouth to improve tidal exchange. A Ramsar Advisory Mission subsequently assessed the recovery of the lagoon.</li>
+<li><strong>Statement 3 is incorrect.</strong> The Record covers adverse changes that have occurred, are occurring or are likely to occur because of technological developments, pollution or other human interference. This allows attention to emerging threats before the anticipated damage becomes established.</li>
+</ul></div></div><div class='q' data-i='4' data-ans='b' data-pos='2' data-neg='0.66'><div class='qnum'>Question 5</div><div class='qtext'><p>With reference to drone operations and defence innovation in India, consider the following pairs:</p>
+<table>
+<thead>
+<tr>
+<th>Initiative or provision</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Innovations for Defence Excellence (iDEX)</td>
+<td>Supports development of solutions to challenges identified by defence users</td>
+</tr>
+<tr>
+<td>2. Digital Sky airspace map</td>
+<td>Shows geographical restrictions applicable to drone flights</td>
+</tr>
+<tr>
+<td>3. Yellow zone under the Drone Rules, 2021</td>
+<td>Requires permission from the Central Government in place of the air traffic control authority</td>
+</tr>
+<tr>
+<td>4. Green zone under the Drone Rules, 2021</td>
+<td>Exempts the operator from checking restrictions before a flight</td>
+</tr>
+</tbody>
+</table></div><div class='qprompt'><p>How many of the above pairs are correctly matched?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q4' value='a'><span class='ltr'>A</span><span class='otxt'><p>Only one</p></span></label><label class='opt' data-k='b'><input type='radio' name='q4' value='b'><span class='ltr'>B</span><span class='otxt'><p>Only two</p></span></label><label class='opt' data-k='c'><input type='radio' name='q4' value='c'><span class='ltr'>C</span><span class='otxt'><p>Only three</p></span></label><label class='opt' data-k='d'><input type='radio' name='q4' value='d'><span class='ltr'>D</span><span class='otxt'><p>All four</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: B</div><ul>
+<li><strong>Pair 1 is correctly matched.</strong> Through iDEX, defence users identify problems and invite innovators to develop solutions. Startups and other eligible participants can receive support to build and test prototypes, including unmanned systems.</li>
+<li><strong>Pair 2 is correctly matched.</strong> The airspace map helps a remote pilot determine which restrictions apply at a proposed location and altitude. A pilot planning to fly near an airport must consider both horizontal distance and intended height.</li>
+<li><strong>Pair 3 is incorrectly matched.</strong> Operations in a yellow zone require permission from the air traffic control authority concerned. The Central Government is the authority specified for permission to operate in a red zone.</li>
+<li><strong>Pair 4 is incorrectly matched.</strong> A flight within the permitted limits of a green zone generally requires no prior airspace permission. The remote pilot must nevertheless check the current airspace map before commencing operations because restrictions can change between successive flights over the same location.</li>
+</ul></div></div><div class='q' data-i='5' data-ans='c' data-pos='2' data-neg='0.66'><div class='qnum'>Question 6</div><div class='qtext'><p>Consider the following countries in eastern Africa:</p></div><div class='qpart'><p>Eritrea</p></div><div class='qpart'><p>Uganda</p></div><div class='qpart'><p>Djibouti</p></div><div class='qpart'><p>Tanzania</p></div><div class='qpart'><p>South Sudan</p></div><div class='qprompt'><p>A traveller crossing directly from Ethiopia into a neighbouring country by land could enter which of the countries listed above?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q5' value='a'><span class='ltr'>A</span><span class='otxt'><p>1, 2 and 3 only</p></span></label><label class='opt' data-k='b'><input type='radio' name='q5' value='b'><span class='ltr'>B</span><span class='otxt'><p>2, 4 and 5 only</p></span></label><label class='opt' data-k='c'><input type='radio' name='q5' value='c'><span class='ltr'>C</span><span class='otxt'><p>1, 3 and 5 only</p></span></label><label class='opt' data-k='d'><input type='radio' name='q5' value='d'><span class='ltr'>D</span><span class='otxt'><p>1, 3, 4 and 5 only</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: C</div><ul>
+<li><strong>Eritrea</strong> shares Ethiopia’s northern frontier. Its coastline extends along the western shores of the Red Sea. A traveller moving north from Ethiopia can therefore enter Eritrea directly, although Ethiopia itself has no coastline.</li>
+<li><strong>Djibouti</strong> lies to the northeast of Ethiopia, near the southern entrance to the Red Sea. The transport corridor linking Addis Ababa with the port of Djibouti crosses their common frontier.</li>
+<li><strong>South Sudan</strong> borders Ethiopia to the west and southwest. Sudan also shares a separate frontier with Ethiopia farther north. The Ethiopian frontier with South Sudan lies north of the point where the borders of Ethiopia, South Sudan and Kenya meet.</li>
+<li><strong>Uganda</strong> lies beyond the Ethiopian frontier. South Sudan and Kenya meet between Ethiopia and Uganda. <strong>Tanzania</strong> lies farther south, beyond Kenya. Neither country shares a land boundary with Ethiopia. Tracing the boundary clockwise from Eritrea gives Djibouti, Somalia, Kenya, South Sudan and Sudan before returning to Eritrea.</li>
+</ul>
+<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/Ethiopia_4.jpg' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Ethiopia_4.jpg' alt='' loading='lazy'></a></p></div></div><div class='q' data-i='6' data-ans='a' data-pos='2' data-neg='0.66'><div class='qnum'>Question 7</div><div class='qtext'><p>Under the Wild Life (Protection) Act, 1972, a proposal involves diverting a corridor linking two tiger reserves to an ecologically unsustainable use. Which one of the following sets out the conditions specified in Section 38O for such an exception?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q6' value='a'><span class='ltr'>A</span><span class='otxt'><p>Public interest, approval of the National Board for Wild Life and advice of the National Tiger Conservation Authority</p></span></label><label class='opt' data-k='b'><input type='radio' name='q6' value='b'><span class='ltr'>B</span><span class='otxt'><p>Public interest, approval of the National Tiger Conservation Authority and advice of the National Board for Wild Life</p></span></label><label class='opt' data-k='c'><input type='radio' name='q6' value='c'><span class='ltr'>C</span><span class='otxt'><p>Approval of the State Board for Wild Life and inclusion of the diversion in an approved Tiger Conservation Plan</p></span></label><label class='opt' data-k='d'><input type='radio' name='q6' value='d'><span class='ltr'>D</span><span class='otxt'><p>Approval of the National Board for Wild Life and a recommendation of the State Board in place of advice from the National Tiger Conservation Authority</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: A</div><ul>
+<li><strong>Option (a) is correct.</strong> Section 38O requires the National Tiger Conservation Authority to safeguard the natural corridors linking tiger reserves or protected areas. Tigers use these corridors to move between habitats, find mates and establish territories. Continued movement helps maintain genetic exchange between tiger populations.</li>
+<li>The Act allows an exception for an ecologically unsustainable diversion in the public interest. It requires approval from the National Board for Wild Life and advice from the National Tiger Conservation Authority. <strong>Option (b)</strong> reverses these statutory roles.</li>
+<li><strong>Option (c)</strong> confuses landscape planning with permission for a particular diversion. The State Government prepares a Tiger Conservation Plan, which the National Tiger Conservation Authority approves. Inclusion in a plan cannot by itself satisfy the corridor provision.</li>
+<li><strong>Option (d)</strong> incorrectly substitutes a State institution for the national authority named in the Act. Other permissions may also apply depending on the location and nature of the proposed project.</li>
+</ul></div></div><div class='q' data-i='7' data-ans='b' data-pos='2' data-neg='0.66'><div class='qnum'>Question 8</div><div class='qtext'><p>The Speaker adjourns the Lok Sabha <em>sine die</em>. The President has neither prorogued the House nor dissolved it. In this context Consider the following statements:</p></div><div class='qpart'><p>Statement-I: The Speaker may call another sitting of the Lok Sabha without a fresh presidential summons.</p></div><div class='qpart'><p>Statement-II: The President may prorogue the Lok Sabha while it stands adjourned sine die.</p></div><div class='qprompt'><p>Which one of the following is correct in respect of the above statements?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q7' value='a'><span class='ltr'>A</span><span class='otxt'><p>Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I</p></span></label><label class='opt' data-k='b'><input type='radio' name='q7' value='b'><span class='ltr'>B</span><span class='otxt'><p>Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I.</p></span></label><label class='opt' data-k='c'><input type='radio' name='q7' value='c'><span class='ltr'>C</span><span class='otxt'><p>Statement-I is correct but Statement-II is incorrect.</p></span></label><label class='opt' data-k='d'><input type='radio' name='q7' value='d'><span class='ltr'>D</span><span class='otxt'><p>Statement-I is incorrect but Statement-II is correct.</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: B</div><ul>
+<li><strong>Statement I is correct.</strong> Adjournment <em>sine die</em> ends a sitting without fixing a date for the next sitting. The session continues until prorogation unless the House is dissolved in the meantime.</li>
+<li><strong>Rule 15 of the Rules of Procedure and Conduct of Business in Lok Sabha</strong> expressly permits the Speaker to call a sitting after an adjournment <em>sine die</em>. The Secretary-General formally communicates the arrangements for the resumed sitting to members.</li>
+<li><strong>Statement II is correct.</strong> Article 85 empowers the President to prorogue either House. The President can exercise this power after the presiding officer has adjourned the House without fixing another date.</li>
+<li><strong>Statement II does not explain Statement I.</strong> The Speaker can reconvene the House because the existing session continues and Rule 15 permits another sitting within that same parliamentary session. Once the President prorogues the House, that session ends. A subsequent session requires a fresh presidential summons under Article 85.</li>
+</ul></div></div><div class='q' data-i='8' data-ans='c' data-pos='2' data-neg='0.66'><div class='qnum'>Question 9</div><div class='qtext'><p>With reference to the scheduling of rural employment under the VB–G RAM G Act, 2025, consider the following statements:</p></div><div class='qpart'><p>Statement I: A State may notify different periods for suspending works in different parts of its territory during peak agricultural seasons.</p></div><div class='qpart'><p>Statement II: The timing of peak demand for farm labour may vary across agroclimatic zones within a State.</p></div><div class='qpart'><p>Statement III: Each Gram Panchayat may independently alter the period notified by the State to accommodate local cropping patterns.</p></div><div class='qprompt'><p>Which one of the following is correct in respect of the above statements?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q8' value='a'><span class='ltr'>A</span><span class='otxt'><p>Both Statement II and Statement III are correct and both of them explain Statement I.</p></span></label><label class='opt' data-k='b'><input type='radio' name='q8' value='b'><span class='ltr'>B</span><span class='otxt'><p>Both Statement II and Statement III are correct but only one of them explains Statement I.</p></span></label><label class='opt' data-k='c'><input type='radio' name='q8' value='c'><span class='ltr'>C</span><span class='otxt'><p>Only one of Statements II and III is correct and it explains Statement I.</p></span></label><label class='opt' data-k='d'><input type='radio' name='q8' value='d'><span class='ltr'>D</span><span class='otxt'><p>Neither Statement II nor Statement III is correct.</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: C</div><ul>
+<li><strong>Statement I is correct.</strong> Section 6 requires State Governments to notify in advance periods totalling sixty days in a financial year during which works under the Act are suspended. These periods cover peak agricultural operations such as sowing and harvesting.</li>
+<li><strong>Statement II is correct and explains Statement I.</strong> Rainfall, irrigation facilities and crop choice influence the timing of agricultural operations. A district growing irrigated paddy may need workers for transplanting while farmers in a neighbouring district are still awaiting rain.</li>
+<li>The Act therefore expressly permits separate notifications for districts, blocks or Gram Panchayats. This flexibility allows the State to schedule the break when demand for agricultural labour is particularly high in each area.</li>
+<li><strong>Statement III is incorrect.</strong> A Gram Panchayat can be the area covered by a separate notification. The power to issue that notification belongs to the State Government, and the notified period binds the authorities implementing the scheme.</li>
+</ul></div></div><div class='q' data-i='9' data-ans='a' data-pos='2' data-neg='0.66'><div class='qnum'>Question 10</div><div class='qtext'><p>During a wet monsoon, rivers discharge more freshwater into the northern sector of Chilika Lake while tidal exchange through the outer channel continues. In this context Consider the following statements:</p></div><div class='qpart'><p>Surface salinity in the northern sector is likely to decline.</p></div><div class='qpart'><p>The sector nearest the sea mouth is likely to experience greater dilution than the northern sector because it receives tidal inflows.</p></div><div class='qpart'><p>An increase in the water spread of the lagoon indicates a rise in its average salt concentration.</p></div><div class='qprompt'><p>How many of the above statements are correct?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q9' value='a'><span class='ltr'>A</span><span class='otxt'><p>Only one</p></span></label><label class='opt' data-k='b'><input type='radio' name='q9' value='b'><span class='ltr'>B</span><span class='otxt'><p>Only two</p></span></label><label class='opt' data-k='c'><input type='radio' name='q9' value='c'><span class='ltr'>C</span><span class='otxt'><p>All three</p></span></label><label class='opt' data-k='d'><input type='radio' name='q9' value='d'><span class='ltr'>D</span><span class='otxt'><p>None</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: A</div><ul>
+<li><strong>Statement 1 is correct.</strong> Chilika is a coastal lagoon in Odisha. Rivers and smaller streams bring freshwater into the lagoon during the southwest monsoon each year. As this water mixes with the brackish water already present, salt concentration generally falls near the river mouths.</li>
+<li><strong>Statement 2 is incorrect.</strong> The outer channel connects the lagoon with the Bay of Bengal. Incoming tides supply seawater, which generally contains more dissolved salts than the water entering from rivers. Marine influence therefore tends to sustain higher salinity near the inlet.</li>
+<li><strong>Statement 3 is incorrect.</strong> Water spread measures the surface area covered by water. Salinity measures the concentration of dissolved salts. Heavy rainfall and river discharge can expand the area under water while diluting its salt content.</li>
+<li>The contrast between river inflow and tidal exchange helps explain why freshwater fish and species adapted to more saline conditions can occupy different sectors of the same lagoon.</li>
+</ul>
+<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/lagon.jpg' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/lagon.jpg' alt='' loading='lazy'></a></p></div></div>
+</div></div>
+<script>(function(){
+  var root=document.getElementById('quiz');
+  var view=document.getElementById('quiz-view');
+  if(!root||!view||!window.JSON) return;
+  var qs=Array.prototype.slice.call(view.querySelectorAll('.q'));
+  var tl=parseInt(root.getAttribute('data-tl')||'0',10);
+  var day=root.getAttribute('data-day')||'';
+  var submitBtn=document.getElementById('quiz-submit'), timerEl=document.getElementById('quiz-timer'), statusEl=document.getElementById('quiz-status'), resEl=document.getElementById('quiz-result'), bestEl=document.getElementById('quiz-best');
+  var sel={}, done=false, timer=null, started=false, startTs=0;
+  var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function dayName(d){var p=String(d||'').split('-'); if(p.length!==3) return d||''; return parseInt(p[2],10)+' '+MON[parseInt(p[1],10)-1]+' '+p[0];}
+  function fmt(n){var m=Math.floor(n/60), s=n%60; return m+':'+(s<10?'0':'')+s;}
+  function qpos(q){var v=parseFloat(q.getAttribute('data-pos')); return isNaN(v)?1:v;}
+  function qneg(q){var v=parseFloat(q.getAttribute('data-neg')); return isNaN(v)?0:v;}
+  function answered(){var n=0; qs.forEach(function(q,i){ if(sel[i]) n++; }); return n;}
+  function updateStatus(){
+    if(!statusEl) return;
+    statusEl.textContent=answered()+' of '+qs.length+' answered'+(done?'':(tl?' · timer starts when you pick an option':' · select an option for each question'));
+  }
+  function startTimer(){
+    if(started||done||!tl) return;
+    started=true; startTs=Date.now();
+    timer=setInterval(function(){
+      var left=Math.max(0, tl-Math.floor((Date.now()-startTs)/1000));
+      if(timerEl){ timerEl.textContent=fmt(left); timerEl.classList.toggle('low',left<=60); }
+      if(left<=0){ clearInterval(timer); doSubmit(true); }
+    },500);
+  }
+  function markQuestion(q){
+    var i=parseInt(q.getAttribute('data-i'),10), ans=q.getAttribute('data-ans'), pick=sel[i]||'';
+    q.classList.add('revealed');
+    Array.prototype.forEach.call(q.querySelectorAll('.opt'),function(l){
+      var k=l.getAttribute('data-k');
+      l.classList.remove('correct','wrong','picked');
+      if(k===ans) l.classList.add('correct');
+      if(pick&&k===pick) l.classList.add('picked');
+      if(pick&&k===pick&&pick!==ans) l.classList.add('wrong');
+      var inp=l.querySelector('input'); if(inp) inp.disabled=true;
+    });
+    var ex=q.querySelector('.expl'); if(ex) ex.hidden=false;
+    var b=q.querySelector('.reveal'); if(b){ b.textContent='Answer shown'; b.disabled=true; }
+  }
+  function up(el,cls){ while(el&&el!==view){ if(el.classList&&el.classList.contains(cls)) return el; el=el.parentNode; } return null; }
+  view.addEventListener('change',function(e){
+    var t=e.target; if(!t||t.type!=='radio'||done) return;
+    var q=up(t,'q'); if(!q) return;
+    sel[parseInt(q.getAttribute('data-i'),10)]=t.value;
+    startTimer(); updateStatus();
+  });
+  view.addEventListener('click',function(e){
+    var b=e.target&&e.target.closest?e.target.closest('.reveal'):null;
+    if(!b||done) return;
+    var q=up(b,'q'); if(q) markQuestion(q);
+  });
+  function saveHistory(r){
+    try{ var h=JSON.parse(localStorage.getItem('quiz-history')||'{}')||{}; h[day]=r; localStorage.setItem('quiz-history',JSON.stringify(h)); }catch(e){}
+    showBest();
+  }
+  function showBest(){
+    if(!bestEl) return;
+    try{ var h=JSON.parse(localStorage.getItem('quiz-history')||'{}')||{}; var r=h[day];
+      bestEl.textContent=r?('Your last attempt: '+r.score+' / '+r.max+' ('+r.pct+'%) — '+r.correct+' correct, '+r.wrong+' wrong, '+r.skipped+' skipped'):'Not attempted yet on this device.';
+    }catch(e){}
+  }
+  function doSubmit(auto){
+    if(done) return;
+    var un=qs.length-answered();
+    if(!auto&&un>0&&!confirm('You have '+un+' unanswered question'+(un>1?'s':'')+'. Submit anyway?')) return;
+    done=true; if(timer) clearInterval(timer);
+    var correct=0, wrong=0, skipped=0, score=0, max=0;
+    qs.forEach(function(q){
+      var ans=q.getAttribute('data-ans'), i=parseInt(q.getAttribute('data-i'),10), pick=sel[i], p=qpos(q), n=qneg(q);
+      max+=p;
+      if(!pick) skipped++; else if(pick===ans){ correct++; score+=p; } else { wrong++; score-=n; }
+      markQuestion(q);
+      var res=q.querySelector('.qres'); if(res) res.textContent=pick?(pick===ans?'Correct':'Incorrect — answer is '+ans.toUpperCase()):'Skipped';
+    });
+    if(score<0) score=0; score=Math.round(score*100)/100; max=Math.round(max*100)/100;
+    var pct=max?Math.round(score/max*100):0;
+    var msg=pct>=70?'Great job! Review the explanations once.':(pct>=40?'Good effort. Read the explanations for the wrong ones.':'Keep practicing. Read the explanations and try again later.');
+    if(resEl){
+      resEl.hidden=false;
+      resEl.innerHTML='<div class="qres-box"><div class="qres-big">'+score+' <small>/ '+max+'</small></div><div class="qres-sub">'+correct+' correct · '+wrong+' wrong · '+skipped+' skipped · '+pct+'%</div><div class="qres-msg">'+(auto?'Time is up. ':'')+msg+'</div><button type="button" id="quiz-again">Try again</button></div>';
+      var again=document.getElementById('quiz-again');
+      if(again) again.addEventListener('click',function(){ location.reload(); });
+      if(resEl.scrollIntoView) resEl.scrollIntoView({behavior:'smooth',block:'nearest'});
+    }
+    saveHistory({score:score,max:max,correct:correct,wrong:wrong,skipped:skipped,pct:pct,at:Date.now()});
+    if(submitBtn) submitBtn.disabled=true;
+    updateStatus();
+  }
+  if(submitBtn) submitBtn.addEventListener('click',function(){ doSubmit(false); });
+  if(timerEl) timerEl.textContent=tl?fmt(tl):'No time limit';
+  updateStatus(); showBest();
+})();</script>
+</main>
+<aside class='side'><div class='cal'><div class='cal-head'><button type='button' class='cal-prev' aria-label='Previous month'>‹</button><span class='cal-title'>Quiz calendar</span><button type='button' class='cal-next' aria-label='Next month'>›</button></div><div class='cal-wd'><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div><div class='cal-grid'></div><div class='cal-note'>Number = items on that day. Click a highlighted day to open it.</div><script class='cal-data' type='application/json'>{"days": [["2026-12-25", 10], ["2026-12-24", 10], ["2026-12-23", 10], ["2026-12-22", 10], ["2026-12-21", 10], ["2026-12-19", 10], ["2026-12-18", 10], ["2026-12-17", 10], ["2026-12-16", 10], ["2026-12-15", 10], ["2026-12-14", 10], ["2026-12-12", 10], ["2026-12-10", 10]], "hrefs": {"2026-12-25": "2026-12-25.html", "2026-12-24": "2026-12-24.html", "2026-12-23": "2026-12-23.html", "2026-12-22": "2026-12-22.html", "2026-12-21": "2026-12-21.html", "2026-12-19": "2026-12-19.html", "2026-12-18": "2026-12-18.html", "2026-12-17": "2026-12-17.html", "2026-12-16": "2026-12-16.html", "2026-12-15": "2026-12-15.html", "2026-12-14": "2026-12-14.html", "2026-12-12": "2026-12-12.html", "2026-12-10": "2026-12-10.html"}, "today": "2026-12-28"}</script><div class='side-links'><a href='index.html'>All quizzes →</a></div></div><script>(function(){
+  var MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var roots=document.querySelectorAll('.cal');
+  if(!roots.length||!window.JSON) return;
+  Array.prototype.forEach.call(roots,function(root){
+    var dataEl=root.querySelector('script.cal-data');
+    if(!dataEl) return;
+    var cfg={}; try{cfg=JSON.parse(dataEl.textContent||'{}');}catch(e){return;}
+    var grid=root.querySelector('.cal-grid'), titleEl=root.querySelector('.cal-title');
+    if(!grid) return;
+    var byDay={}; (cfg.days||[]).forEach(function(row){byDay[row[0]]=row[1];});
+    var hrefs=cfg.hrefs||{}, today=cfg.today||'';
+    var start=today||Object.keys(byDay).sort().pop()||'';
+    var cur=start?parseInt(start.slice(0,4),10):new Date().getFullYear();
+    var mon=start?parseInt(start.slice(5,7),10)-1:new Date().getMonth();
+    function pad(n){return n<10?'0'+n:''+n;}
+    function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+    function draw(){
+      if(titleEl) titleEl.textContent=MON[mon]+' '+cur;
+      var first=new Date(cur,mon,1), lead=(first.getDay()+6)%7, dim=new Date(cur,mon+1,0).getDate();
+      var h='';
+      for(var i=0;i<lead;i++) h+='<span class="cal-day cal-blank"></span>';
+      for(var d=1;d<=dim;d++){
+        var ds=cur+'-'+pad(mon+1)+'-'+pad(d), n=byDay[ds]||0;
+        var cls='cal-day'+(ds===today?' cal-today':'');
+        if(n){h+='<a class="'+cls+' cal-has" href="'+esc(hrefs[ds]||'#')+'" title="'+n+' items on '+ds+'"><span>'+d+'</span><i>'+n+'</i></a>';}
+        else{h+='<span class="'+cls+'">'+d+'</span>';}
+      }
+      grid.innerHTML=h;
+    }
+    var prev=root.querySelector('.cal-prev'), next=root.querySelector('.cal-next');
+    if(prev) prev.addEventListener('click',function(){mon--; if(mon<0){mon=11;cur--;} draw();});
+    if(next) next.addEventListener('click',function(){mon++; if(mon>11){mon=0;cur++;} draw();});
+    draw();
+  });
+})();</script></aside>
+</div>
+<footer>Quiz questions and solutions are copied from the InsightsIAS daily prelims quiz on insightsonindia.com for personal practice. Scores are saved on this device only. <a href='../index.html'>Today</a> · <a href='../pib.html'>PIB</a> · <a href='../quiz.html'>Quiz</a> · <a href='index.html'>All quizzes</a> · <a href='../archive/index.html'>Archive</a></footer>
+</div></body></html>

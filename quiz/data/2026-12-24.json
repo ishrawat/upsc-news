@@ -1,0 +1,162 @@
+{
+"date": "2026-12-24",
+"url": "https://www.insightsonindia.com/2026/12/25/upsc-current-affairs-quiz-24-december-2026-daily-prelims-quiz/",
+"quiz_id": "546",
+"title": "UPSC Current Affairs Quiz : 24 December 2026",
+"time_limit": 960,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>A researcher intends to study the distribution of rare genetic disorders among patients attending Indian hospitals. She also wishes to identify medicines specifically developed for conditions affecting a relatively small population. Which one of the following combinations would be most appropriate for her research?</p>",
+"parts": [],
+"prompt": "",
+"a": "<table>\n<tbody>\n<tr>\n<td>Source of epidemiological data</td>\n<td>National Registry for Rare Diseases</td>\n<td>Category of medicines</td>\n<td>Biosimilar drugs</td>\n</tr>\n</tbody>\n</table>",
+"b": "<table>\n<tbody>\n<tr>\n<td>Source of epidemiological data</td>\n<td>National Rare Diseases Crowdfunding Portal</td>\n<td>Category of medicines</td>\n<td>Orphan drugs</td>\n</tr>\n</tbody>\n</table>",
+"c": "<table>\n<tbody>\n<tr>\n<td>Source of epidemiological data</td>\n<td>National Registry for Rare Diseases</td>\n<td>Category of medicines</td>\n<td>Orphan drugs</td>\n</tr>\n</tbody>\n</table>",
+"d": "<table>\n<tbody>\n<tr>\n<td>Source of epidemiological data</td>\n<td>National Rare Diseases Crowdfunding Portal</td>\n<td>Category of medicines</td>\n<td>Biosimilar drugs</td>\n</tr>\n</tbody>\n</table>",
+"ans": "c",
+"expl": "<ul>\n<li>The <strong>Indian Council of Medical Research</strong> established a national registry to collect information on rare diseases and other inherited disorders from participating hospitals. Researchers can use these records to study the clinical features of patients and the geographical distribution of reported cases.</li>\n<li>Hospital records have an important limitation. People who cannot reach specialist centres may never enter the registry. Dividing registered cases by the population of India would therefore give an unreliable estimate of national prevalence.</li>\n<li>The <strong>crowdfunding portal</strong> serves a different purpose. It helps potential donors identify patients who need financial assistance for treatment. Its records reflect requests for support and would exclude many diagnosed patients.</li>\n<li>Under the New Drugs and Clinical Trials Rules, an <strong>orphan drug</strong> is intended to treat a condition affecting a small population within the prescribed limit in India. A biosimilar is classified by its similarity to an approved biological medicine, irrespective of disease prevalence.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the constitutional provisions governing judges of the Supreme Court of India, consider the following statements:</p>",
+"parts": [
+"<p>A retired Supreme Court judge may practise before a High Court in which he or she has never served.</p>",
+"<p>A person appointed to the Supreme Court on the basis of judicial experience must also satisfy the prescribed period of practice as a High Court advocate.</p>",
+"<p>Recognition as a distinguished jurist by the President is a qualification for appointment to the Supreme Court but not to a High Court.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect.</strong> Article 124(7) bars a former Supreme Court judge from pleading or acting before any court or authority in India. The Constitution makes no exception for a High Court where the judge had never served.</li>\n<li><strong>Article 128</strong> deals with a different role. With the previous consent of the President, the Chief Justice of India may request a retired Supreme Court judge to sit on the Court. The retired judge must also consent.</li>\n<li><strong>Statement 2 is incorrect.</strong> Article 124(3) lists alternative qualifications. An Indian citizen who has served as a High Court judge for the prescribed period can qualify without having practised as an advocate for the period specified under the separate advocacy route.</li>\n<li><strong>Statement 3 is correct.</strong> An Indian citizen whom the President considers a distinguished jurist can qualify for appointment to the Supreme Court. Article 217 provides no equivalent route for appointment to a High Court.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Suppose the Union Government proposes to increase the sanctioned strength of the Supreme Court of India to address the growing pendency of cases. Which one of the following procedures would be constitutionally appropriate to implement the proposal?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Amendment of the Constitution by a special majority of Parliament followed by ratification by at least half of the States.</p>",
+"b": "<p>A Presidential order issued after consultation with the Chief Justice of India under Article 124.</p>",
+"c": "<p>A resolution passed separately by both Houses of Parliament and subsequently approved by the President.</p>",
+"d": "<p>An ordinary law enacted by Parliament amending the legislation governing the number of Supreme Court judges.</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Article 124(1)</strong> expressly empowers Parliament to prescribe a larger number of Supreme Court judges by law. Parliament exercised this power when it enacted the Supreme Court (Number of Judges) Act, 1956. The Act fixes the maximum number of judges apart from the Chief Justice of India.</li>\n<li>Parliament can increase that ceiling by introducing and passing an <strong>ordinary bill</strong> amending the Act. Once the bill receives presidential assent and the amendment comes into force, appointments can be made against the additional posts.</li>\n<li><strong>Article 368</strong> would become relevant if Parliament sought to change the constitutional provision itself. Increasing the number within the authority already granted by Article 124 leaves the constitutional text unchanged.</li>\n<li>A resolution of both Houses cannot amend the Act. Similarly, the President’s power to appoint judges under Article 124(2) operates within the authorised strength. Filling an existing vacancy and creating an additional judicial post are therefore distinct legal processes.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to Foreigners Tribunals in India, consider the following statements:</p>",
+"parts": [
+"<p>The power to constitute a Foreigners Tribunal is vested in the State Government concerned.</p>",
+"<p>A District Magistrate requires prior approval from the State Government before referring a case to a Foreigners Tribunal.</p>",
+"<p>The responsibility of proving that a person is a foreigner generally lies with the Government.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect.</strong> Under the Immigration and Foreigners Order, 2025, the Central Government is empowered to constitute Foreigners Tribunals. These tribunals examine questions concerning whether a person is a foreigner under the applicable law.</li>\n<li><strong>Statement 2 is incorrect.</strong> A District Magistrate can directly refer a case to a Foreigners Tribunal without obtaining prior approval from the State Government. District Collectors, State Governments, Union Territory administrations and the Central Government also possess referral powers.</li>\n<li><strong>Statement 3 is incorrect.</strong> Under the Immigration and Foreigners Act, 2025, the responsibility of proving that a person is not a foreigner generally rests with the individual concerned. This is known as the <strong>reverse burden of proof</strong>.</li>\n<li><strong>Foreigners Tribunals</strong> are quasi-judicial bodies that examine documentary and oral evidence to determine the status of individuals. Although these tribunals are predominantly associated with Assam, the legal framework governing their establishment extends across the country and is applicable throughout India.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the Indira Gandhi Prize for Peace, Disarmament and Development, consider the following statements:</p>",
+"parts": [
+"<p>Both individuals and organisations are eligible to receive the prize.</p>",
+"<p>The President of India makes the final selection from a list of nominees recommended by an international jury.</p>",
+"<p>The jury may decide against conferring the prize in a particular year if none of the nominees satisfies its objectives.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?x`</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>1 and 3 only</p>",
+"c": "<p>2 and 3 only</p>",
+"d": "<p>1, 2 and 3</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> The Indira Gandhi Memorial Trust awards the prize to individuals and organisations. Its list of recipients includes former Prime Minister Manmohan Singh and the Office of the United Nations High Commissioner for Refugees.</li>\n<li><strong>Statement 2 is incorrect.</strong> An international jury selects the recipient. The President of India has presented the prize on occasion, but participation in the ceremony does not confer the power to select the winner.</li>\n<li><strong>Statement 3 is correct.</strong> The jury may decide that none of the nominations meets the purpose of the prize. The Trust records that no award was made for 2016 because the jury found that none of the nominees satisfied its criteria.</li>\n<li>The range of recipients also illustrates how broadly the Trust interprets development. It recognised the Indian Space Research Organisation for applying space technology to social and economic needs, including those of people living in rural and remote areas.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to India's Export Promotion Mission and ECGC Limited, consider the following statements:</p>",
+"parts": [
+"<p>The Directorate General of Foreign Trade is responsible for implementing the Export Promotion Mission.</p>",
+"<p>Assistance for meeting international quality certification requirements is a component of Niryat Protsahan.</p>",
+"<p>ECGC Limited functions under the administrative control of the Ministry of Finance.</p>",
+"<p>ECGC Limited provides insurance cover to banks against specified risks associated with lending to exporters.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 4 only</p>",
+"b": "<p>1, 2 and 3 only</p>",
+"c": "<p>2 and 4 only</p>",
+"d": "<p>1, 3 and 4 only</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> The Directorate General of Foreign Trade implements the Export Promotion Mission. The Mission addresses difficulties that firms face in financing export orders and meeting the requirements of overseas markets.</li>\n<li><strong>Statement 2 is incorrect.</strong> Niryat Protsahan helps exporters obtain affordable finance through measures such as interest support and credit enhancement. Assistance with testing, certification and compliance with overseas standards falls under Niryat Disha.</li>\n<li><strong>Statement 3 is incorrect.</strong> The Government of India wholly owns ECGC Limited. The company operates under the administrative control of the Department of Commerce in the Ministry of Commerce and Industry. Its role in financial risk management can make the Ministry of Finance appear a plausible choice.</li>\n<li><strong>Statement 4 is correct.</strong> ECGC offers insurance to banks lending to exporters. For example, a bank financing production before shipment can obtain cover against specified losses if the exporter defaults, subject to the terms of the policy.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>A researcher plans to visit all the sovereign countries of South America that share a land boundary with Brazil. Which one of the following pairs of countries would remain outside the proposed itinerary?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Ecuador and Colombia</p>",
+"b": "<p>Chile and Peru</p>",
+"c": "<p>Chile and Ecuador</p>",
+"d": "<p>Peru and Colombia</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Chile and Ecuador</strong> are the two countries in South America that have no land boundary with Brazil. Both face the Pacific Ocean, but a Pacific coastline alone cannot establish whether a country borders Brazil.</li>\n<li><strong>Ecuador</strong> lies between Colombia and Peru. These are its only land neighbours, and both extend eastwards into the Amazon Basin to meet Brazil. A traveller going overland from Ecuador to Brazil must therefore cross at least one other country.</li>\n<li><strong>Chile</strong> occupies a narrow strip along the southwestern coast of South America. It borders Peru in the north, Bolivia in the northeast and Argentina along much of its eastern side. Each of these neighbours also shares a boundary with Brazil.</li>\n<li>Colombia and Peru provide useful counterexamples to the assumption about Pacific coastlines. Farther north, Guyana and Suriname both meet Brazil along their southern boundaries. Uruguay also borders Brazil, while Paraguay shares a frontier with Brazil farther inland.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to parliamentary whips and the anti-defection law in India, consider the following statements:</p>",
+"parts": [
+"<p>Statement I: A member of Parliament may attract disqualification for abstaining from voting on a motion even without voting against the position of his or her political party.</p>",
+"<p>Statement II: The Tenth Schedule covers abstention from voting contrary to a direction issued by a political party, subject to the prescribed exceptions.</p>",
+"<p>Statement III: A direction issued by a political party becomes enforceable under the Tenth Schedule only after its authentication by the Presiding Officer of the House.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement II and Statement III are correct and both of them explain Statement I.</p>",
+"b": "<p>Only one of Statement II and Statement III is correct and that explains Statement I.</p>",
+"c": "<p>Both Statement II and Statement III are correct but only one of them explains Statement I.</p>",
+"d": "<p>Neither Statement II nor Statement III is correct.</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement I is correct.</strong> Paragraph 2(1)(b) of the Tenth Schedule covers both voting and abstaining from voting contrary to a valid party direction. A member directed to support a motion may therefore face disqualification for deliberately abstaining.</li>\n<li><strong>Statement II is correct and explains Statement I.</strong> The constitutional provision expressly includes abstention. A member cannot avoid its application simply by declining to cast a vote when the party has directed the member to vote in favour.</li>\n<li><strong>Statement III is incorrect.</strong> The direction may come from the political party itself or from a person or authority authorised by the party. The presiding officer decides questions of disqualification under the Schedule.</li>\n<li>Prior permission can protect a member who departs from the direction. Even without prior permission, the party or its authorised representative may condone the departure within fifteen days. Consequently, an apparent breach does not automatically result in the member losing the seat.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the functioning of the Indian Parliament, consider the following pairs:</p>\n<table>\n<thead>\n<tr>\n<th>Parliamentary procedure</th>\n<th>Consequence</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Adjournment sine die</td>\n<td>A sitting ends without fixing a date for reassembly</td>\n</tr>\n<tr>\n<td>2. Prorogation</td>\n<td>Bills pending before parliamentary committees lapse</td>\n</tr>\n<tr>\n<td>3. Dissolution of the Lok Sabha</td>\n<td>Bills pending in the Lok Sabha ordinarily lapse</td>\n</tr>\n<tr>\n<td>4. Dissolution of the Lok Sabha</td>\n<td>Bills originating and pending in the Rajya Sabha without passage by the Lok Sabha lapse</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>Which of the above pairs are correctly matched?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2 and 4 only</p>",
+"c": "<p>1 and 3 only</p>",
+"d": "<p>3 and 4 only</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Pair 1 is correctly matched.</strong> When the Speaker adjourns the Lok Sabha sine die, the sitting ends without a date being fixed for the next sitting. The Speaker may call the House together again before the President prorogues it.</li>\n<li><strong>Pair 2 is incorrectly matched.</strong> Under Article 85, the President may prorogue either House. Prorogation ends the session, but Article 107(3) expressly protects pending bills from lapsing merely because a session has ended.</li>\n<li><strong>Pair 3 is correctly matched.</strong> Dissolution ends the life of the Lok Sabha. A bill pending in that House ordinarily lapses on dissolution. The Rajya Sabha is a continuing chamber under Article 83 and is never dissolved.</li>\n<li><strong>Pair 4 is incorrectly matched.</strong> Article 107(4) preserves a bill pending in the Rajya Sabha if the Lok Sabha has not passed it. A bill already passed by the Lok Sabha and pending in the Rajya Sabha ordinarily lapses upon dissolution.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to certain initiatives and institutions in India, consider the following information:</p>\n<table>\n<thead>\n<tr>\n<th>Initiative / Institution</th>\n<th>Responsible ministry or operating agency</th>\n<th>Principal function</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. BHASHINI</td>\n<td>Ministry of Electronics and Information Technology</td>\n<td>Development of multilingual digital services</td>\n</tr>\n<tr>\n<td>2. Heal in India Portal</td>\n<td>National Health Authority</td>\n<td>Facilitation of medical travel to India</td>\n</tr>\n<tr>\n<td>3. IndiaAI Mission</td>\n<td>Ministry of Science and Technology</td>\n<td>Expansion of shared computing infrastructure</td>\n</tr>\n<tr>\n<td>4. National Medical and Wellness Tourism Promotion Board</td>\n<td>Ministry of Tourism</td>\n<td>Coordination and promotion of medical and wellness tourism</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>In which of the above rows is the information correctly matched?</p>",
+"a": "<p>1 and 4 only</p>",
+"b": "<p>1, 2 and 4 only</p>",
+"c": "<p>2 and 3 only</p>",
+"d": "<p>1, 3 and 4 only</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Row 1 is correctly matched.</strong> The Digital India BHASHINI Division operates within the Digital India Corporation under the Ministry of Electronics and Information Technology. Its language tools help users access services through translation and speech recognition.</li>\n<li><strong>Row 2 is incorrectly matched.</strong> The Services Export Promotion Council operates the Heal in India portal for international patients. The portal helps patients explore medical treatment in India. The involvement of the health ministry in medical travel policy does not establish that it operates this portal.</li>\n<li><strong>Row 3 is incorrectly matched.</strong> The IndiaAI Mission falls under the Ministry of Electronics and Information Technology. Its compute initiative provides access to processors for developing and testing artificial intelligence models.</li>\n<li><strong>Row 4 is correctly matched.</strong> The Ministry of Tourism brings together stakeholders through the National Medical and Wellness Tourism Promotion Board. The Board coordinates efforts to promote India as a destination for medical treatment and wellness services.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}

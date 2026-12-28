@@ -1,0 +1,165 @@
+{
+"date": "2026-12-23",
+"url": "https://www.insightsonindia.com/2026/12/23/upsc-current-affairs-quiz-23-december-2026-daily-prelims-quiz/",
+"quiz_id": "542",
+"title": "UPSC Current Affairs Quiz : 23 December 2026",
+"time_limit": 960,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>With reference to the distribution of legislative powers under the Constitution of India, consider the following statements:</p>",
+"parts": [
+"<p>Statement-I: Transferring agriculture from the State List to the Concurrent List requires ratification by the legislatures of at least half of the States.</p>",
+"<p>Statement-II: Such a transfer involves an amendment to the legislative lists contained in the Seventh Schedule of the Constitution.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I.</p>",
+"b": "<p>Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I.</p>",
+"c": "<p>Statement-I is correct but Statement-II is incorrect.</p>",
+"d": "<p>Statement-I is incorrect but Statement-II is correct.</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement I is correct.</strong>Agriculture appears in Entry 14 of the State List in the Seventh Schedule. Moving that entry to the Concurrent List would give Parliament and State legislatures concurrent legislative competence over agriculture, within the limits set by the Indian Constitution.</li>\n<li><strong>Statement II is correct.</strong>The proviso to Article 368 expressly requires State ratification for an amendment seeking to change any of the three lists in the Seventh Schedule.</li>\n<li>Each House of Parliament must first pass the Bill by the prescribed <strong>special majority</strong>. The legislatures of at least half of the States must then ratify it by resolutions before it is presented to the President.</li>\n<li><strong>Article 252</strong>provides a useful comparison. Two or more States may ask Parliament to legislate for them on a State subject. Such legislation leaves the entry in the State List. The proposed transfer changes the list itself, which explains why ratification is necessary.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the regulatory framework governing genetically engineered organisms in India, match List-I with List-II and select the correct answer using the code given below.</p>\n<table>\n<thead>\n<tr>\n<th>List-I (Regulatory body)</th>\n<th>List-II (Principal function)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>A. Genetic Engineering Appraisal Committee</td>\n<td>1. Monitoring biosafety compliance within a research institution</td>\n</tr>\n<tr>\n<td>B. Review Committee on Genetic Manipulation</td>\n<td>2. Investigating regulatory violations within a State</td>\n</tr>\n<tr>\n<td>C. Institutional Biosafety Committee</td>\n<td>3. Appraising proposals for environmental release of genetically engineered organisms</td>\n</tr>\n<tr>\n<td>D. State Biotechnology Coordination Committee</td>\n<td>4. Monitoring safety aspects of genetic engineering research</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>Select the correct answer using the code given below.</p>",
+"a": "<p>A4, B3, C1, D2</p>",
+"b": "<p>A3, B1, C4, D2</p>",
+"c": "<p>A3, B4, C1, D2</p>",
+"d": "<p>A4, B3, C2, D1</p>",
+"ans": "c",
+"expl": "<ul>\n<li>The <strong>Genetic Engineering Appraisal Committee</strong> examines proposals involving the environmental release of genetically engineered organisms. It also appraises the environmental implications of using hazardous microorganisms or genetically engineered organisms on a large scale in research and industrial production.</li>\n<li>The <strong>Review Committee on Genetic Manipulation</strong> functions under the Department of Biotechnology. It monitors safety aspects of research involving genetically engineered organisms and issues guidelines for conducting such research.</li>\n<li>The <strong>Institutional Biosafety Committee</strong> operates within an organisation undertaking regulated work under the biosafety rules of 1989. It reviews research proposals, inspects laboratories and checks whether researchers follow the containment measures appropriate to their experiments.</li>\n<li>The <strong>State Biotechnology Coordination Committee</strong> monitors compliance within the State. It can inspect facilities, investigate violations and take appropriate action through the regulatory machinery. The distinction between the two monitoring bodies is their jurisdiction. One oversees work within an institution, while the other oversees compliance across the State.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the Immigration and Foreigners (Second Amendment) Order, 2026, consider the following statements:</p>",
+"parts": [
+"<p>Foreign students are prohibited from joining protests against government development projects.</p>",
+"<p>Foreign nationals may participate in peaceful demonstrations against government infrastructure projects.</p>",
+"<p>Overseas Citizen of India (OCI) cardholders may undertake activities permitted under the Citizenship Act, 1955..</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>1 and 3 only</p>",
+"c": "<p>2 and 3 only</p>",
+"d": "<p>1, 2 and 3</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> Foreigners in India cannot take part in marches against government development projects. A highway built by the government is one such project. This rule also applies to foreigners studying in India on student visas.</li>\n<li><strong>Statement 2 is incorrect.</strong> The Order lists two separate restrictions. One covers protests against the government or its development projects. The other covers participation in an unlawful assembly under the Bharatiya Nyaya Sanhita.</li>\n<li>For example, foreign nationals cannot join a peaceful march opposing a proposed government highway project even if the gathering is otherwise lawful.</li>\n<li><strong>Statement 3 is correct.</strong> Section 7B of the Citizenship Act, 1955, allows the Central Government to specify the rights of Overseas Citizen of India cardholders through a notification in the Official Gazette. The Order allows cardholders to take part in activities covered by these rights. They must also follow the restrictions that apply to foreigners in India.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>During a financial year, a Union Ministry finds that the amount sanctioned for an existing renewable energy subsidy is insufficient. Available savings within the grant cannot meet the additional expenditure. Consequently, the proposed expenditure would involve a net additional cash outflow from the Consolidated Fund of India. Which one of the following would be the most appropriate instrument for obtaining parliamentary approval?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Token supplementary grant</p>",
+"b": "<p>Technical supplementary grant</p>",
+"c": "<p>Excess grant</p>",
+"d": "<p>Cash supplementary grant</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Option (d) is correct.</strong>The ministry needs additional money for an existing service during the current financial year. Article 115 permits the government to seek supplementary authorisation when the amount originally authorised for a service proves insufficient.</li>\n<li>A <strong>cash supplementary demand</strong>is appropriate because the ministry cannot cover the full requirement from available savings within the grant for that year. The uncovered balance increases the net cash outgo from the Consolidated Fund of India.</li>\n<li>A <strong>token supplementary demand</strong>seeks parliamentary approval through a nominal amount when savings available for reappropriation can meet the expenditure. A technical supplementary demand may be needed when savings in another section of the grant offset the additional provision, leaving no net cash outgo.</li>\n<li>An <strong>excess grant</strong>concerns expenditure that has already exceeded the amount authorised for a service. Here, the ministry has identified a prospective shortfall and seeks approval before spending beyond its existing authority.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to tree plantation under the revised Green Credit Programme, consider the following statements:</p>",
+"parts": [
+"<p>A holding company can transfer green credits to its subsidiary.</p>",
+"<p>Two subsidiaries of the same holding company can directly transfer green credits to each other.</p>",
+"<p>Green credits once used cannot be used again.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong>Under the revised rules, companies generally cannot trade or transfer green credits earned from tree plantation. However, a holding company can transfer these credits to its subsidiary, and the subsidiary can transfer them back.</li>\n<li><strong>Statement 2 is incorrect.</strong>Suppose Company A owns two subsidiaries, Company B and Company C. The rules allow transfers between A and B and between A and C. They do not allow B and C to transfer credits directly to each other simply because both belong to A.</li>\n<li><strong>Statement 3 is correct.</strong>Once a company uses green credits to meet a tree plantation requirement, it cannot use the same credits again. This prevents a company from claiming credit twice for the same activity.</li>\n<li>For example, if a company uses some of its credits for one project, it can use only the remaining credits for another eligible project under the Green Credit Programme.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the National Sports Governance Act, 2025, consider the following information:</p>\n<table>\n<thead>\n<tr>\n<th>Institution</th>\n<th>Responsibility</th>\n<th>Scope of responsibility</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. National Sports Board</td>\n<td>Framing the Safe Sports Policy</td>\n<td>Protection of women and minor athletes</td>\n</tr>\n<tr>\n<td>2. National Sports Board</td>\n<td>Formulating the Code of Ethics for each National Sports Body</td>\n<td>Regulation of the conduct of its members and officials</td>\n</tr>\n<tr>\n<td>3. National Sports Tribunal</td>\n<td>Exercising specified powers of a civil court</td>\n<td>Summoning witnesses and requiring the production of documents</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>In which of the above rows is the information correctly matched?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2 and 3 only</p>",
+"c": "<p>1 and 3 only</p>",
+"d": "<p>1, 2 and 3</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Row 1 is correctly matched.</strong>The National Sports Board is responsible for framing the Safe Sports Policy. The policy covers activities, events, operations and proceedings of National Sports Bodies and must provide for the safety of women and minor athletes.</li>\n<li><strong>Row 2 is incorrectly matched.</strong>Section 12 places the responsibility for formulating a Code of Ethics on each National Sports Body. The Board specifies guidelines that these bodies must follow when preparing their codes.</li>\n<li><strong>Row 3 is correctly matched.</strong>The National Sports Tribunal has specified powers of a civil court when discharging its functions. These include summoning and examining witnesses and requiring the production of documents.</li>\n<li>The distinction between the first two rows turns on who prepares the relevant document. The Board frames a common safety policy, whereas each sports body prepares its own ethical code for those involved in its activities within the guidelines laid down by the Board.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the revised series of the Index of Core Industries (ICI) introduced in July 2026, consider the following statements:</p>",
+"parts": [
+"<p>Iron ore production continues to be reflected indirectly through steel production, without being included as a separate component.</p>",
+"<p>The coal index combines the production of raw coal, washed coal and coal middlings.</p>",
+"<p>The steel index has shifted from gross production to net production to ensure consistency with the Index of Industrial Production.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect.</strong>The revised Index of Core Industries includes iron ore as a separate item. Its extensive use as an industrial input explains its inclusion alongside sectors such as steel, cement and electricity.</li>\n<li><strong>Statement 2 is incorrect.</strong>The revised coal index uses raw coal production. Washed coal and coal middlings are obtained by processing raw coal. Adding these products to the original quantity would count some of the same material twice.</li>\n<li><strong>Statement 3 is incorrect.</strong>The revised steel index uses gross production in place of the net production measure used in the earlier series of the Index of Core Industries. This change aligns the treatment of steel with the Index of Industrial Production.</li>\n<li>The revision illustrates three different decisions involved in constructing an index. Compilers must decide which industries to cover, which products to count within an industry and which measure of production to use for each component.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the methods used for determining the purity of gold jewellery, consider the following statements:</p>",
+"parts": [
+"<p>Statement-I: An ornament containing material of lower gold purity beneath its surface may yield a misleadingly high purity reading when tested using X-ray fluorescence.</p>",
+"<p>Statement-II: X-ray fluorescence testing of gold jewellery primarily provides information about the composition of its surface.</p>",
+"<p>Statement-III: Fire assay testing of gold jewellery involves the removal of a sample from the ornament.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-II and Statement-III are correct and both of them explain Statement-I.</p>",
+"b": "<p>Both Statement-II and Statement-III are correct but only one of them explains Statement-I.</p>",
+"c": "<p>Only one of Statement-II and Statement-III is correct and that explains Statement-I.</p>",
+"d": "<p>Neither Statement-II nor Statement-III is correct.</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement I is correct.</strong>A gold ornament may have a surface layer whose composition differs from that of the material underneath. A reading taken from this layer can therefore give a misleading impression of the ornament’s overall purity.</li>\n<li><strong>Statement II is correct.</strong>The Bureau of Indian Standards cautions that testing by X-ray fluorescence provides information about the gold content at the surface. A surface enriched in gold can conceal material of lower fineness underneath.</li>\n<li><strong>Statement III is correct.</strong>A fire assay requires material to be sampled from the ornament. The Bureau directs testing centres to collect the sample in a manner that minimises damage to the jewellery.</li>\n<li><strong>Only Statement II explains Statement I.</strong>The limitation arises from the region examined by the fluorescence test. The sampling requirement of fire assay explains why consumers may prefer a preliminary surface test that leaves jewellery intact, but it does not cause that limitation.</li>\n</ul>\n<p>&nbsp;</p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to parliamentary control over Union Government expenditure, consider the following statements:</p>",
+"parts": [
+"<p>A supplementary demand for a grant requires the recommendation of the President.</p>",
+"<p>A supplementary demand for a grant requires separate voting and approval by both Houses of Parliament.</p>",
+"<p>An excess grant relates to expenditure already incurred beyond the amount authorised for a particular service.</p>",
+"<p>An exceptional grant may be obtained to meet an underestimate of recurring expenditure on an existing departmental service.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 3 only</p>",
+"b": "<p>2 and 4 only</p>",
+"c": "<p>1, 2 and 3 only</p>",
+"d": "<p>1, 3 and 4 only</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong>Article 113 requires the recommendation of the President for making a demand for a grant. Article 115 applies the relevant provisions governing ordinary demands to supplementary demands as well.</li>\n<li><strong>Statement 2 is incorrect.</strong>The Lok Sabha votes on demands for grants. Although the Rajya Sabha participates in parliamentary consideration of financial matters, its approval by a separate vote on each demand for a grant of public money is unnecessary.</li>\n<li><strong>Statement 3 is correct.</strong>An excess grant concerns money already spent on a service during a financial year beyond the amount granted for that service. A supplementary grant addresses an anticipated shortfall before that limit is exceeded.</li>\n<li><strong>Statement 4 is incorrect.</strong> Article 116 provides for an exceptional grant for a purpose forming no part of the current service of any financial year. A recurring departmental expense does not qualify merely because its original budget provision proves inadequate.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>A Private Member introduces a Constitution Amendment Bill in the Rajya Sabha under Article 368. The Bill fails to secure the required special majority in that House, although it enjoys overwhelming support in the Lok Sabha. Which one of the following correctly describes the constitutional position?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>The Bill cannot be passed unless both Houses independently approve it by the prescribed special majority.</p>",
+"b": "<p>The President may summon a joint sitting if the Bill subsequently secures the prescribed special majority in the Lok Sabha.</p>",
+"c": "<p>The Bill may be presented for presidential assent if the rejection by the Rajya Sabha is followed by ratification by at least half of the State legislatures.</p>",
+"d": "<p>The Lok Sabha may override the rejection by passing the Bill again after an interval of six months.</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Option (a) is correct.</strong>Article 368 allows a constitutional amendment to be initiated by introducing a Bill in either House of Parliament. A private member may introduce such a Bill, just as a minister may.</li>\n<li>Each House must pass the Bill separately. The votes in favour must constitute a majority of the total membership of that House and at least two thirds of the members present and voting. Both requirements apply simultaneously when each House votes on passage.</li>\n<li><strong>Article 108</strong>provides a mechanism for resolving certain disagreements over ordinary legislation. A joint sitting cannot substitute for the separate majorities required under Article 368. Consequently, a large majority in the Lok Sabha cannot compensate for rejection by the Rajya Sabha.</li>\n<li>Ratification by State legislatures is an additional requirement for specified amendments affecting federal provisions. Even unanimous support among States cannot replace passage by either House of Parliament under the prescribed procedure.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}

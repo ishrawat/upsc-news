@@ -1,0 +1,171 @@
+{
+"date": "2026-12-14",
+"url": "https://www.insightsonindia.com/2026/12/14/upsc-current-affairs-quiz-14-december-2026-daily-prelims-quiz/",
+"quiz_id": "512",
+"title": "UPSC Current Affairs Quiz : 14 December 2026",
+"time_limit": 360,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>A highway development authority plans to develop a low-traffic rural corridor. It seeks to utilise private sector engineering efficiency while sharing upfront construction expenditure and insulating private developers from commercial traffic-volume risk.</p>\n<p>Which one of the following highway development models is most suitable for this project?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Engineering, Procurement and Construction (EPC) Model</p>",
+"b": "<p>Hybrid Annuity Model (HAM)</p>",
+"c": "<p>Build-Operate-Transfer (BOT) – Toll Model</p>",
+"d": "<p>Build-Operate-Transfer (BOT) – Annuity Model</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Option (b) is correct:</strong>The Hybrid Annuity Model combines public construction support with private financing, making it suitable for highways where toll receipts may be uncertain.</li>\n<li>Under the standard national highway model, the implementing authority contributes <strong>40% of the project cost</strong>during construction, while the concessionaire arranges financing for the remaining 60%.</li>\n<li>During operations, the authority repays the privately financed portion through scheduled annuities with interest. Maintenance payments are governed by the concession agreement.</li>\n<li>The authority retains tolling rights and bears the traffic demand risk, while the private concessionaire undertakes construction and maintenance responsibilities.</li>\n<li>Under Engineering, Procurement and Construction, the government funds construction without requiring private project financing. Under Build, Operate and Transfer (Toll), the developer depends on toll receipts.</li>\n<li>The conventional annuity model also transfers traffic risk to the authority, but does not incorporate the same upfront construction support arrangement. Consequently, the hybrid model meets both stated financial objectives.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to Mahakavi Subramania Bharati and his legacy, consider the following statements:</p>",
+"parts": [
+"<p>He supported the assertive nationalist leadership associated with Bal Gangadhar Tilak.</p>",
+"<p>He contributed to nationalist journalism through publications such as Swadesamitran, India and Vijaya.</p>",
+"<p>Bharatiya Bhasha Utsav, commemorating his birth anniversary, is organised by the Union Ministry of Culture.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2 and 3 only</p>",
+"c": "<p>1 and 3 only</p>",
+"d": "<p>1, 2 and 3</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong>Subramania Bharati supported the assertive nationalist leadership associated with Bal Gangadhar Tilak during the Swadeshi period. He attended the Surat session of the Indian National Congress in 1907 and supported Tilak alongside V. O. Chidambaram Pillai.</li>\n<li><strong>Statement 2 is correct:</strong>Bharati worked with the Tamil newspaper <em>Swadesamitran</em> and subsequently edited nationalist publications, including <em>India</em> and <em>Vijaya</em>. His journalism challenged colonial authority and encouraged political mobilisation among Tamil readers.\n<ul>\n<li>Facing colonial repression, he moved to French administered Pondicherry, where he continued his literary and political activities.</li>\n</ul>\n</li>\n<li><strong>Statement 3 is incorrect:</strong>Bharatiya Bhasha Utsav commemorates Bharati's birth anniversary on 11 December. The Department of School Education and Literacy, under the <strong>Ministry of Education</strong>, organises the observance.</li>\n<li>The initiative celebrates linguistic diversity, encourages multilingual learning and promotes appreciation of India's literary traditions.</li>\n<li>Bharati also advocated women's emancipation, social equality and national unity through his poetic compositions, essays and journalism.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements regarding the Asian Development Bank (ADB):</p>",
+"parts": [
+"<p>Statement-I: Member countries of the Asian Development Bank do not exercise equal voting power.</p>",
+"<p>Statement-II: The voting power of each member comprises basic votes and proportional votes linked to its capital shareholding.</p>",
+"<p>Statement-III: The President of the Asian Development Bank must be a national of a regional member country.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-II and Statement-III are correct and both of them explain Statement-I</p>",
+"b": "<p>Both Statement-II and Statement-III are correct, but only one of them explains Statement-I</p>",
+"c": "<p>Only one of Statement-II and Statement-III is correct and that explains Statement-I</p>",
+"d": "<p>Neither Statement-II nor Statement-III is correct</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement-I is correct:</strong>The Asian Development Bank follows a weighted voting system in which members can exercise different levels of influence over institutional decisions.</li>\n<li><strong>Statement-II is correct and explains Statement-I:</strong>Article 33 of the bank's agreement provides for a combination of basic and proportional voting rights. Basic votes are allocated equally among members, whereas proportional votes correspond to their holdings of capital shares.\n<ul>\n<li>Consequently, a larger shareholding generally confers greater voting power, irrespective of population size or the geographical location of a member country.</li>\n</ul>\n</li>\n<li><strong>Statement-III is correct but does not explain Statement-I:</strong>Under Article 34, the bank's president must be a national of a regional member. This nationality requirement concerns institutional leadership rather than the distribution of member voting rights.</li>\n<li>The bank admits regional and eligible nonregional countries. Its governance framework therefore combines broad membership with financial participation and differentiated responsibilities in institutional decision making.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the Best Tourism Villages initiative of UN Tourism, consider the following eligibility conditions:</p>",
+"parts": [
+"<p>Low population density with a maximum of 15,000 inhabitants.</p>",
+"<p>Location within landscapes characterised by traditional economic activities such as agriculture, forestry or fishing.</p>",
+"<p>Existence of shared community values and rural lifestyles.</p>",
+"<p>Prior inscription on the United Nations Educational, Scientific and Cultural Organization (UNESCO) World Heritage List.</p>"
+],
+"prompt": "<p>Which of the conditions given above are prescribed under the initiative?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2, 3 and 4 only</p>",
+"c": "<p>1, 2 and 3 only</p>",
+"d": "<p>1, 3 and 4 only</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong>The initiative targets settlements exhibiting low population density and having no more than 15,000 inhabitants. This criterion distinguishes village tourism from urban tourism.</li>\n<li><strong>Statement 2 is correct:</strong>Candidate villages should possess landscapes associated with established traditional livelihoods, including farming, forestry, livestock rearing or fishing. Tourism is expected to complement these activities.</li>\n<li><strong>Statement 3 is correct:</strong>Shared community values and identifiable rural lifestyles constitute eligibility requirements, reflecting the importance of local cultural identity.</li>\n<li><strong>Statement 4 is incorrect:</strong>Recognition under the UNESCO World Heritage framework is not a prerequisite. Villages with locally significant heritage can also qualify.</li>\n<li>National tourism administrations submit applications on behalf of their respective UN Tourism member countries; villages cannot apply independently.</li>\n<li>The initiative evaluates candidates across dimensions including resource conservation, economic viability, social inclusion, environmental sustainability, governance, infrastructure, connectivity and visitor safety.</li>\n<li>Its broader objective is to strengthen rural livelihoods while safeguarding community heritage.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements:</p>",
+"parts": [
+"<p>Statement-I: Conservation translocation of eastern swamp deer from Kaziranga National Park to Manas National Park can strengthen the long-term survival prospects of the subspecies.</p>",
+"<p>Statement-II: Establishing geographically separated viable populations can reduce extinction vulnerability arising from localised environmental disturbances and disease outbreaks.</p>",
+"<p>Statement-III: Manas National Park possesses alluvial grasslands and riverine habitats suitable for supporting swamp deer populations.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-II and Statement-III are correct and both of them explain Statement-I</p>",
+"b": "<p>Both Statement-II and Statement-III are correct, but only one of them explains Statement-I</p>",
+"c": "<p>Only one of Statement-II and Statement-III is correct and that explains Statement-I</p>",
+"d": "<p>Neither Statement-II nor Statement-III is correct</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement-I is correct:</strong>Conservation translocation of eastern swamp deer from Kaziranga to Manas contributes to subspecies recovery by establishing another population within its historical geographical range.\n<ul>\n<li>A conservation initiative involving Assam's Forest Department, Wildlife Trust of India and Oil and Natural Gas Corporation supported this restoration effort.</li>\n</ul>\n</li>\n<li><strong>Statement-II is correct and explains Statement-I:</strong>Geographical separation of populations reduces dependence on conditions prevailing at one site. Severe flooding, epidemics or other local disturbances are therefore less likely to eliminate the entire subspecies simultaneously.</li>\n<li><strong>Statement-III is correct and explains Statement-I:</strong>Manas contains alluvial grasslands and riverine habitats that provide suitable feeding grounds and environmental conditions for swamp deer.\n<ul>\n<li>The presence of appropriate habitat increases the prospects of successful establishment, reproduction and population growth after release.</li>\n</ul>\n</li>\n<li>Nevertheless, translocation requires continued monitoring, protection against poaching, habitat management and disease surveillance. Establishing multiple viable populations is a recognised conservation strategy.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>A Navratna Central Public Sector Enterprise (CPSE) is granted Maharatna status by the Government of India.</p>\n<p>Which one of the following best describes the implications of this change in status?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>The enterprise gains greater autonomy in domestic investments, while its overseas investment powers remain unchanged.</p>",
+"b": "<p>The enterprise receives greater flexibility in raising capital, while its strategic investment powers remain unchanged.</p>",
+"c": "<p>The enterprise becomes eligible for enhanced financial assistance from the government for its commercial expansion.</p>",
+"d": "<p>The enterprise gains greater delegated powers to undertake strategic investments and business expansion within prescribed financial and policy limits.</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Option (d) is correct:</strong>The Maharatna scheme seeks to improve the commercial competitiveness of selected Central Public Sector Enterprises by enhancing the decision-making authority of their boards.</li>\n<li>Compared with Navratna enterprises, Maharatna enterprises enjoy <strong>greater delegated powers relating to investments, establishment of subsidiaries, joint ventures, mergers and acquisitions</strong>, subject to prescribed conditions.</li>\n<li>Such delegation enables enterprises to respond more rapidly to market opportunities, undertake expansion and strengthen their presence in domestic and international markets.</li>\n<li>However, financial autonomy does not imply unlimited investment authority. The exercise of delegated powers remains subject to applicable investment ceilings, government policy guidelines and corporate governance requirements.</li>\n<li>The scheme does not automatically alter the government's ownership or shareholding in the enterprise. Disinvestment constitutes a separate policy decision.</li>\n<li>Therefore, Maharatna classification represents a mechanism for balancing public ownership with commercial flexibility, allowing enterprises to undertake specified strategic investments without seeking separate government approval for every eligible proposal.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following countries of northeastern Africa:</p>",
+"parts": [
+"<p>Sudan</p>",
+"<p>Ethiopia</p>",
+"<p>Djibouti</p>",
+"<p>Somalia</p>"
+],
+"prompt": "<p>How many of the above countries share a land border with Eritrea?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>Only three</p>",
+"d": "<p>All four</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Sudan shares a land boundary with Eritrea:</strong>It lies west and northwest of Eritrea, connecting the country geographically with northeastern Africa and the Sahelian region.</li>\n<li><strong>Ethiopia shares a land boundary with Eritrea:</strong>It occupies the territory immediately south of Eritrea. Following Eritrean independence in 1993, Ethiopia became landlocked and consequently depends on access arrangements through neighbouring countries for maritime trade.</li>\n<li><strong>Djibouti shares a land boundary with Eritrea:</strong>It lies southeast of Eritrea, close to the southern entrance of the Red Sea near the Bab el Mandeb Strait.</li>\n<li><strong>Somalia does not share a land boundary with Eritrea:</strong>Although both belong to the Horn of Africa region, Somalia lies farther southeast, beyond Ethiopia and Djibouti.</li>\n<li>Eritrea has an extensive coastline along the Red Sea, including the Dahlak Archipelago. Its coastal location is strategically important because commercial shipping moves between the Indian Ocean, Red Sea and Mediterranean through this wider maritime transport corridor.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/Eritrea.jpg' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Eritrea.jpg' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements regarding highway infrastructure financing in India:</p>",
+"parts": [
+"<p>Statement-I: The Toll-Operate-Transfer (TOT) Model is designed to finance the initial construction of highways by granting toll collection rights before their commercial operation begins.</p>",
+"<p>Statement-II: Under the Toll-Operate-Transfer Model, toll collection rights over publicly funded operational highways are assigned to private concessionaires against an upfront lump-sum payment.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I</p>",
+"b": "<p>Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I</p>",
+"c": "<p>Statement-I is correct but Statement-II is incorrect</p>",
+"d": "<p>Statement-I is incorrect but Statement-II is correct</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement-I is incorrect:</strong>The Toll Operate Transfer model monetises existing operational highways rather than financing their construction through a concession granted before they become operational.</li>\n<li><strong>Statement-II is correct:</strong>Under the model, the public authority grants a private concessionaire toll collection rights over an operational publicly funded highway for a specified concession period in exchange for an upfront payment.\n<ul>\n<li>The concessionaire is responsible for operating and maintaining the highway during the agreed period and recovers its investment through user charges.</li>\n</ul>\n</li>\n<li>Traffic fluctuations can therefore affect its revenue and commercial returns, unlike the scheduled annuity payments characterising the Hybrid Annuity Model.</li>\n<li>The public authority can use proceeds from monetising existing infrastructure to support fresh infrastructure investment, thereby recycling capital.</li>\n<li>This arrangement does not amount to permanent privatisation of the highway. The concession transfers specified commercial and maintenance responsibilities for a defined duration, subject to contractual standards and public oversight requirements.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Match List-I with List-II and select the correct answer using the code given below the lists:</p>\n<table>\n<thead>\n<tr>\n<th>List-I (Reports published by Asian Development Bank (ADB))</th>\n<th>List-II (Primary focus area)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>A. Asian Development Outlook</td>\n<td>1. Regional trade, investment and economic integration</td>\n</tr>\n<tr>\n<td>B. Asian Economic Integration Report</td>\n<td>2. Economic, social and environmental indicators</td>\n</tr>\n<tr>\n<td>C. Asia Bond Monitor</td>\n<td>3. Economic growth, inflation and macroeconomic prospects</td>\n</tr>\n<tr>\n<td>D. Key Indicators for Asia and the Pacific</td>\n<td>4. East Asian local currency bond markets</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>Select the correct answer using the code given below:</p>",
+"a": "<p>A-3, B-2,C-4,D-1</p>",
+"b": "<p>A-3, B-1,C-4,D-2</p>",
+"c": "<p>A-2, B-1,C-3,D-4</p>",
+"d": "<p>A-1, B-3,C-4,D-2</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>A–3 is correctly matched:</strong>Asian Development Outlook assesses macroeconomic developments across developing Asia and the Pacific, including output growth, inflation and economic challenges. Its forecasts support macroeconomic policy analysis.</li>\n<li><strong>B–1 is correctly matched:</strong>Asian Economic Integration Report examines regional economic interconnectedness through trade, investment, financial integration and cross border movements of people. It analyses how cooperation can reduce economic fragmentation.</li>\n<li><strong>C–4 is correctly matched:</strong>Asia Bond Monitor tracks developments in East Asian local currency bond markets. It assesses financing conditions, bond market performance, policy changes and risks affecting borrowers and investors.</li>\n<li><strong>D–2 is correctly matched:</strong>Key Indicators for Asia and the Pacific provides statistical information relating to economic performance, social conditions, environmental trends and development outcomes, enabling comparisons between member economies.</li>\n<li>These publications perform complementary rather than identical functions. Together, they help governments, researchers and investors understand structural development challenges, shifting financial conditions, regional integration patterns and the macroeconomic outlook.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the postal ballot facility in elections to the Lok Sabha and State Legislative Assemblies in India, consider the following categories of electors:</p>",
+"parts": [
+"<p>Members of the Armed Forces and members of State armed police forces serving outside their respective States.</p>",
+"<p>Senior citizens above the age of 85 years.</p>",
+"<p>Electors recorded as persons with disabilities in electoral rolls and possessing the prescribed benchmark disability certification.</p>",
+"<p>Undertrial prisoners in ordinary judicial custody.</p>"
+],
+"prompt": "<p>Which of the categories given above are eligible to exercise their franchise through postal ballots, subject to prescribed procedures?</p>",
+"a": "<p>1, 2 and 3 only</p>",
+"b": "<p>1 and 4 only</p>",
+"c": "<p>2, 3 and 4 only</p>",
+"d": "<p>1, 2, 3 and 4</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Category 1 is eligible:</strong>Members of the Armed Forces and members of State armed police forces serving outside their respective States qualify as service voters and can exercise their franchise through postal ballots.</li>\n<li><strong>Category 2 is eligible:</strong>Senior electors above the age of 85 years can opt for postal voting under the absentee voter provisions. The facility allows eligible individuals to vote from home.</li>\n<li><strong>Category 3 is eligible:</strong>Electors identified as persons with disabilities in electoral records who possess the required benchmark disability certification may apply for postal voting.</li>\n<li><strong>Category 4 is not eligible:</strong>Section 62(5) of the Representation of the People Act, 1951 generally prohibits voting by individuals confined in prison, including undertrial prisoners.\n<ul>\n<li>However, the legislation expressly exempts people held under <strong>preventive detention</strong>from this prohibition. Such electors may receive postal ballots under the prescribed election rules.</li>\n</ul>\n</li>\n<li>Postal voting thus facilitates electoral participation without removing statutory voting disqualifications.</li>\n</ul>\n<p>&nbsp;</p>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}

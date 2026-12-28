@@ -1,0 +1,157 @@
+{
+"date": "2026-12-21",
+"url": "https://www.insightsonindia.com/2026/12/21/upsc-current-affairs-quiz-21-december-2026-daily-prelims-quiz/",
+"quiz_id": "535",
+"title": "UPSC Current Affairs Quiz : 21 December 2026",
+"time_limit": 960,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>With reference to micronutrient deficiencies and anaemia, consider the following statements:</p>",
+"parts": [
+"<p>A decline in blood haemoglobin concentration generally precedes the depletion of iron reserves in the body.</p>",
+"<p>Deficiencies of certain vitamins can cause anaemia even when dietary iron intake is adequate.</p>",
+"<p>Impaired intestinal absorption can result in micronutrient deficiencies despite adequate dietary intake.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2 and 3 only</p>",
+"c": "<p>1 and 3 only</p>",
+"d": "<p>1, 2 and 3</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect.</strong> Iron deficiency develops in stages. When the body loses more iron than it absorbs, it initially draws on stored iron to maintain haemoglobin production.</li>\n<li><strong>Serum ferritin</strong>, a marker of stored iron, typically falls during this early stage. Haemoglobin may remain within the normal range even after iron stores have been depleted.</li>\n<li>As the deficiency progresses, the supply of iron to the bone marrow becomes insufficient for normal red blood cell production. Haemoglobin eventually falls below the threshold for anaemia.</li>\n<li><strong>Statement 2 is correct.</strong> Folate and vitamin B12 are essential for DNA synthesis in developing red blood cells. A deficiency of either vitamin can impair cell division and cause <strong>megaloblastic anaemia</strong> despite adequate iron intake.</li>\n<li><strong>Statement 3 is correct.</strong> The small intestine absorbs many essential nutrients. Damage to its lining can reduce absorption, leaving the body deficient even when the diet supplies adequate amounts of these nutrients.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Country X finances a solar power project in Country Y. Country Y authorises the transfer of the resulting emission reductions to Country X for meeting its Nationally Determined Contribution (NDC). Both countries undertake corresponding adjustments to prevent double counting. Which one of the following provisions of the Paris Agreement governs the international accounting of such mitigation outcomes?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Article 6.4 concerning the centralised mechanism for crediting emission reductions</p>",
+"b": "<p>Article 6.8 concerning non-market approaches to international cooperation</p>",
+"c": "<p>Article 9 concerning financial assistance to developing countries</p>",
+"d": "<p>Article 6.2 concerning cooperative approaches involving internationally transferred mitigation outcomes</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Option (d) is correct.</strong> Article 6.2 of the Paris Agreement provides accounting guidance for countries cooperating voluntarily through the use of <strong>internationally transferred mitigation outcomes</strong> towards their nationally determined contributions.</li>\n<li>The solar project reduces emissions in Country Y. Financing the project gives Country X no automatic right to count those reductions towards its climate target. The host country must authorise the relevant international use.</li>\n<li>A <strong>corresponding adjustment</strong> prevents both countries from claiming the same mitigation outcome. For targets expressed in emissions, Country Y adds the transferred quantity to its emissions balance and Country X subtracts it upon use.</li>\n<li>These adjustments affect the accounts used to track progress towards national targets. The physical reduction remains reflected in the national emissions inventory of the country where it occurred.</li>\n<li>Article 6.4 establishes a crediting mechanism under international supervision. Article 6.8 concerns cooperation through nonmarket approaches. Article 9 addresses financial support for developing countries.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Under the PM Surya Ghar: Muft Bijli Yojana, an electricity distribution company consolidates the demand of several residential households and arranges rooftop solar installations on their behalf. Which one of the following best describes this implementation arrangement?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Utility-Led Aggregation</p>",
+"b": "<p>Individual consumer-led capital expenditure model</p>",
+"c": "<p>Direct bilateral agreement between a household and a Renewable Energy Service Company</p>",
+"d": "<p>Model Solar Village programme</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Option (a) is correct.</strong> Under Utility Led Aggregation, an electricity distribution company or another entity designated by the State arranges rooftop solar installations on behalf of participating residential households.</li>\n<li>The decisive clue is who organises the installations. The utility brings together demand from several households and coordinates implementation. Each family therefore need not organise the entire procurement process separately.</li>\n<li>Under the <strong>Renewable Energy Service Company model</strong>, a third party invests in the rooftop system. The consumer pays for electricity consumed under the agreement and avoids the initial cost of purchasing the equipment.</li>\n<li>The two arrangements can overlap. A utility may aggregate demand and engage a service company. The absence of an upfront payment alone cannot identify which arrangement the question describes.</li>\n<li>Under the consumer financed route, a household selects a registered vendor and arranges payment, potentially through a loan. A model solar village grant supports a selected village’s solar development.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the powers of Special Courts under the Fugitive Economic Offenders Act, 2018, consider the following statements:</p>",
+"parts": [
+"<p>Statement-I: Under the Fugitive Economic Offenders Act, 2018, a Special Court may order confiscation of property before the individual is convicted of the scheduled offence.</p>",
+"<p>Statement-II: The Special Court is required to establish the facts necessary for declaring an individual a fugitive economic offender beyond reasonable doubt.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I</p>",
+"b": "<p>Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I.</p>",
+"c": "<p>Statement-I is correct but Statement-II is incorrect.</p>",
+"d": "<p>Statement-I is incorrect but Statement-II is correct.</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Statement I is correct.</strong> Section 12 of the Fugitive Economic Offenders Act, 2018 empowers a Special Court to declare an individual a fugitive economic offender after hearing the application and recording its reasons in writing.</li>\n<li>Once the declaration is made, the Special Court may order confiscation of specified property in favour of the Central Government. A conviction for the scheduled offence is unnecessary for this purpose.</li>\n<li><strong>Statement II is incorrect.</strong> Section 16 prescribes the standard of <strong>preponderance of probabilities</strong> for determining questions of fact under the Act. The court considers whether the evidence makes a fact more likely than its contrary.</li>\n<li>The Director or the officer authorised by the Director bears the burden of establishing that the individual is a fugitive economic offender and that the property falls within the relevant statutory category.</li>\n<li>The declaration leaves the question of criminal guilt for determination in the prosecution for the scheduled offence.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>A traveller undertakes an overland journey across the Sahel region of Africa from the Atlantic Ocean to the Red Sea. Which one of the following sequences represents a possible route in which each successive country shares a land boundary with the preceding country, without entering any other country?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Senegal – Mali – Burkina Faso – Chad – Sudan</p>",
+"b": "<p>Mauritania – Mali – Niger – Chad – Sudan</p>",
+"c": "<p>Mauritania – Niger – Nigeria – Chad – Sudan</p>",
+"d": "<p>Senegal – Mali – Burkina Faso – Niger – Sudan</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Option (b) is correct.</strong> Mauritania has an Atlantic coastline and shares its eastern frontier with Mali. Mali extends eastwards to Niger, which borders Chad. Chad shares its eastern boundary with Sudan, a country with a Red Sea coastline.</li>\n<li><strong>Lake Chad</strong> provides a useful geographical reference along this stretch of the Sahel. The four countries surrounding the lake are Niger, Nigeria, Chad and Cameroon. A traveller can cross directly from Niger into Chad without entering Nigeria.</li>\n<li><strong>Option (a) is incorrect.</strong> Burkina Faso borders Mali and Niger, but it has no common boundary with Chad. The proposed journey therefore requires an additional country between Burkina Faso and Chad.</li>\n<li><strong>Option (c) is incorrect.</strong> Mauritania and Niger have no common frontier. Mali lies between them along the proposed route.</li>\n<li><strong>Option (d) is incorrect.</strong> Niger shares a boundary with Chad, whereas Sudan lies farther east. A direct crossing from Niger into Sudan is geographically impossible.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/sahel_reg.png' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/sahel_reg.png' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to international climate change initiatives, consider the following pairs:</p>\n<table>\n<thead>\n<tr>\n<th>Framework / Mechanism</th>\n<th>Mandate / Institutional feature</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. United Nations Framework Convention on Climate Change</td>\n<td>Recognises common but differentiated responsibilities and respective capabilities</td>\n</tr>\n<tr>\n<td>2. Green Climate Fund</td>\n<td>Serves as an operating entity of the Convention’s Financial Mechanism</td>\n</tr>\n<tr>\n<td>3. Fund for Responding to Loss and Damage</td>\n<td>Functions under the governing Board of the Green Climate Fund</td>\n</tr>\n<tr>\n<td>4. Paris Agreement</td>\n<td>Seeks to hold global warming well below 2°C while pursuing efforts to limit it to 1.5°C above pre-industrial levels</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>How many of the above pairs are correctly matched?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>Only three</p>",
+"d": "<p>All four</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Pair 1 is correctly matched.</strong> Article 3 of the United Nations Framework Convention on Climate Change recognises equity and common but differentiated responsibilities and respective capabilities. It calls upon developed countries to take the lead in addressing climate change.</li>\n<li><strong>Pair 2 is correctly matched.</strong> The Green Climate Fund is an operating entity of the Convention’s Financial Mechanism. It supports developing countries in reducing emissions and adapting to climate impacts.</li>\n<li><strong>Pair 3 is incorrectly matched.</strong> The Fund for Responding to Loss and Damage has its own governing Board. It assists particularly vulnerable developing countries in responding to economic and noneconomic losses associated with climate change.</li>\n<li>The two funds have separate governance arrangements. Their participation in the same financial mechanism under the Convention creates no administrative hierarchy between them.</li>\n<li><strong>Pair 4 is correctly matched.</strong> The Paris Agreement measures both temperature goals against preindustrial levels. They concern the increase in global average temperature.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the PM Surya Ghar: Muft Bijli Yojana, consider the following statements:</p>",
+"parts": [
+"<p>It is a Central Sector Scheme administered by the Ministry of Power.</p>",
+"<p>A household that has previously received central financial assistance for rooftop solar installation may receive additional assistance for expanding its capacity within the prescribed cumulative ceiling.</p>",
+"<p>The maximum capacity eligible for central financial assistance also determines the maximum rooftop solar capacity that a household may install under the scheme.</p>"
+],
+"prompt": "<p>Which of the statements given above is/are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2 and 3 only</p>",
+"c": "<p>1 and 3 only</p>",
+"d": "<p>2 only</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect.</strong> The Ministry of New and Renewable Energy administers PM Surya Ghar as a Central Sector Scheme. Electricity distribution companies participate in implementation, which can cause confusion about the responsible Union ministry.</li>\n<li><strong>Statement 2 is correct.</strong> Under the residential capital expenditure guidelines, a household that previously received central assistance for a smaller installation may qualify for assistance when it adds eligible capacity.</li>\n<li>For example, consider a household that received assistance for a system of one kilowatt and subsequently expands it to four kilowatts. The expansion adds three kilowatts, but only two fall within the cumulative ceiling of three kilowatts.</li>\n<li><strong>Statement 3 is incorrect.</strong> The ceiling determines how much installed capacity qualifies for central assistance. A household may install a larger system subject to applicable technical and regulatory requirements.</li>\n<li>The distinction matters because the total installation cost can continue to rise after the central subsidy reaches its maximum.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the Fugitive Economic Offenders Act, 2018, consider the following statements:</p>",
+"parts": [
+"<p>A court or tribunal may prevent a declared fugitive economic offender from defending a civil claim.</p>",
+"<p>A company can be prevented from pursuing a civil claim only when the individual filing the claim on its behalf has been declared a fugitive economic offender.</p>",
+"<p>Confiscation of proceeds of crime requires the declared offender to hold ownership of the property concerned.</p>",
+"<p>Property situated outside India and owned by the declared offender may be confiscated even if it does not constitute proceeds of crime.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>Only three</p>",
+"d": "<p>All four</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> Section 14 allows a court or tribunal in India to prevent a declared fugitive economic offender from bringing or defending a civil claim. The authority has discretion when deciding whether to exercise this power.</li>\n<li><strong>Statement 2 is incorrect.</strong> The provision also covers a company whose promoter, key managerial personnel or majority shareholder has been declared a fugitive economic offender. The person filing the claim need not personally be the declared offender.</li>\n<li><strong>Statement 3 is incorrect.</strong> Under Section 12, confiscation may extend to proceeds of crime located in India or abroad, even where another person owns the property.</li>\n<li><strong>Statement 4 is correct.</strong> The Special Court may also confiscate other property or benami property owned by the declared offender, including property situated abroad.</li>\n<li>The ownership requirement therefore differs between the two categories under the Act. For proceeds of crime, the crucial link is the origin of the property.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>The Demoiselle crane (<em>Grus virgo</em>), popularly known as Kurjan in Rajasthan, migrates from its breeding grounds in Eurasia to its wintering grounds in the Indian subcontinent. Which one of the following major migratory flyways is associated with this movement?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Central Asian Flyway</p>",
+"b": "<p>East Asian–Australasian Flyway</p>",
+"c": "<p>Black Sea–Mediterranean Flyway</p>",
+"d": "<p>East Atlantic Flyway</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Option (a) is correct.</strong> The Central Asian Flyway connects breeding areas in northern and central Eurasia with wintering grounds in South Asia. Demoiselle cranes arriving in Rajasthan form part of this seasonal movement.</li>\n<li>A flyway includes breeding grounds, places where birds rest and feed during migration, and areas where they spend the winter. Different populations can follow different paths within the same flyway.</li>\n<li>The direction of movement offers a useful clue. The <strong>East Asian–Australasian Flyway</strong> links eastern Asia with Southeast Asia and Australasia. The Black Sea–Mediterranean Flyway connects parts of Eurasia with the Mediterranean region and Africa.</li>\n<li>The East Atlantic Flyway follows the western margins of Europe and Africa. Its principal wintering areas lie well west of the Indian subcontinent.</li>\n<li>In the dry landscapes of western Rajasthan, the migrating cranes use wetlands for roosting and nearby open fields for feeding. Conserving both habitats helps sustain wintering flocks throughout their stay.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/1.png' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/1.png' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following information regarding citizenship provisions under Section 6A of the Citizenship Act, 1955:</p>\n<table>\n<thead>\n<tr>\n<th>Period of entry into Assam from the specified territory</th>\n<th>Citizenship provision</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Before 1 January 1966</td>\n<td>Deemed citizenship, subject to statutory conditions</td>\n</tr>\n<tr>\n<td>2. From 1 January 1966 to 24 March 1971</td>\n<td>Registration and temporary exclusion from electoral rolls, subject to statutory conditions</td>\n</tr>\n<tr>\n<td>3. On or after 25 March 1971</td>\n<td>Eligibility for citizenship under Section 6A after ten years of ordinary residence</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>Which of the above pairs are correctly matched?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2 and 3 only</p>",
+"c": "<p>1 and 3 only</p>",
+"d": "<p>1, 2 and 3</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Pair 1 is correctly matched:</strong>Section 6A provides deemed citizenship to eligible persons of Indian origin who entered Assam from the specified territory before 1 January 1966 and satisfied the prescribed ordinary residence requirement.</li>\n<li><strong>Pair 2 is correctly matched:</strong>Eligible persons entering during the intermediate period must register following detection as foreigners. They are excluded from electoral rolls for ten years calculated from their date of detection.</li>\n<li><strong>Pair 3 is incorrectly matched:</strong>Persons entering Assam on or after 25 March 1971 are outside the special citizenship regularisation mechanism established under Section 6A. Ordinary residence alone cannot establish eligibility under this provision.</li>\n<li><strong>Constitutional context:</strong>Section 6A was introduced through the Citizenship (Amendment) Act, 1985, to implement citizenship provisions associated with the Assam Accord.</li>\n<li><strong>Legal distinction:</strong>Exclusion from Section 6A does not independently determine eligibility under every other citizenship provision. Individual legal status must be assessed according to applicable laws and procedures.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}

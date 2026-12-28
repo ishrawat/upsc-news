@@ -1,0 +1,172 @@
+{
+"date": "2026-12-10",
+"url": "https://www.insightsonindia.com/2026/12/10/upsc-current-affairs-quiz-10-december-2026-daily-prelims-quiz/",
+"quiz_id": "501",
+"title": "UPSC Current Affairs Quiz : 10 December 2026",
+"time_limit": 960,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>Consider the following statements:</p>",
+"parts": [
+"<p>Statement-I: Rural areas situated downwind of major urban centres can experience elevated ground-level ozone concentrations despite having relatively low local vehicular emissions.</p>",
+"<p>Statement-II: Ground-level ozone can form through sunlight-driven chemical reactions involving nitrogen oxides and volatile organic compounds transported from distant emission sources.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I</p>",
+"b": "<p>Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I</p>",
+"c": "<p>Statement-I is correct but Statement-II is incorrect</p>",
+"d": "<p>Statement-I is incorrect but Statement-II is correct</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement-I is correct:</strong>Rural and suburban regions located downwind of urban and industrial centres can experience elevated concentrations of ground-level ozone. Atmospheric circulation transports ozone and its precursor pollutants across considerable distances. Consequently, regions with limited local industrial activity or vehicular emissions are not necessarily protected from photochemical air pollution.</li>\n<li><strong>Statement-II is correct:</strong>Ground-level ozone is a secondary pollutant formed through photochemical reactions involving nitrogen oxides and volatile organic compounds in the presence of sunlight. These precursor pollutants originate from vehicles, thermal power plants, industrial processes, biomass burning and certain natural sources.</li>\n<li><strong>Statement-II correctly explains Statement-I:</strong>Ozone formation requires favourable atmospheric conditions and sufficient reaction time. Polluted air masses transported away from emission centres can therefore develop elevated ozone concentrations. Furthermore, fresh nitric oxide emissions in urban areas may temporarily consume ozone through chemical reactions. Reduced nitric oxide availability in certain downwind regions can facilitate ozone accumulation, adversely affecting respiratory health and agricultural productivity.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements:</p>",
+"parts": [
+"<p>Statement-I: The National Human Rights Commission cannot directly impose criminal punishment on perpetrators of human rights violations or issue an enforceable decree awarding compensation.</p>",
+"<p>Statement-II: The Protection of Human Rights Act, 1993, empowers the National Human Rights Commission to recommend compensation, prosecution or other appropriate action following an inquiry.</p>",
+"<p>Statement-III: The National Human Rights Commission possesses certain powers of a civil court while conducting inquiries into complaints.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-II and Statement-III are correct and both of them explain Statement-I</p>",
+"b": "<p>Both Statement-II and Statement-III are correct but only one of them explains Statement-I</p>",
+"c": "<p>Only one of Statements-II and III is correct and that explains Statement-I</p>",
+"d": "<p>Neither Statement-II nor Statement-III is correct</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement-I is correct:</strong>The National Human Rights Commission (NHRC) is a statutory institution responsible for protecting and promoting human rights. Its remedial jurisdiction differs from that of ordinary courts because it cannot independently convict offenders, impose criminal sentences or execute compensation decrees.</li>\n<li><strong>Statement-II is correct:</strong>Section 18 of the Protection of Human Rights Act, 1993, empowers the Commission to recommend compensation, initiation of prosecution, disciplinary proceedings or other suitable measures. It may also approach the Supreme Court or concerned High Court for appropriate judicial directions.</li>\n<li><strong>Statement-III is correct:</strong>Section 13 grants the Commission certain civil court powers during inquiries, including summoning witnesses, receiving evidence on affidavits, requisitioning public records and compelling document production.</li>\n<li><strong>Only Statement-II explains Statement-I:</strong>The recommendatory nature of its remedial powers explains the absence of direct punitive jurisdiction. Civil court powers facilitate evidence collection and investigation but do not independently confer authority to issue executable judicial decrees or impose criminal punishment.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the institutional architecture of India's space sector, consider the following statements:</p>",
+"parts": [
+"<p>The Indian National Space Promotion and Authorisation Centre acts as a single-window agency for authorising space activities by non-governmental entities.</p>",
+"<p>NewSpace India Limited is primarily responsible for granting regulatory authorisation to private satellite operators.</p>",
+"<p>The Indian National Space Promotion and Authorisation Centre facilitates access to existing government-owned space infrastructure for eligible private entities.</p>",
+"<p>Both the Indian National Space Promotion and Authorisation Centre and NewSpace India Limited function under the Department of Space.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>Only three</p>",
+"d": "<p>All four</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong>The Indian National Space Promotion and Authorisation Centre (IN-SPACe) functions as an autonomous agency under the Department of Space. It promotes, facilitates, authorises and supervises space activities undertaken by non-governmental entities within the applicable regulatory framework.</li>\n<li><strong>Statement 2 is incorrect:</strong>NewSpace India Limited (NSIL) is a government-owned commercial enterprise responsible for commercialising space technologies, procuring space assets and providing satellite and launch services. Regulatory authorisation of private space activities falls within the mandate of IN-SPACe.</li>\n<li><strong>Statement 3 is correct:</strong>IN-SPACe facilitates access to infrastructure, technical expertise and testing facilities available with the Indian Space Research Organisation (ISRO). Such arrangements reduce entry barriers for private enterprises undertaking capital-intensive space activities.</li>\n<li><strong>Statement 4 is correct:</strong>Both institutions operate under the Department of Space, although their functions differ considerably. The Indian Space Policy, 2023, establishes institutional separation between regulatory facilitation, commercial exploitation and advanced scientific research, enabling greater private participation while maintaining governmental oversight.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to tuberculosis and its prevention, consider the following statements:</p>",
+"parts": [
+"<p>The Bacillus Calmette–Guérin vaccine is derived from an attenuated strain of Mycobacterium tuberculosis.</p>",
+"<p>Individuals with latent tuberculosis infection can transmit tuberculosis bacteria even before developing active tuberculosis disease.</p>"
+],
+"prompt": "<p>Which of the statements given above is/are correct?</p>",
+"a": "<p>1 only</p>",
+"b": "<p>2 only</p>",
+"c": "<p>both 1 and 2</p>",
+"d": "<p>neither 1 nor 2</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect:</strong>The Bacillus Calmette–Guérin (BCG) vaccine is a live attenuated bacterial vaccine derived from Mycobacterium bovis, a species closely related to Mycobacterium tuberculosis. Attenuation reduces bacterial virulence while retaining the capacity to stimulate protective immune responses. The vaccine provides important protection against severe childhood tuberculosis, particularly tuberculous meningitis and disseminated tuberculosis. However, its effectiveness against pulmonary tuberculosis in adults varies across populations and geographical regions.</li>\n<li><strong>Statement 2 is incorrect:</strong>Latent tuberculosis infection occurs when an individual is infected with tuberculosis bacteria but does not have active tuberculosis disease. Such individuals are not infectious and cannot transmit the bacteria to others. However, latent infection may progress to active disease, particularly when immune defences become weakened.</li>\n<li><strong>Transmission and prevention:</strong>Infectious pulmonary or laryngeal tuberculosis generally spreads through airborne particles released by affected individuals. Early diagnosis, appropriate antimicrobial treatment, preventive therapy for eligible individuals, vaccination and adequate ventilation constitute important components of tuberculosis prevention strategies.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following pairs regarding global water governance initiatives:</p>\n<table>\n<thead>\n<tr>\n<th>Initiative/Institution</th>\n<th>Associated feature</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. United Nations Water Conference, 1977</td>\n<td>Adoption of the Mar del Plata Action Plan</td>\n</tr>\n<tr>\n<td>2. United Nations Water Conference, 2023</td>\n<td>Co-hosted by Tajikistan and the Netherlands</td>\n</tr>\n<tr>\n<td>3. UN-Water</td>\n<td>Independent specialised agency of the United Nations</td>\n</tr>\n<tr>\n<td>4. United Nations World Water Development Report</td>\n<td>Published by UNESCO on behalf of UN-Water</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>How many of the above pairs are correctly matched?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>Only three</p>",
+"d": "<p>All four</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Pair 1 is correctly matched:</strong>The United Nations Water Conference held at Mar del Plata, Argentina, adopted an action plan addressing water resource assessment, efficient utilisation, pollution prevention, institutional development and international cooperation. It contributed significantly to subsequent global initiatives concerning drinking water and sanitation.</li>\n<li><strong>Pair 2 is correctly matched:</strong>The United Nations Water Conference, 2023, was jointly hosted by Tajikistan and the Netherlands at United Nations Headquarters. It generated voluntary commitments under the Water Action Agenda to accelerate progress towards internationally agreed water-related objectives.</li>\n<li><strong>Pair 3 is incorrectly matched:</strong>UN-Water is an interagency coordination mechanism rather than an independent specialised agency. It facilitates cooperation among United Nations organisations and international partners addressing freshwater management and sanitation challenges.</li>\n<li><strong>Pair 4 is correctly matched:</strong>The United Nations Educational, Scientific and Cultural Organization (UNESCO) publishes the United Nations World Water Development Report on behalf of UN-Water. The report provides thematic assessments, policy recommendations and evidence supporting sustainable water management.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Bunia, the administrative capital of Ituri province in the Democratic Republic of the Congo, lies close to a major lake forming part of the country's international boundary. Which one of the following correctly identifies this lake and the neighbouring country sharing it?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Lake Albert — Uganda</p>",
+"b": "<p>Lake Edward — Rwanda</p>",
+"c": "<p>Lake Kivu — Uganda</p>",
+"d": "<p>Lake Tanganyika — Burundi</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Geographical location:</strong>Ituri province lies in the northeastern part of the Democratic Republic of the Congo (DRC). Its administrative capital, Bunia, is situated west of Lake Albert, which occupies a depression associated with the western branch of the East African Rift System.</li>\n<li><strong>International boundary:</strong>Lake Albert is shared between Uganda and the Democratic Republic of the Congo. It forms part of their international boundary and belongs to the interconnected drainage network associated with the Nile River system.</li>\n<li><strong>Other regional lakes:</strong>Lake Edward is shared by Uganda and the Democratic Republic of the Congo, whereas Lake Kivu lies between Rwanda and the Democratic Republic of the Congo. Lake Tanganyika is shared by Burundi, Tanzania, Zambia and the Democratic Republic of the Congo.</li>\n<li><strong>Geographical significance:</strong>The African Great Lakes influence regional freshwater availability, fisheries, biodiversity, transportation and human settlements. Their distribution reflects extensive tectonic activity associated with continental rifting, particularly along the Albertine Rift region.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/african_grate_lake.png' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/african_grate_lake.png' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to legal aid institutions in India, consider the following statements:</p>",
+"parts": [
+"<p>The Supreme Court Legal Services Committee is constituted by the Central Government under the Legal Services Authorities Act, 1987.</p>",
+"<p>A sitting judge of the Supreme Court serves as the Chairperson of the Supreme Court Legal Services Committee.</p>",
+"<p>The Secretary of the Supreme Court Legal Services Committee is appointed by the Chief Justice of India.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect:</strong>The Supreme Court Legal Services Committee (SCLSC) is constituted by the National Legal Services Authority (NALSA), referred to as the Central Authority under the Legal Services Authorities Act, 1987. Section 3A provides the statutory basis for establishing this Committee, rather than authorising its constitution directly by the Central Government.</li>\n<li><strong>Statement 2 is correct:</strong>Section 3A provides that a sitting judge of the Supreme Court shall serve as the Chairperson of the Committee. Other members possessing prescribed qualifications and experience are nominated by the Chief Justice of India.</li>\n<li><strong>Statement 3 is correct:</strong>The Chief Justice of India appoints the Secretary of the Committee. The appointee must possess qualifications and experience prescribed by the Central Government.</li>\n<li><strong>Constitutional significance:</strong>Article 39A directs the State to promote equal justice and provide free legal aid. The Committee facilitates access to competent legal representation for eligible persons in matters falling within the Supreme Court's jurisdiction.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to Bangaram Island, consider the following statements:</p>",
+"parts": [
+"<p>It forms part of the Lakshadweep archipelago in the Arabian Sea.</p>",
+"<p>It is situated close to Agatti Island.</p>",
+"<p>Its surrounding coral reef system is associated with the submerged continental shelf of the Gulf of Mannar.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong>Bangaram Island belongs to the Lakshadweep archipelago situated in the Arabian Sea, off the southwestern coast of mainland India. Lakshadweep comprises coral islands, atolls, reefs and submerged banks, representing an important marine ecological region within India's maritime territory.</li>\n<li><strong>Statement 2 is correct:</strong>Bangaram is located near Agatti Island. Agatti serves as an important transport gateway for accessing Bangaram. Nearby islands, including Thinnakara and Parali, are associated with the same lagoon system, reflecting the distinctive geographical characteristics of coral atolls.</li>\n<li><strong>Statement 3 is incorrect:</strong>Bangaram belongs to the Lakshadweep coral reef system rather than the Gulf of Mannar. The Gulf of Mannar lies between southeastern India and Sri Lanka and constitutes a geographically distinct marine ecosystem.</li>\n<li><strong>Ecological significance:</strong>Coral reefs support diverse marine organisms, provide habitats for commercially important fish species and contribute to coastal protection. These ecosystems remain vulnerable to ocean warming, coral bleaching, marine pollution and unsustainable tourism activities.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/lakshadweep_.jpg' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/lakshadweep_.jpg' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the geographical characteristics of the Democratic Republic of the Congo, consider the following statements:</p>",
+"parts": [
+"<p>The Congo River crosses the Equator more than once during its course.</p>",
+"<p>The Congo River basin lies entirely within the territorial boundaries of the Democratic Republic of the Congo.</p>",
+"<p>The Democratic Republic of the Congo possesses a coastline along the Atlantic Ocean.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 3 only</p>",
+"b": "<p>1 and 2 only</p>",
+"c": "<p>2 and 3 only</p>",
+"d": "<p>2 only</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong>The Congo River follows a curved course across Central Africa and crosses the Equator twice before reaching the Atlantic Ocean. Its drainage network extends across both hemispheres, enabling tributaries to receive rainfall during different seasonal periods and contributing to relatively sustained river discharge.</li>\n<li><strong>Statement 2 is incorrect:</strong>Although the Democratic Republic of the Congo occupies a substantial portion of the Congo River basin, the drainage basin extends beyond its national boundaries. It encompasses territories belonging to several neighbouring countries, including the Republic of the Congo, Central African Republic, Angola and Zambia.</li>\n<li><strong>Statement 3 is correct:</strong>The Democratic Republic of the Congo possesses a narrow Atlantic coastline in its western territory. The Congo River reaches the Atlantic Ocean through an estuarine region, providing the country with direct maritime access.</li>\n<li><strong>Geographical significance:</strong>The Congo basin contains extensive tropical rainforests, wetlands and freshwater ecosystems. It plays an important role in global carbon storage.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/DRC_.jpg' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/DRC_.jpg' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the service conditions of the Chairperson and members of the National Human Rights Commission, consider the following statements:</p>",
+"parts": [
+"<p>The Chairperson and regular members are eligible for reappointment, subject to the prescribed upper age limit.</p>",
+"<p>After ceasing to hold office, they are eligible for further employment under State governments but not under the Government of India.</p>",
+"<p>The Protection of Human Rights (Amendment) Act, 2019, reduced their prescribed tenure from five years to three years.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong>Section 6 of the Protection of Human Rights Act, 1993, as amended in 2019, permits reappointment of the Chairperson and regular members of the National Human Rights Commission (NHRC). However, continuation in office remains subject to the statutory upper age limit of seventy years.</li>\n<li><strong>Statement 2 is incorrect:</strong>After relinquishing office, the Chairperson and members become ineligible for further employment under either the Government of India or any State government. This restriction seeks to safeguard institutional independence by reducing potential incentives associated with subsequent governmental employment.</li>\n<li><strong>Statement 3 is correct:</strong>The Protection of Human Rights (Amendment) Act, 2019, reduced the prescribed tenure of the Chairperson and members from five years to three years. The statutory upper age limit continues to apply.</li>\n<li><strong>Institutional significance:</strong>Provisions concerning tenure, reappointment, removal and subsequent employment constitute important safeguards governing statutory oversight institutions. They seek to balance administrative accountability with functional autonomy and institutional impartiality.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}

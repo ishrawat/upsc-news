@@ -1,0 +1,164 @@
+{
+"date": "2026-12-18",
+"url": "https://www.insightsonindia.com/2026/12/18/upsc-current-affairs-quiz-18-december-2026-daily-prelims-quiz/",
+"quiz_id": "527",
+"title": "UPSC Current Affairs Quiz : 18 December 2026",
+"time_limit": 960,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>Consider the following statements regarding the GOBARdhan Scheme launched in 2026:</p>",
+"parts": [
+"<p>The scheme operates as a Central Sector Scheme promoting compressed biogas production across the country.</p>",
+"<p>The Ministry of New and Renewable Energy is the nodal ministry responsible for its administration.</p>",
+"<p>It promotes a circular bioeconomy by facilitating the conversion of agricultural residues into clean fuel and organic manure.</p>"
+],
+"prompt": "<p>How many of the statements given above are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong> The Union Cabinet approved the national unified GOBARdhan scheme in August 2026. Launched in October 2026, it is a Central Sector Scheme supporting compressed biogas development over the financial years 2026–27 to 2035–36, with an approved outlay of ₹23,731 crore.</li>\n<li><strong>Statement 2 is incorrect:</strong> The Ministry of Petroleum and Natural Gas administers the scheme. It integrates previously fragmented interventions through mechanisms covering assured procurement, predictable pricing, capital assistance, pipeline infrastructure, credit guarantees and ecosystem development.</li>\n<li><strong>Statement 3 is correct:</strong> Anaerobic digestion of cattle dung, agricultural residues and other biodegradable materials produces biogas. After purification and compression, the methane-rich gas can substitute for conventional natural gas.</li>\n<li>The residual digestate can be processed into organic manure. Biomass procurement creates supplementary income opportunities for farmers while helping reduce open crop residue burning.</li>\n<li>The scheme consequently links energy security, scientific waste management, rural entrepreneurship, sustainable agriculture and the circular economy.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the National Mission for Clean Ganga (NMCG), consider the following statements:</p>",
+"parts": [
+"<p>It functions as an authority constituted under the provisions of the Environment (Protection) Act, 1986.</p>",
+"<p>It supports scientific monitoring of Himalayan glaciers to assess future water availability in the Ganga Basin.</p>",
+"<p>Its Governing Council has assumed the institutional responsibilities of the National Ganga Council.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2 and 3 only</p>",
+"c": "<p>1 and 3 only</p>",
+"d": "<p>1, 2 and 3</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong> The National Mission for Clean Ganga was initially registered as a society in 2011. The River Ganga (Rejuvenation, Protection and Management) Authorities Order, 2016, issued under the Environment (Protection) Act, 1986, constituted it as an empowered authority for river rejuvenation.</li>\n<li><strong>Statement 2 is correct:</strong> The mission supports a four-year scientific investigation undertaken by the National Institute of Hydrology, Roorkee, with the Indian Institute of Technology Roorkee. Field measurements, satellite observations and hydrological modelling help assess the contribution of snowmelt, glacier melt and rainfall to river discharge.</li>\n<li><strong>Statement 3 is incorrect:</strong> The National Ganga Council, chaired by the Prime Minister, remains institutionally distinct from the mission. Its establishment in 2016 replaced the National Ganga River Basin Authority.</li>\n<li>The mission has a Governing Council and an Executive Committee, both chaired by its Director General. State and district committees complement national institutions in coordinating pollution control and ecological restoration.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>During a corporate insolvency resolution process under the Insolvency and Bankruptcy Code, 2016, a proposed resolution plan receives support from financial creditors representing 60% of the voting share of the Committee of Creditors. Which one of the following correctly describes the legal position regarding the approval of the resolution plan?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>The plan can be approved if a majority of the financial creditors support it by numerical strength.</p>",
+"b": "<p>The plan can be approved if operational creditors compensate for the shortfall in voting share.</p>",
+"c": "<p>The plan can be approved by a simple majority if the resolution professional certifies its commercial viability.</p>",
+"d": "<p>The plan cannot be approved by the Committee of Creditors unless it secures the prescribed minimum voting share.</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Option (d) is correct:</strong> Under Section 30(4) of the Insolvency and Bankruptcy Code, 2016, approval of a corporate resolution plan requires at least 66 per cent of the voting share of financial creditors represented in the Committee of Creditors.</li>\n<li>The threshold concerns voting shares rather than the number of creditors. Voting shares reflect the financial debt owed to eligible creditors. Consequently, majority support by headcount need not translate into approval.</li>\n<li>Operational creditors, including suppliers and employees, usually have no voting rights in committees constituted by financial creditors. However, eligible operational creditors may attend meetings under prescribed conditions.</li>\n<li>The Ministry of Corporate Affairs administers the Code. The Insolvency and Bankruptcy Board of India regulates insolvency professionals, professional agencies and information utilities.</li>\n<li>The National Company Law Tribunal examines whether an approved resolution plan satisfies statutory requirements. This distinction separates commercial decision-making by creditors from regulatory oversight and legal adjudication during corporate insolvency.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Which one of the following correctly describes the geographical and institutional profile of the Philippines?</p>",
+"parts": [],
+"prompt": "",
+"a": "<table>\n<tbody>\n<tr>\n<td>(a)</td>\n<td>Geographical feature</td>\n<td>No international land boundary</td>\n<td>Association of Southeast Asian Nations membership</td>\n<td>Founding member</td>\n<td>Asian Development Bank headquarters</td>\n<td>Metro Manila</td>\n</tr>\n</tbody>\n</table>",
+"b": "<table>\n<tbody>\n<tr>\n<td>(b)</td>\n<td>Geographical feature</td>\n<td>Land boundary with Malaysia</td>\n<td>Association of Southeast Asian Nations membership</td>\n<td>Founding member</td>\n<td>Asian Development Bank headquarters</td>\n<td>Singapore</td>\n</tr>\n</tbody>\n</table>",
+"c": "<table>\n<tbody>\n<tr>\n<td>(c)</td>\n<td>Geographical feature</td>\n<td>No international land boundary</td>\n<td>Association of Southeast Asian Nations membership</td>\n<td>Joined after the Cold War</td>\n<td>Asian Development Bank headquarters</td>\n<td>Metro Manila</td>\n</tr>\n</tbody>\n</table>",
+"d": "<table>\n<tbody>\n<tr>\n<td>(d)</td>\n<td>Geographical feature</td>\n<td>No international land boundary</td>\n<td>Association of Southeast Asian Nations membership</td>\n<td>Founding member</td>\n<td>Asian Development Bank headquarters</td>\n<td>Jakarta</td>\n</tr>\n</tbody>\n</table>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Option (a) is correct:</strong> The Philippines is an archipelagic Southeast Asian country with no international land boundary. Its major island groups are Luzon, Visayas and Mindanao.</li>\n<li>Despite geographical proximity to Sabah in Malaysia, the Philippines is separated from Borneo by maritime waters. The Balabac Strait lies between the southern Palawan region and northern Borneo.</li>\n<li>The Philippines was a founding member of the Association of Southeast Asian Nations (ASEAN). Indonesia, Malaysia, Singapore and Thailand were the other signatories of the Bangkok Declaration of 1967.</li>\n<li>Brunei joined in 1984, followed subsequently by Vietnam, Laos, Myanmar and Cambodia. Timor-Leste became the eleventh member in October 2025.</li>\n<li>The Asian Development Bank (ADB) was established in 1966 and is headquartered in Mandaluyong, Metro Manila, rather than Singapore or Jakarta.</li>\n<li>It provides financing and development assistance across Asia and the Pacific. The country's regional significance reflects its maritime location, institutional connections and participation in regional cooperation.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Match List-I with List-II and select the correct answer using the code given below:</p>\n<table>\n<thead>\n<tr>\n<th>List-I (Initiative)</th>\n<th>List-II (Primary objective)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>A. Arth Ganga</td>\n<td>1. Real-time monitoring of river water quality and rejuvenation projects</td>\n</tr>\n<tr>\n<td>B. Ganga Praharis</td>\n<td>2. Sustainable livelihoods and economic activities linked to river conservation</td>\n</tr>\n<tr>\n<td>C. PRAYAG</td>\n<td>3. Mobilising voluntary financial contributions for river rejuvenation</td>\n</tr>\n<tr>\n<td>D. Clean Ganga Fund</td>\n<td>4. Community participation in aquatic biodiversity conservation</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p><strong>Code:</strong></p>",
+"a": "<p>A–4, B–2, C–1, D–3</p>",
+"b": "<p>A–2, B–4, C–3, D–1</p>",
+"c": "<p>A–2, B–4, C–1, D–3</p>",
+"d": "<p>A–4, B–1, C–3, D–2</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>A–2 is correct:</strong> Arth Ganga links the ecological restoration of the river with economic opportunities for communities within its watershed. Its interventions include natural farming, tourism, livelihood enhancement and productive reuse of treated sewage and sludge.</li>\n<li><strong>B–4 is correct:</strong> Ganga Praharis are trained community volunteers involved in river conservation. The initiative brings local knowledge and public participation into biodiversity protection, awareness programmes and efforts to maintain river cleanliness.</li>\n<li><strong>C–1 is correct:</strong> PRAYAG stands for Platform for Real-time Analysis of Yamuna, Ganga and their Tributaries. It provides digital monitoring facilities integrating information concerning river water quality and implementation progress of rejuvenation projects.</li>\n<li><strong>D–3 is correct:</strong> The Clean Ganga Fund mobilises voluntary financial contributions from individuals, businesses and other contributors to support Ganga rejuvenation activities. It complements public financing rather than functioning as a compulsory environmental levy.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements:</p>",
+"parts": [
+"<p>Statement-I: Maintaining adequate environmental flows in rivers supports aquatic habitats and natural self-purification processes.</p>",
+"<p>Statement-II: An initial increase in runoff resulting from accelerated Himalayan glacier melting indicates a corresponding increase in dependable long-term dry-season water availability.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-I and Statement-II are correct and Statement-II explains Statement-I.</p>",
+"b": "<p>Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I.</p>",
+"c": "<p>Statement-I is correct, but Statement-II is incorrect.</p>",
+"d": "<p>Statement-I is incorrect, but Statement-II is correct.</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Statement-I is correct:</strong> Environmental flows encompass the quantity, timing and quality of water required to sustain freshwater ecosystems. Adequate discharge maintains habitat connectivity, supports aquatic species and assists the dilution and natural breakdown of pollutants.</li>\n<li><strong>Aviral Dhara</strong> emphasises maintaining adequate, continuous flows, while <strong>Nirmal Dhara</strong> focuses on water cleanliness. Effective rejuvenation requires both ecological flow management and pollution abatement because dilution alone cannot eliminate untreated contaminants.</li>\n<li><strong>Statement-II is incorrect:</strong> Accelerated glacier melting can initially increase meltwater discharge. However, sustained loss of glacial ice reduces the frozen water reserves available to support downstream rivers in subsequent decades.</li>\n<li>Seasonal runoff also depends on snowfall, monsoon rainfall, groundwater contributions, temperature and catchment characteristics. Additional meltwater during one period does not establish reliable future dry-season availability.</li>\n<li>The National Mission for Clean Ganga supports monitoring in the Upper Ganga Basin to clarify these relationships and improve long-term water resource planning under changing Himalayan climatic conditions.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the Galleri multi-cancer early detection test, consider the following statements:</p>",
+"parts": [
+"<p>It is intended to replace conventional cancer screening methods among individuals eligible for multi-cancer screening.</p>",
+"<p>It can identify cancer-associated molecular signals from malignancies for which routine population-wide screening methods are unavailable.</p>",
+"<p>It involves the analysis of methylation patterns in circulating cell-free deoxyribonucleic acid.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>1 and 3 only</p>",
+"c": "<p>2 only</p>",
+"d": "<p>2 and 3 only</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect:</strong> Galleri is a prescription multi-cancer early detection blood test intended to supplement established cancer screening methods, not replace mammography, cervical screening or colorectal screening when indicated.</li>\n<li><strong>Statement 2 is correct:</strong> The assay seeks molecular evidence associated with numerous cancers, including malignancies for which routine population screening is generally unavailable, such as pancreatic and ovarian cancers.</li>\n<li><strong>Statement 3 is correct:</strong> Galleri examines methylation patterns in circulating cell-free deoxyribonucleic acid (DNA) using sequencing techniques and computational analysis. These patterns help identify a possible cancer signal and predict its likely tissue of origin.</li>\n<li>Unlike a confirmatory tissue biopsy, this test cannot independently establish a cancer diagnosis. A positive result requires further clinical assessment, potentially involving imaging or biopsy.</li>\n<li>On 15 December 2026, the United States Food and Drug Administration approved Galleri for screening eligible adults aged 50 or older. A negative result does not exclude the possibility of cancer.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the natural resources and agricultural geography of the Philippines, consider the following statements:</p>",
+"parts": [
+"<p>The Philippines is an important producer of nickel, which has applications in stainless steel manufacturing and rechargeable batteries.</p>",
+"<p>Its coastal waters form part of the Coral Triangle, a region characterised by rich marine biodiversity.</p>",
+"<p>Rice is a major net export commodity of the Philippines, reflecting its extensive tropical agricultural production.</p>"
+],
+"prompt": "<p>How many of the statements given above are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong> The Philippines is an important producer of nickel ores, particularly lateritic deposits developed through intensive chemical weathering of ultramafic rocks. Nickel is used extensively in stainless steel and in certain rechargeable battery chemistries.</li>\n<li><strong>Statement 2 is correct:</strong> Philippine waters form part of the Coral Triangle, a marine region distinguished by exceptional coral and reef fish diversity. Other participating countries include Indonesia, Malaysia, Papua New Guinea, Solomon Islands and Timor-Leste.</li>\n<li>Coral reefs support fisheries, tourism and coastal protection. Their conservation faces challenges from habitat degradation, unsustainable fishing, pollution and rising ocean temperatures.</li>\n<li><strong>Statement 3 is incorrect:</strong> Although rice is a major domestic food crop, the Philippines relies substantially on imported rice. Its prominent agricultural exports include coconut products, bananas and pineapples, reflecting its tropical maritime climate.</li>\n<li>The country's mineral and biological resources highlight the need for balancing industrial development, sustainable resource extraction and conservation of marine ecosystems.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Match List-I with List-II and select the correct answer using the code given below:</p>\n<table>\n<thead>\n<tr>\n<th>List-I (Securities market term)</th>\n<th>List-II (Primary function/nature)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>A. Grey Market Premium</td>\n<td>1. Official offer document containing business risks and financial information</td>\n</tr>\n<tr>\n<td>B. Red Herring Prospectus</td>\n<td>2. Online mechanism facilitating investor grievance redressal</td>\n</tr>\n<tr>\n<td>C. SCORES</td>\n<td>3. Unofficial premium quoted for shares before their stock exchange listing</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p><strong>Code:</strong></p>",
+"a": "<p>A–3, B–1, C–2</p>",
+"b": "<p>A–2, B–1, C–3</p>",
+"c": "<p>A–1, B–3, C–2</p>",
+"d": "<p>A–3, B–2, C–1</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>A–3 is correct:</strong> Grey Market Premium (GMP) represents the unofficial premium quoted for shares associated with an Initial Public Offering (IPO) before their stock exchange listing. It indicates informal market expectations, rather than an assured listing price or return.</li>\n<li><strong>B–1 is correct:</strong> A Red Herring Prospectus (RHP) describes the issuer's business, financial position, risk factors and proposed utilisation of proceeds. Under Section 32 of the Companies Act, 2013, it may omit complete details concerning the quantity or price of securities offered.</li>\n<li>The final prospectus includes particulars after the offer closes. Disclosure requirements enable investors to evaluate an issuer using information supplied through regulated channels.</li>\n<li><strong>C–2 is correct:</strong> The Securities and Exchange Board of India (SEBI) operates the SEBI Complaints Redress System (SCORES). It facilitates complaint redressal concerning eligible listed companies, registered intermediaries and market infrastructure institutions.</li>\n<li>SCORES permits complaint submission and status tracking but is not itself an adjudicatory tribunal.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the adjudication of disqualification petitions under the Tenth Schedule of the Constitution, consider the following statements:</p>",
+"parts": [
+"<p>The Speaker or Chairman acts as a tribunal while deciding questions of disqualification under the Tenth Schedule.</p>",
+"<p>The final decision of the Presiding Officer is amenable to judicial review on recognised constitutional grounds.</p>",
+"<p>The Tenth Schedule expressly prescribes a uniform three-month period for deciding every disqualification petition.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong>In <em>Kihoto Hollohan v. Zachillhu</em> (1992), the Supreme Court recognised that the Presiding Officer performs adjudicatory functions as a tribunal when determining legislative disqualification questions under the Tenth Schedule. Such functions differ from ordinary legislative proceedings.</li>\n<li><strong>Statement 2 is correct:</strong>Although Paragraph 6 accords finality to the Presiding Officer's decision, this does not exclude constitutional judicial review. Courts may examine decisions on recognised grounds, including constitutional violations, mala fides, perversity and breaches of natural justice.</li>\n<li><strong>Statement 3 is incorrect:</strong>The Tenth Schedule does not expressly prescribe a three-month adjudication deadline. In <em>Keisham Meghachandra Singh v. Speaker, Manipur Legislative Assembly</em> (2020), the Supreme Court held that petitions should ordinarily be decided within three months, unless exceptional circumstances justify additional time.</li>\n<li><strong>Constitutional significance:</strong>The distinction between constitutional provisions and judicially established requirements is important. Timely adjudication prevents prolonged uncertainty regarding legislative membership and protects representative democracy against manipulation through delayed disqualification proceedings.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}

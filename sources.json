@@ -1,0 +1,167 @@
+{
+  "wire": {
+    "nav_days": 60,
+    "archive_days": 60
+  },
+  "pib": {
+    "enabled": true,
+    "url": "https://www.pib.gov.in/allRel.aspx?reg=1&lang=1",
+    "timeout": 30,
+    "attempts": 3,
+    "enrich_limit": 80
+  },
+  "llm": {
+    "enabled": true,
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+    "model": "gemini-3.5-flash-lite",
+    "api_key_env": "LLM_API_KEY",
+    "timeout": 180,
+    "max_tokens": 8192,
+    "max_items_per_call": 320,
+    "desc_chars": 220,
+    "max_calls_per_run": 2,
+    "temperature": 0.2
+  },
+  "sources": [
+    {
+      "id": "pib",
+      "name": "PIB",
+      "kind": "official",
+      "type": "pib",
+      "enabled": true
+    },
+    {
+      "id": "the-hindu",
+      "name": "The Hindu",
+      "kind": "news",
+      "type": "rss",
+      "enabled": true,
+      "feeds": [
+        "https://www.thehindu.com/news/national/feeder/default.rss",
+        "https://www.thehindu.com/news/international/feeder/default.rss",
+        "https://www.thehindu.com/business/Economy/feeder/default.rss",
+        "https://www.thehindu.com/sci-tech/feeder/default.rss"
+      ]
+    },
+    {
+      "id": "indian-express",
+      "name": "Indian Express",
+      "kind": "news",
+      "type": "rss",
+      "enabled": true,
+      "feeds": [
+        "https://indianexpress.com/section/explained/feed/",
+        "https://indianexpress.com/section/india/feed/",
+        "https://indianexpress.com/section/world/feed/",
+        "https://indianexpress.com/section/economy/feed/",
+        "https://indianexpress.com/section/science/feed/",
+        "https://indianexpress.com/section/upsc-current-affairs/feed/"
+      ]
+    },
+    {
+      "id": "prs",
+      "name": "PRS Legislative Research",
+      "kind": "analysis",
+      "type": "prs",
+      "enabled": true,
+      "url": "https://prsindia.org/articles-by-prs-team"
+    },
+    {
+      "id": "down-to-earth",
+      "name": "Down To Earth",
+      "kind": "news",
+      "type": "rss",
+      "enabled": true,
+      "feeds": [
+        "https://www.downtoearth.org.in/feed"
+      ]
+    },
+    {
+      "id": "mongabay",
+      "name": "Mongabay India",
+      "kind": "news",
+      "type": "rss",
+      "enabled": true,
+      "feeds": [
+        "https://india.mongabay.com/feed/"
+      ]
+    },
+    {
+      "id": "business-standard",
+      "name": "Business Standard",
+      "kind": "news",
+      "type": "rss",
+      "enabled": true,
+      "feeds": [
+        "https://www.business-standard.com/rss/economy-policy-10201.rss"
+      ]
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "kind": "news",
+      "type": "rss",
+      "enabled": true,
+      "feeds": [
+        "https://www.livemint.com/rss/economy"
+      ]
+    },
+    {
+      "id": "rbi",
+      "name": "RBI",
+      "kind": "official",
+      "type": "rss",
+      "enabled": true,
+      "feeds": [
+        "https://rbi.org.in/pressreleases_rss.xml"
+      ]
+    },
+    {
+      "id": "mea",
+      "name": "MEA",
+      "kind": "official",
+      "type": "mea",
+      "enabled": true,
+      "url": "https://www.mea.gov.in/FrontEnd/FetchPublicationListingData",
+      "page_size": 30
+    },
+    {
+      "id": "isro",
+      "name": "ISRO",
+      "kind": "official",
+      "type": "isro",
+      "enabled": true,
+      "url": "https://www.isro.gov.in/Press.html"
+    },
+    {
+      "id": "insightsias",
+      "name": "InsightsIAS",
+      "kind": "prep",
+      "type": "rss",
+      "enabled": true,
+      "feeds": [
+        "https://www.insightsonindia.com/feed/"
+      ]
+    },
+    {
+      "id": "forumias",
+      "name": "ForumIAS",
+      "kind": "prep",
+      "type": "rss",
+      "enabled": true,
+      "feeds": [
+        "https://blog.forumias.com/feed/"
+      ]
+    },
+    {
+      "id": "civilsdaily",
+      "name": "Civilsdaily",
+      "kind": "prep",
+      "type": "rss",
+      "enabled": true,
+      "feeds": [
+        "https://www.civilsdaily.com/feed/"
+      ]
+    }
+  ]
+}

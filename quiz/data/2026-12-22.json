@@ -1,0 +1,170 @@
+{
+"date": "2026-12-22",
+"url": "https://www.insightsonindia.com/2026/12/22/upsc-current-affairs-quiz-22-december-2026-daily-prelims-quiz/",
+"quiz_id": "539",
+"title": "UPSC Current Affairs Quiz : 22 December 2026",
+"time_limit": 960,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>With reference to the Rajya Sabha in India and the House of Lords in the United Kingdom, consider the following statements:</p>",
+"parts": [
+"<p>In both countries, a Money Bill can become law without the upper House agreeing to its contents.</p>",
+"<p>In both countries, the lower House can resolve a deadlock over an ordinary public Bill by passing it again under the same procedure used for Money Bills.</p>",
+"<p>Most members of the Rajya Sabha are indirectly elected, whereas most members of the House of Lords are appointed.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2 and 3 only</p>",
+"c": "<p>1 and 3 only</p>",
+"d": "<p>1, 2 and 3</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> Under Article 109 of India’s Constitution, the Rajya Sabha may recommend changes to a Money Bill. The Lok Sabha may reject them. If the Bill is not returned within fourteen days, it is deemed passed in the form approved by the Lok Sabha.</li>\n<li>In the United Kingdom, a certified Money Bill satisfying the Parliament Act conditions may proceed to Royal Assent if the Lords do not pass it unchanged within one month.</li>\n<li><strong>Statement 2 is incorrect.</strong> In India, an ordinary Bill generally requires agreement between the Houses. Article 108 permits a joint sitting in specified circumstances. In Britain, overriding the Lords on eligible ordinary public Bills requires a different procedure involving successive sessions.</li>\n<li><strong>Statement 3 is correct.</strong> Elected members of State Legislative Assemblies elect State representatives to the Rajya Sabha. The President nominates some members. Appointed life peers constitute the majority in the House of Lords.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>An eligible rural worker applies in advance for employment under the VB–G RAM G Act, 2025. The requested work period falls outside the notified agricultural break. In this context Consider the following statements:</p>",
+"parts": [
+"<p>The period for providing work runs from the date of receipt of the application even if work is sought from a later date.</p>",
+"<p>If work is provided beyond five kilometres from the applicant’s village, it must be within the same block and attract extra wages.</p>",
+"<p>The State Government bears expenditure exceeding its normative allocation.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2 and 3 only</p>",
+"c": "<p>1 and 3 only</p>",
+"d": "<p>1, 2 and 3</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect.</strong> Section 11 compares the date of receipt of the application with the date from which work is sought. The later date determines when the period of fifteen days begins.</li>\n<li>If a worker applies in March for a period of employment beginning in April, the administration need not offer work in March. Failure to provide work within the applicable period creates an entitlement to unemployment allowance, subject to statutory conditions. The State Government bears this liability.</li>\n<li><strong>Statement 2 is correct.</strong> Schedule II directs authorities to provide work within five kilometres of the village wherever possible. Beyond that radius, work must remain within the block. Workers receive an additional ten per cent of the wage rate towards transport and living expenses.</li>\n<li><strong>Statement 3 is correct.</strong> The Centre and States share programme costs under the prescribed formula. The State concerned bears expenditure above its normative allocation under the Act.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>A State supports an armed group operating abroad. The group uses inexpensive commercial drones to attack a conventionally superior force. India’s PRAHAAR strategy identifies cross-border use of drones as a security concern. Which one of the following best describes the situation given above?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>The sponsorship illustrates proxy warfare, while the choice of tactics may illustrate asymmetric warfare.</p>",
+"b": "<p>The sponsorship illustrates asymmetric warfare, while the use of remotely operated equipment establishes proxy warfare.</p>",
+"c": "<p>The group’s operational autonomy rules out proxy warfare, although its tactics may be asymmetric.</p>",
+"d": "<p>The commercial origin of the drones establishes proxy warfare, while the sponsor’s military strength determines whether the tactics are asymmetric.</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Option (a) is correct.</strong> Proxy warfare concerns the relationship between a sponsor and an intermediary. A State may support an armed group with money, training, equipment or intelligence to pursue its objectives abroad without committing its own forces directly.</li>\n<li><strong>Asymmetric warfare</strong> concerns how opponents exploit differences in capabilities. An armed group may use inexpensive equipment to threaten assets that are costly to protect. The relevant feature is the advantage gained by avoiding a direct contest of conventional strength.</li>\n<li><strong>Options (b) and (d)</strong> confuse the equipment with the relationship. Remote operation describes how a drone is controlled. Its commercial origin tells us little about who sponsors the operator.</li>\n<li><strong>Option (c) is incorrect</strong> because a sponsored group can retain discretion over individual operations. The Ministry of Home Affairs issued PRAHAAR as India’s national counterterrorism policy and strategy. It recognises the use of drones by handlers across the border to facilitate terrorist activities.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to Chilika Lake and the Ramsar Convention, consider the following statements:</p>",
+"parts": [
+"<p>A wetland must be placed on the Montreux Record before it can be designated a Ramsar Site.</p>",
+"<p>Chilika Lake ceased to be a Ramsar Site when it was removed from the Montreux Record.</p>",
+"<p>A wetland can enter the Montreux Record only after a change in its ecological character has been documented as having occurred.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect.</strong> The Ramsar List identifies wetlands of international importance. The Montreux Record draws attention to particular wetlands already included in that list where human activities threaten their ecological character.</li>\n<li><strong>Statement 2 is incorrect.</strong> Chilika Lake retained its designation as a wetland of international importance after leaving the Montreux Record. The two registers serve different purposes, so removal from one does not entail removal from the other.</li>\n<li>At Chilika, sediment accumulation restricted water exchange with the sea. Changes in salinity affected fisheries and other ecological processes. Restoration measures included opening a new mouth to improve tidal exchange. A Ramsar Advisory Mission subsequently assessed the recovery of the lagoon.</li>\n<li><strong>Statement 3 is incorrect.</strong> The Record covers adverse changes that have occurred, are occurring or are likely to occur because of technological developments, pollution or other human interference. This allows attention to emerging threats before the anticipated damage becomes established.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to drone operations and defence innovation in India, consider the following pairs:</p>\n<table>\n<thead>\n<tr>\n<th>Initiative or provision</th>\n<th>Function</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Innovations for Defence Excellence (iDEX)</td>\n<td>Supports development of solutions to challenges identified by defence users</td>\n</tr>\n<tr>\n<td>2. Digital Sky airspace map</td>\n<td>Shows geographical restrictions applicable to drone flights</td>\n</tr>\n<tr>\n<td>3. Yellow zone under the Drone Rules, 2021</td>\n<td>Requires permission from the Central Government in place of the air traffic control authority</td>\n</tr>\n<tr>\n<td>4. Green zone under the Drone Rules, 2021</td>\n<td>Exempts the operator from checking restrictions before a flight</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>How many of the above pairs are correctly matched?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>Only three</p>",
+"d": "<p>All four</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Pair 1 is correctly matched.</strong> Through iDEX, defence users identify problems and invite innovators to develop solutions. Startups and other eligible participants can receive support to build and test prototypes, including unmanned systems.</li>\n<li><strong>Pair 2 is correctly matched.</strong> The airspace map helps a remote pilot determine which restrictions apply at a proposed location and altitude. A pilot planning to fly near an airport must consider both horizontal distance and intended height.</li>\n<li><strong>Pair 3 is incorrectly matched.</strong> Operations in a yellow zone require permission from the air traffic control authority concerned. The Central Government is the authority specified for permission to operate in a red zone.</li>\n<li><strong>Pair 4 is incorrectly matched.</strong> A flight within the permitted limits of a green zone generally requires no prior airspace permission. The remote pilot must nevertheless check the current airspace map before commencing operations because restrictions can change between successive flights over the same location.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following countries in eastern Africa:</p>",
+"parts": [
+"<p>Eritrea</p>",
+"<p>Uganda</p>",
+"<p>Djibouti</p>",
+"<p>Tanzania</p>",
+"<p>South Sudan</p>"
+],
+"prompt": "<p>A traveller crossing directly from Ethiopia into a neighbouring country by land could enter which of the countries listed above?</p>",
+"a": "<p>1, 2 and 3 only</p>",
+"b": "<p>2, 4 and 5 only</p>",
+"c": "<p>1, 3 and 5 only</p>",
+"d": "<p>1, 3, 4 and 5 only</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Eritrea</strong> shares Ethiopia’s northern frontier. Its coastline extends along the western shores of the Red Sea. A traveller moving north from Ethiopia can therefore enter Eritrea directly, although Ethiopia itself has no coastline.</li>\n<li><strong>Djibouti</strong> lies to the northeast of Ethiopia, near the southern entrance to the Red Sea. The transport corridor linking Addis Ababa with the port of Djibouti crosses their common frontier.</li>\n<li><strong>South Sudan</strong> borders Ethiopia to the west and southwest. Sudan also shares a separate frontier with Ethiopia farther north. The Ethiopian frontier with South Sudan lies north of the point where the borders of Ethiopia, South Sudan and Kenya meet.</li>\n<li><strong>Uganda</strong> lies beyond the Ethiopian frontier. South Sudan and Kenya meet between Ethiopia and Uganda. <strong>Tanzania</strong> lies farther south, beyond Kenya. Neither country shares a land boundary with Ethiopia. Tracing the boundary clockwise from Eritrea gives Djibouti, Somalia, Kenya, South Sudan and Sudan before returning to Eritrea.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/Ethiopia_4.jpg' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Ethiopia_4.jpg' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Under the Wild Life (Protection) Act, 1972, a proposal involves diverting a corridor linking two tiger reserves to an ecologically unsustainable use. Which one of the following sets out the conditions specified in Section 38O for such an exception?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Public interest, approval of the National Board for Wild Life and advice of the National Tiger Conservation Authority</p>",
+"b": "<p>Public interest, approval of the National Tiger Conservation Authority and advice of the National Board for Wild Life</p>",
+"c": "<p>Approval of the State Board for Wild Life and inclusion of the diversion in an approved Tiger Conservation Plan</p>",
+"d": "<p>Approval of the National Board for Wild Life and a recommendation of the State Board in place of advice from the National Tiger Conservation Authority</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Option (a) is correct.</strong> Section 38O requires the National Tiger Conservation Authority to safeguard the natural corridors linking tiger reserves or protected areas. Tigers use these corridors to move between habitats, find mates and establish territories. Continued movement helps maintain genetic exchange between tiger populations.</li>\n<li>The Act allows an exception for an ecologically unsustainable diversion in the public interest. It requires approval from the National Board for Wild Life and advice from the National Tiger Conservation Authority. <strong>Option (b)</strong> reverses these statutory roles.</li>\n<li><strong>Option (c)</strong> confuses landscape planning with permission for a particular diversion. The State Government prepares a Tiger Conservation Plan, which the National Tiger Conservation Authority approves. Inclusion in a plan cannot by itself satisfy the corridor provision.</li>\n<li><strong>Option (d)</strong> incorrectly substitutes a State institution for the national authority named in the Act. Other permissions may also apply depending on the location and nature of the proposed project.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>The Speaker adjourns the Lok Sabha <em>sine die</em>. The President has neither prorogued the House nor dissolved it. In this context Consider the following statements:</p>",
+"parts": [
+"<p>Statement-I: The Speaker may call another sitting of the Lok Sabha without a fresh presidential summons.</p>",
+"<p>Statement-II: The President may prorogue the Lok Sabha while it stands adjourned sine die.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I</p>",
+"b": "<p>Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I.</p>",
+"c": "<p>Statement-I is correct but Statement-II is incorrect.</p>",
+"d": "<p>Statement-I is incorrect but Statement-II is correct.</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement I is correct.</strong> Adjournment <em>sine die</em> ends a sitting without fixing a date for the next sitting. The session continues until prorogation unless the House is dissolved in the meantime.</li>\n<li><strong>Rule 15 of the Rules of Procedure and Conduct of Business in Lok Sabha</strong> expressly permits the Speaker to call a sitting after an adjournment <em>sine die</em>. The Secretary-General formally communicates the arrangements for the resumed sitting to members.</li>\n<li><strong>Statement II is correct.</strong> Article 85 empowers the President to prorogue either House. The President can exercise this power after the presiding officer has adjourned the House without fixing another date.</li>\n<li><strong>Statement II does not explain Statement I.</strong> The Speaker can reconvene the House because the existing session continues and Rule 15 permits another sitting within that same parliamentary session. Once the President prorogues the House, that session ends. A subsequent session requires a fresh presidential summons under Article 85.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the scheduling of rural employment under the VB–G RAM G Act, 2025, consider the following statements:</p>",
+"parts": [
+"<p>Statement I: A State may notify different periods for suspending works in different parts of its territory during peak agricultural seasons.</p>",
+"<p>Statement II: The timing of peak demand for farm labour may vary across agroclimatic zones within a State.</p>",
+"<p>Statement III: Each Gram Panchayat may independently alter the period notified by the State to accommodate local cropping patterns.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement II and Statement III are correct and both of them explain Statement I.</p>",
+"b": "<p>Both Statement II and Statement III are correct but only one of them explains Statement I.</p>",
+"c": "<p>Only one of Statements II and III is correct and it explains Statement I.</p>",
+"d": "<p>Neither Statement II nor Statement III is correct.</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Statement I is correct.</strong> Section 6 requires State Governments to notify in advance periods totalling sixty days in a financial year during which works under the Act are suspended. These periods cover peak agricultural operations such as sowing and harvesting.</li>\n<li><strong>Statement II is correct and explains Statement I.</strong> Rainfall, irrigation facilities and crop choice influence the timing of agricultural operations. A district growing irrigated paddy may need workers for transplanting while farmers in a neighbouring district are still awaiting rain.</li>\n<li>The Act therefore expressly permits separate notifications for districts, blocks or Gram Panchayats. This flexibility allows the State to schedule the break when demand for agricultural labour is particularly high in each area.</li>\n<li><strong>Statement III is incorrect.</strong> A Gram Panchayat can be the area covered by a separate notification. The power to issue that notification belongs to the State Government, and the notified period binds the authorities implementing the scheme.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>During a wet monsoon, rivers discharge more freshwater into the northern sector of Chilika Lake while tidal exchange through the outer channel continues. In this context Consider the following statements:</p>",
+"parts": [
+"<p>Surface salinity in the northern sector is likely to decline.</p>",
+"<p>The sector nearest the sea mouth is likely to experience greater dilution than the northern sector because it receives tidal inflows.</p>",
+"<p>An increase in the water spread of the lagoon indicates a rise in its average salt concentration.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> Chilika is a coastal lagoon in Odisha. Rivers and smaller streams bring freshwater into the lagoon during the southwest monsoon each year. As this water mixes with the brackish water already present, salt concentration generally falls near the river mouths.</li>\n<li><strong>Statement 2 is incorrect.</strong> The outer channel connects the lagoon with the Bay of Bengal. Incoming tides supply seawater, which generally contains more dissolved salts than the water entering from rivers. Marine influence therefore tends to sustain higher salinity near the inlet.</li>\n<li><strong>Statement 3 is incorrect.</strong> Water spread measures the surface area covered by water. Salinity measures the concentration of dissolved salts. Heavy rainfall and river discharge can expand the area under water while diluting its salt content.</li>\n<li>The contrast between river inflow and tidal exchange helps explain why freshwater fish and species adapted to more saline conditions can occupy different sectors of the same lagoon.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/lagon.jpg' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/lagon.jpg' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}

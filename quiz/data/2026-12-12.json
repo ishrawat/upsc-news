@@ -1,0 +1,166 @@
+{
+"date": "2026-12-12",
+"url": "https://www.insightsonindia.com/2026/12/12/upsc-current-affairs-quiz-12-december-2026-daily-prelims-quiz/",
+"quiz_id": "508",
+"title": "UPSC Current Affairs Quiz : 12 December 2026",
+"time_limit": 960,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>Country X enters into a Free Trade Agreement (FTA) with Country Y, eliminating customs duties on textile imports. Consequently, Country X shifts its textile imports from a lower-cost non-member Country Z to a relatively higher-cost partner Country Y. Which one of the following economic concepts is illustrated by the above scenario?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Trade creation</p>",
+"b": "<p>Trade diversion</p>",
+"c": "<p>Trade deflection</p>",
+"d": "<p>Trade facilitation</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Option (b) is correct:</strong>Trade diversion occurs when preferential tariff treatment causes imports from a relatively efficient non-member country to be replaced by imports from a less efficient member country.</li>\n<li>Although preferential tariffs make products from the partner country comparatively cheaper for importers, their underlying production costs may remain higher than those of competing suppliers outside the agreement.</li>\n<li><strong>Trade creation</strong>, in contrast, occurs when relatively expensive domestic production is replaced by cheaper imports from a trading partner, potentially improving resource allocation and economic welfare.</li>\n<li><strong>Trade deflection</strong>involves routing imports through a member country with comparatively lower external tariffs to obtain preferential access elsewhere within a trading arrangement. Rules of Origin help prevent such practices.</li>\n<li><strong>Trade facilitation</strong>involves simplifying customs procedures, reducing administrative barriers and improving the efficiency of cross-border transactions.</li>\n<li>The overall welfare impact of a preferential trade agreement depends partly on the relative magnitude of trade creation and diversion.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following pairs regarding initiatives and institutions associated with India's export competitiveness:</p>\n<table>\n<thead>\n<tr>\n<th>Initiative / Institution</th>\n<th>Primary objective</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Remission of Duties and Taxes on Exported Products Scheme</td>\n<td>Remission of specified embedded taxes not refunded through other mechanisms</td>\n</tr>\n<tr>\n<td>2. Trade Connect ePlatform</td>\n<td>Facilitating access to international trade information and export-related services</td>\n</tr>\n<tr>\n<td>3. Districts as Export Hubs</td>\n<td>Developing district-level export ecosystems</td>\n</tr>\n<tr>\n<td>4. Export Credit Guarantee Corporation</td>\n<td>Providing interest subvention on export credit</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>How many of the pairs given above are correctly matched?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>Only three</p>",
+"d": "<p>All four</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Pair 1 is correctly matched:</strong>The Remission of Duties and Taxes on Exported Products (RoDTEP) Scheme neutralises specified embedded taxes and duties incurred during production and distribution that remain unrefunded under other mechanisms. It enhances export competitiveness by reducing the domestic tax burden incorporated into exported products.</li>\n<li><strong>Pair 2 is correctly matched:</strong>The Trade Connect ePlatform provides exporters with access to market information, trade agreements, export procedures and institutional support through a unified digital interface.</li>\n<li><strong>Pair 3 is correctly matched:</strong>The Districts as Export Hubs initiative identifies products and services with export potential, addresses local bottlenecks and promotes district-level export planning.</li>\n<li>It encourages geographically diversified export growth and participation by local enterprises.</li>\n<li><strong>Pair 4 is incorrectly matched:</strong>The Export Credit Guarantee Corporation (ECGC) primarily provides export credit insurance to exporters and lending institutions against specified commercial and political risks.</li>\n<li>Interest subvention, unlike credit insurance, directly reduces eligible borrowers’ financing costs.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Arrange the following events associated with C. Rajagopalachari in chronological order:</p>",
+"parts": [
+"<p>Assumption of office as Premier of the Madras Presidency</p>",
+"<p>Leadership of the Vedaranyam Salt Satyagraha</p>",
+"<p>Proposal of the C. Rajagopalachari Formula</p>",
+"<p>Establishment of the Swatantra Party</p>"
+],
+"prompt": "<p>Select the correct answer using the code given below:</p>",
+"a": "<p>1 – 2 – 3 – 4</p>",
+"b": "<p>2 – 1 – 4 – 3</p>",
+"c": "<p>2 – 3 – 1 – 4</p>",
+"d": "<p>2 – 1 – 3 – 4</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Vedaranyam Salt Satyagraha (1930):</strong>During the Civil Disobedience Movement, C. Rajagopalachari led a march from Tiruchirappalli to Vedaranyam in present-day Tamil Nadu, challenging the colonial monopoly over salt production.</li>\n<li><strong>Premiership of Madras (1937):</strong>Following provincial elections conducted under the Government of India Act, 1935, Rajagopalachari became Premier of the Madras Presidency.</li>\n<li>His administration introduced social reforms, including measures relating to prohibition and temple entry. He resigned in 1939 alongside other Congress ministries following India's involvement in the Second World War.</li>\n<li><strong> Rajagopalachari Formula (1944):</strong>Rajagopalachari proposed a political compromise between the Indian National Congress and the Muslim League, including a plebiscite in contiguous Muslim-majority areas after independence.</li>\n<li>The proposal provided a basis for discussions between Mahatma Gandhi and Muhammad Ali Jinnah.</li>\n<li><strong>Swatantra Party (1959):</strong>Rajagopalachari helped establish the party as an alternative to Congress economic policies, advocating private enterprise, individual liberty and reduced governmental economic controls.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following pairs regarding the institutional development of Indian archaeology:</p>\n<table>\n<thead>\n<tr>\n<th>Key personality</th>\n<th>Landmark development</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Sir William Jones</td>\n<td>Establishment of the Asiatic Society in Calcutta</td>\n</tr>\n<tr>\n<td>2. John Marshall</td>\n<td>Revival of the Archaeological Survey of India in 1871</td>\n</tr>\n<tr>\n<td>3. Lord Curzon</td>\n<td>Enactment of the Ancient Monuments Preservation Act, 1904</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>Which of the pairs given above are correctly matched?</p>",
+"a": "<p>1 and 3 only</p>",
+"b": "<p>1 and 2 only</p>",
+"c": "<p>2 and 3 only</p>",
+"d": "<p>3 only</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Pair 1 is correctly matched:</strong>Sir William Jones established the Asiatic Society in Calcutta in 1784 to encourage systematic scholarly investigation of Asia's languages, literature, history, antiquities and cultural traditions.</li>\n<li>Although its activities extended beyond archaeology, the institution contributed significantly to the development of historical and archaeological scholarship in colonial India.</li>\n<li><strong>Pair 2 is incorrectly matched:</strong>Alexander Cunningham was appointed the first Archaeological Surveyor in 1861. Following an interruption in its activities, the Archaeological Survey was revived in 1871 under his leadership.</li>\n<li>John Marshall subsequently became Director General in 1902 and contributed to archaeological exploration, monument conservation and the establishment of archaeological site museums.</li>\n<li><strong>Pair 3 is correctly matched:</strong>The Ancient Monuments Preservation Act was enacted in 1904 during Lord Curzon's tenure as Viceroy.</li>\n<li>The legislation established mechanisms for protecting monuments, regulating certain archaeological activities and facilitating preservation agreements with monument owners, strengthening institutional protection of India's archaeological heritage.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements regarding Free Trade Agreements (FTAs) and Customs Unions:</p>",
+"parts": [
+"<p>Members of a Free Trade Agreement can maintain different customs tariff schedules for imports from non-member countries.</p>",
+"<p>A Customs Union generally requires its members to apply substantially similar external trade duties and regulations.</p>",
+"<p>Preferential Rules of Origin are required primarily in Customs Unions rather than in Free Trade Agreements to prevent trade deflection.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 3 only</p>",
+"b": "<p>2 and 3 only</p>",
+"c": "<p>1 and 2 only</p>",
+"d": "<p>2 only</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong>A Free Trade Agreement reduces or eliminates specified trade barriers among participating countries while allowing members to retain independent tariff policies towards non-member countries. Consequently, external customs duties on identical products may differ across participating countries.</li>\n<li><strong>Statement 2 is correct:</strong>A Customs Union represents a deeper form of economic integration, combining internal trade liberalisation with substantially uniform external trade duties and regulations towards non-members. The European Union's Customs Union exemplifies this arrangement through its common external tariff.</li>\n<li><strong>Statement 3 is incorrect:</strong>Preferential Rules of Origin are particularly important in Free Trade Agreements because members maintain independent external tariffs. Without such rules, imports could enter through the member imposing lower customs duties and subsequently obtain preferential access to other members.</li>\n<li>In Customs Unions, substantially uniform external tariffs reduce incentives for such trade deflection, thereby reducing the need for preferential origin verification specifically for internal tariff purposes.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the constitutional procedure for altering the name of an Indian State, consider the following statements:</p>",
+"parts": [
+"<p>A Bill for altering the name of a State may originate in either House of Parliament upon the recommendation of the President.</p>",
+"<p>Parliament is bound by the views expressed by the concerned State Legislature when considering such a Bill.</p>",
+"<p>A law enacted for this purpose is not deemed to be a constitutional amendment under Article 368.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong>Article 3 empowers Parliament to form new States and alter the areas, boundaries or names of existing States. A Bill seeking such changes may be introduced in either House of Parliament only upon the President's recommendation.</li>\n<li><strong>Statement 2 is incorrect:</strong>Before introduction of a Bill affecting a State's name, area or boundaries, the President must refer it to the concerned State Legislature for expressing its views within a specified period. However, Parliament is not constitutionally bound by the views expressed by the State Legislature. Its consent is not mandatory for parliamentary enactment.</li>\n<li><strong>Statement 3 is correct:</strong>Article 4 permits laws enacted under Articles 2 and 3 to incorporate necessary amendments to the First and Fourth Schedules, wherever applicable. Such legislation is not treated as a constitutional amendment under Article 368 and can be passed through the ordinary legislative procedure without requiring a special majority.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to Pravasi Bharatiya Divas (PBD), which one of the following best describes its primary institutional purpose?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Providing overseas Indian citizens with a mechanism for parliamentary representation in India</p>",
+"b": "<p>Facilitating bilateral negotiations on employment mobility and migration agreements</p>",
+"c": "<p>Coordinating consular assistance and grievance redressal exclusively for Indian workers abroad</p>",
+"d": "<p>Strengthening India's engagement with its overseas community and recognising diaspora contributions</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Option (d) is correct:</strong>Pravasi Bharatiya Divas is a flagship initiative of the Ministry of External Affairs aimed at strengthening India's engagement with its global diaspora and recognising overseas Indians' contributions to national development.</li>\n<li>It commemorates Mahatma Gandhi's return to India from South Africa on 9 January 1915, marking an important development in India's national movement.</li>\n<li>The first convention was organised in 2003. Following changes introduced in 2015, the principal convention has generally followed a biennial format.</li>\n<li>The convention provides opportunities for interaction between overseas Indians, policymakers, entrepreneurs, professionals and representatives of Indian institutions.</li>\n<li>Discussions encompass investment, innovation, cultural connections, knowledge exchange and development partnerships.</li>\n<li>The Pravasi Bharatiya Samman Award recognises distinguished contributions made by overseas Indians and eligible organisations.</li>\n<li>The convention is distinct from mechanisms specifically established for consular protection, labour migration negotiations or electoral participation. It primarily serves as a platform for sustained institutional engagement with India's diaspora.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements regarding the honey badger (<em>Mellivora capensis</em>):</p>",
+"parts": [
+"<p>Its natural geographical distribution extends across parts of Africa and Asia.</p>",
+"<p>Its diet predominantly consists of animal matter, although it also consumes certain plant materials.</p>",
+"<p>Both male and female honey badgers participate in raising their offspring until they become independent.</p>"
+],
+"prompt": "<p>How many of the statements given above are correct?</p>",
+"a": "<p>Only two</p>",
+"b": "<p>Only one</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong>The honey badger, commonly known as the ratel, belongs to the family Mustelidae. Its geographical distribution encompasses extensive parts of Africa, southwestern Asia and the Indian subcontinent.</li>\n<li>It inhabits diverse ecosystems, including grasslands, savannas, scrublands and dry forests, reflecting its ecological adaptability.</li>\n<li><strong>Statement 2 is correct:</strong>The honey badger is an opportunistic omnivore whose diet predominantly consists of animal matter, including rodents, reptiles, birds, insects and eggs.</li>\n<li>It also consumes fruits, roots and other plant materials and raids beehives for honey and bee larvae.</li>\n<li><strong>Statement 3 is incorrect:</strong>Honey badgers are predominantly solitary mammals exhibiting maternal parental care. Females undertake offspring rearing without active assistance from males.</li>\n<li>Young honey badgers remain dependent on their mothers for an extended period, during which they acquire essential foraging and survival skills.</li>\n<li>Their powerful claws, muscular forelimbs and thick, loose skin facilitate excavation, prey capture and defence against potential predators.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/Honey-badger.jpg' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Honey-badger.jpg' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the Biodiversity Beyond National Jurisdiction (BBNJ) Agreement, consider the following statements:</p>",
+"parts": [
+"<p>It operates as an implementing agreement under the United Nations Convention on the Law of the Sea.</p>",
+"<p>The Ministry of External Affairs is the nodal ministry for its implementation in India.</p>",
+"<p>It provides for the establishment of Marine Protected Areas beyond national jurisdiction.</p>",
+"<p>India has opted for an exception concerning the utilisation of marine genetic resources collected before the Agreement enters into force for India.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2, 3 and 4 only</p>",
+"c": "<p>1, 3 and 4 only</p>",
+"d": "<p>1 and 3 only</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong>The Biodiversity Beyond National Jurisdiction (BBNJ) Agreement is the third implementing agreement under the United Nations Convention on the Law of the Sea (UNCLOS). It entered into force internationally in January 2026.</li>\n<li><strong>Statement 2 is incorrect:</strong>The Ministry of Earth Sciences spearheads India's implementation of the Agreement in coordination with other concerned ministries and institutions.</li>\n<li><strong>Statement 3 is correct:</strong>The Agreement establishes mechanisms for area-based management tools, including Marine Protected Areas, to conserve marine biodiversity beyond national jurisdiction.</li>\n<li>Its other major components include marine genetic resources, environmental impact assessments, capacity building and marine technology transfer.</li>\n<li><strong>Statement 4 is correct:</strong>India exercised the exception permitted under Articles 10 and 70 concerning retrospective application.</li>\n<li>Consequently, the Agreement's provisions do not extend to the utilisation of relevant marine genetic resources and associated digital sequence information collected or generated before its entry into force for India.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements:</p>",
+"parts": [
+"<p>Statement-I: Simplification of Rules of Origin compliance procedures can improve the utilisation of tariff preferences under Free Trade Agreements.</p>",
+"<p>Statement-II: The administrative expenditure incurred in establishing the origin of goods can reduce the commercial benefits associated with claiming preferential tariffs.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I.</p>",
+"b": "<p>Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I.</p>",
+"c": "<p>Statement-I is correct but Statement-II is incorrect.</p>",
+"d": "<p>Statement-I is incorrect but Statement-II is correct.</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement-I is correct:</strong>Simplifying origin certification and verification procedures can improve the utilisation of preferential tariff concessions available under Free Trade Agreements.</li>\n<li>Rules of Origin determine the economic nationality of goods and establish their eligibility for preferential treatment under a particular trade agreement.</li>\n<li>These rules prevent producers from obtaining unintended tariff preferences through insufficient processing or simple transshipment of goods originating in non-member countries.</li>\n<li><strong>Statement-II is correct:</strong>Exporters may incur substantial expenditure on documentation, supply-chain verification, origin certification and compliance with prescribed production criteria.</li>\n<li>When these costs exceed expected tariff savings, businesses may prefer ordinary Most-Favoured-Nation tariff treatment instead of claiming available preferences.</li>\n<li>Smaller enterprises are particularly vulnerable because administrative expenditure can constitute a comparatively larger share of their transaction costs.</li>\n<li>Digital certification, simplified documentation and transparent origin requirements can reduce compliance burdens without undermining legitimate origin verification.</li>\n<li><strong>Hence, Statement-II correctly explains Statement-I.</strong></li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}

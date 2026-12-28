@@ -1,0 +1,579 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>InsightsIAS Prelims — 28 Dec 2026</title>
+<style>
+:root{--ink:#1a1a1a;--muted:#6b6b6b;--line:#e6e2da;--paper:#fcfbf8;--accent:#a4261f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Georgia,'Times New Roman',serif}
+.wrap{max-width:992px;margin:0 auto;padding:28px 20px 60px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 224px;gap:28px;align-items:start}
+.main{min-width:0;max-width:700px}
+.side{position:sticky;top:12px;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.side-links{font-size:12px;line-height:1.9;margin-top:10px}
+.side-links a{color:var(--accent);text-decoration:none;display:block}
+.side-links a:hover{text-decoration:underline}
+.cal{border:1px solid var(--line);border-radius:10px;padding:10px 10px 8px;background:#fff}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.cal-title{font-weight:700;font-size:13px}
+.cal button{font:600 14px/1 inherit;color:var(--muted);background:#fff;border:1px solid #d8d3c8;border-radius:6px;width:26px;height:26px;cursor:pointer;padding:0}
+.cal button:hover{border-color:var(--accent);color:var(--accent)}
+.cal-wd,.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
+.cal-wd span{font-size:10px;color:var(--muted);text-transform:uppercase;padding:2px 0}
+.cal-day{position:relative;display:flex;align-items:center;justify-content:center;height:27px;border-radius:6px;color:#a6a299;font-size:12px;text-decoration:none}
+.cal-has{background:#fbeae8;color:var(--accent);font-weight:700}
+.cal-has:hover{background:var(--accent);color:#fff}
+.cal-has i{position:absolute;top:1px;right:2px;font-style:normal;font-size:8px;font-weight:600;line-height:1;opacity:.85}
+.cal-today{outline:1px solid var(--accent)}
+.cal-note{font-size:11px;line-height:1.4;color:var(--muted);margin-top:6px}
+.tlist{list-style:none;padding:0;margin:10px 0 0;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.tlist li{border-bottom:1px solid var(--line);padding:9px 0}
+.tlist a{color:var(--ink);text-decoration:none;font-size:16px;line-height:1.35}
+.tlist a:hover{color:var(--accent)}
+.tlist .tg{display:inline-block;font:600 10px/1 inherit;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+.insights,.quizbox{font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.topic{border-bottom:1px solid var(--line);padding:18px 0}
+.topic .tg{font:600 10px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:5px}
+.topic h3{margin:0 0 4px;font-family:Georgia,'Times New Roman',serif;font-size:21px;line-height:1.3}
+.topic.read h3{color:#9a968e}
+.topic .tmeta{font:12px/1.5 inherit;color:var(--muted)}
+.topic .tmeta a{color:var(--accent);text-decoration:none}
+.topic .tbody{font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.6;color:#2b2925;margin-top:8px}
+.topic .tbody p{margin:8px 0}
+.topic .tbody ul,.topic .tbody ol{margin:8px 0;padding-left:22px}
+.topic .tbody li{margin:4px 0}
+.topic .tbody img{max-width:100%;height:auto;border-radius:6px}
+.topic .tbody figure{margin:10px 0}
+.topic .tbody figcaption{font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin-top:3px}
+.topic .tbody table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0;display:block;overflow-x:auto}
+.topic .tbody th,.topic .tbody td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.topic .tbody a{color:var(--accent)}
+.row-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:10px;font:12px/1.4 inherit}
+.row-actions a{color:var(--accent);text-decoration:none}
+.row-actions button{font:600 12px/1 inherit;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:7px;padding:7px 9px;cursor:pointer}
+.row-actions button:hover{border-color:var(--accent);color:var(--accent)}
+.topic.read .row-actions button{background:#f3f1ec}
+.q{border-bottom:1px solid var(--line);padding:16px 0}
+.qnum{font:600 10px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.qtext{font-family:Georgia,serif;font-size:17px;line-height:1.5}
+.qtext p,.qpart p,.qprompt p{margin:4px 0}
+.qpart{font-family:Georgia,serif;font-size:16px;line-height:1.5;color:#3d3a35;padding-left:12px;border-left:2px solid var(--line);margin:6px 0}
+.qprompt{font-family:Georgia,serif;font-size:16px;line-height:1.5;margin:6px 0 2px}
+.opts{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.opt{display:flex;gap:9px;align-items:flex-start;border:1px solid #e2ded6;border-radius:8px;padding:9px 10px;cursor:pointer;font-size:15px;line-height:1.45;background:#fff}
+.opt:hover{border-color:#c9c3b8}
+.opt input{margin:3px 0 0;flex:0 0 auto}
+.opt .ltr{font-weight:700;color:var(--muted);flex:0 0 auto}
+.opt .otxt p{margin:0}
+.opt.picked{border-color:#8b877f}
+.opt.correct{border-color:#2e7d32;background:#eef7ee}
+.opt.correct .ltr{color:#2e7d32}
+.opt.wrong{border-color:#b3261e;background:#fbeeee}
+.opt.wrong .ltr{color:#b3261e}
+.qa{display:flex;align-items:center;gap:12px;margin-top:9px}
+.qa button{font:600 12px/1 inherit;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:7px;padding:7px 9px;cursor:pointer}
+.qa button:hover{border-color:var(--accent);color:var(--accent)}
+.qres{font-size:12px;color:var(--muted)}
+.q .expl{margin-top:10px;padding:10px 12px;background:#f6f3ed;border-radius:8px;font-size:15px;line-height:1.55;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.q .expl .ansline{font-weight:700;color:var(--accent);margin-bottom:4px}
+.q .expl ul{margin:6px 0;padding-left:20px}
+.q .expl p{margin:6px 0}
+.q .expl img{max-width:100%;height:auto}
+.qres-box{border:1px solid var(--line);border-radius:10px;padding:14px;margin:16px 0;background:#fff}
+.qres-big{font:700 30px/1.1 inherit;color:var(--accent)}
+.qres-big small{font-size:14px;color:var(--muted);font-weight:400}
+.qres-sub{font-size:13px;color:#444;margin-top:4px}
+.qres-msg{font-size:14px;margin-top:6px}
+.qres-box button{margin-top:10px;font:600 13px/1 inherit;color:#fff;background:var(--accent);border:0;border-radius:8px;padding:9px 12px;cursor:pointer}
+.quizbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.quizbar .timer{font:700 18px/1 inherit;font-variant-numeric:tabular-nums;color:var(--ink);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:7px 10px}
+.quizbar .timer.low{color:var(--accent);border-color:var(--accent)}
+.quizbar button[type=submit],.quizbar .submit{font:600 13px/1 inherit;color:#fff;background:var(--accent);border:0;border-radius:8px;padding:10px 14px;cursor:pointer}
+.quizbar .submit:disabled{opacity:.55;cursor:default}
+.qhist{list-style:none;padding:0;margin:8px 0 0}
+.qhist li{border-bottom:1px solid var(--line)}
+.qhist a{display:flex;justify-content:space-between;gap:10px;padding:10px 0;color:var(--ink);text-decoration:none;font-size:14px}
+.qhist a:hover{color:var(--accent)}
+.qhist span{color:var(--muted)}
+header{border-bottom:2px solid var(--ink);padding-bottom:14px}
+.kicker{font:600 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+h1{font-size:30px;line-height:1.15;margin:0 0 8px;font-weight:700}
+.date{font:14px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted)}
+nav{font:13px/1 -apple-system,'Segoe UI',Arial,sans-serif;margin:12px 0 0}
+nav a{color:var(--muted);text-decoration:none;margin-right:16px}
+nav a:hover{color:var(--ink)}
+.notice{font:14px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);padding:14px 0 0}
+h2{font:700 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:34px 0 4px;padding-bottom:8px;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+h2.must{color:var(--accent);border-bottom-color:var(--accent)}
+h2 span{font-weight:400}
+h3.sub{font:700 11px/1.3 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#444;margin:22px 0 0}
+.note{font:13px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin:8px 0 0}
+article{padding:16px 0;border-bottom:1px solid var(--line)}
+.tag{font:600 11px/1 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+article a.title{color:var(--ink);text-decoration:none;font-size:19px;line-height:1.3;font-weight:700}
+article a.title:hover{color:var(--accent)}
+article p{margin:6px 0 0;color:#3d3a35;font-size:16px;line-height:1.55}
+.meta{font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin-top:8px}
+.meta .src{font-weight:600;color:#444;text-transform:uppercase;letter-spacing:.04em}
+.meta a{color:var(--accent);text-decoration:none;margin-left:10px}
+.cover{font:12px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;margin-top:5px;color:#555}
+.cover .also{font-weight:600}
+.cover .prep{color:var(--accent);margin-left:6px}
+footer{margin-top:44px;font:13px/1.6 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+ul.archive{list-style:none;padding:0;margin:24px 0 0;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+ul.archive li{border-bottom:1px solid var(--line)}
+ul.archive a{display:flex;justify-content:space-between;padding:13px 0;color:var(--ink);text-decoration:none;font-size:16px}
+ul.archive a:hover{color:var(--accent)}
+ul.archive span{color:var(--muted);font-size:13px}
+.pib-note{font:13px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin:8px 0 2px}
+.pib-note a{color:var(--accent);text-decoration:none;margin-left:4px}
+.pib,.news{font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);padding:10px 0 8px;border-bottom:1px solid var(--line);margin-top:14px}
+.bar .row{display:flex;gap:8px;flex-wrap:wrap}
+.bar input[type=search]{flex:1 1 200px;min-width:0;font:15px/1.4 inherit;color:var(--ink);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:8px 10px;outline:none;-webkit-appearance:none}
+.bar input[type=search]:focus{border-color:var(--accent);box-shadow:0 0 0 2px rgba(164,38,31,.12)}
+.bar select{font:14px/1.4 inherit;color:var(--ink);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:8px;max-width:100%}
+.bar button{font:600 13px/1 -apple-system,'Segoe UI',Arial,sans-serif;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:9px 11px;cursor:pointer}
+.bar button:hover{border-color:var(--accent);color:var(--accent)}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.bar-status{font:13px/1.4 inherit;color:var(--muted);margin-top:7px}
+.pib details{border-bottom:1px solid var(--line)}
+.pib details>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;font:700 11px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:13px 0 10px;user-select:none}
+.pib details>summary::-webkit-details-marker{display:none}
+.pib details>summary:hover{color:var(--accent)}
+.pib details>summary .chev{display:inline-block;width:13px;transition:transform .15s;color:var(--accent)}
+.pib details[open]>summary .chev{transform:rotate(90deg)}
+.pib details>summary .cnt{font-weight:600;letter-spacing:0;color:var(--muted);font-size:12px}
+.pib ul{list-style:none;margin:0;padding:0 0 6px}
+.pib li{border-top:1px solid var(--line)}
+.pib li a{display:block;padding:9px 0;color:var(--ink);text-decoration:none;font-size:16px;line-height:1.4}
+.pib li a:hover{color:var(--accent)}
+.pib li.read a{color:#9a968e}
+.pib li.read a:hover{color:var(--accent)}
+.pib .min{display:block;font:600 10px/1.3 inherit;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.empty{font:14px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);padding:18px 0}
+mark{background:#fde9a8;color:inherit;padding:0 1px;border-radius:2px}
+@media(max-width:880px){.layout{display:flex;flex-direction:column;align-items:stretch;gap:10px}.side{order:-1;position:static;width:auto}.main{max-width:none;width:auto;align-self:stretch}}
+@media(max-width:520px){h1{font-size:25px}article a.title{font-size:18px}body{font-size:16px}}
+
+[hidden]{display:none!important}
+.sync{position:relative;font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;margin-top:8px;color:var(--muted);font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.sync>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:#fff;color:#555;user-select:none;max-width:100%}
+.sync>summary::-webkit-details-marker{display:none}
+.sync>summary:hover{border-color:var(--accent);color:var(--ink)}
+.sync .dot{width:7px;height:7px;border-radius:50%;background:#2e7d32;flex:0 0 auto}
+.sync .dot.warn{background:#c77700}
+.sync-panel{position:absolute;left:0;top:calc(100% + 6px);z-index:40;width:min(720px,88vw);background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);padding:12px 14px;color:var(--ink);font-size:12px;line-height:1.45}
+.sync-line{margin-bottom:7px}
+.sync-wrap{overflow-x:auto}
+.sync-panel table{width:100%;border-collapse:collapse;font-size:11.5px}
+.sync-panel th,.sync-panel td{text-align:left;border-top:1px solid var(--line);padding:5px 6px;vertical-align:top}
+.sync-panel th{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;border-top:0;white-space:nowrap}
+.sync-panel td.st-ok{color:#2e7d32;font-weight:600}
+.sync-panel td.st-warn{color:#b26a00;font-weight:600}
+.sync-panel td.st-fail{color:#b3261e;font-weight:600}
+.sync-panel td.st-off{color:#9a968e}
+.sync-panel .err{color:#8a2a22;min-width:140px}
+.sync-note{margin-top:8px;color:var(--muted);font-size:11px}
+.reader{font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.reader .bar{margin-top:8px}
+.seg{display:inline-flex;border:1px solid #d8d3c8;border-radius:8px;overflow:hidden;background:#fff}
+.seg button{font:600 13px/1 inherit;border:0;background:transparent;color:#555;padding:9px 12px;border-radius:0;cursor:pointer}
+.seg button+button{border-left:1px solid #d8d3c8}
+.seg button:hover{color:var(--accent)}
+.seg button.on{background:var(--accent);color:#fff}
+.bar select#day-nav{max-width:200px}
+.rev-btn{white-space:nowrap}
+.rev-panel{border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px 14px;margin:12px 0;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.rev-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font:13px/1.4 inherit}
+.rev-head .rev-acts{display:inline-flex;gap:6px;flex-wrap:wrap}
+.rev-head button,.rev-item button{font:600 12px/1 inherit;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:7px;padding:7px 9px;cursor:pointer}
+.rev-head button:hover,.rev-item button:hover{border-color:var(--accent);color:var(--accent)}
+.rev-item{border-top:1px solid var(--line);padding:10px 0;font-size:14px;margin-top:6px}
+.rev-item .rt{font-weight:700;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.4}
+.rev-item .rt:hover{color:var(--accent)}
+.rev-item .rmeta{font-size:11px;color:var(--muted);margin:3px 0;text-transform:capitalize}
+.rev-item p{margin:4px 0;font-size:13px;color:#3d3a35}
+.rev-item ul{margin:4px 0 4px 18px;padding:0;font-size:13px}
+.rev-item .rlinks{font-size:12px;margin:4px 0}
+.rev-item .rlinks a{color:var(--accent);text-decoration:none;margin-right:10px}
+.rev-item button{margin-top:5px}
+.story{padding:18px 0;border-bottom:1px solid var(--line)}
+.story.read h3 a{color:#9a968e}
+.story h3{margin:0 0 6px;font-family:Georgia,'Times New Roman',serif;font-size:21px;line-height:1.3}
+.story h3 a{color:var(--ink);text-decoration:none}
+.story h3 a:hover{color:var(--accent)}
+.story .sum{margin:4px 0 0;font-size:16px;line-height:1.55;color:#3d3a35;font-family:Georgia,'Times New Roman',serif}
+.take{border-left:3px solid var(--accent);background:#faf6f0;border-radius:0 8px 8px 0;padding:9px 12px;margin:10px 0;font-size:14px;line-height:1.5;color:#3a352e}
+.take .th{font:700 10px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
+.take p{margin:0 0 4px}
+.take ul{margin:4px 0 0;padding-left:18px}
+.take li{margin:2px 0}
+.imp{display:inline-block;font:700 9px/1 inherit;letter-spacing:.08em;text-transform:uppercase;padding:3px 6px;border-radius:999px;border:1px solid #d8d3c8;color:#666;background:#fff;margin-left:6px;vertical-align:1px}
+.imp.major{background:#a4261f;border-color:#a4261f;color:#fff}
+.imp.standard{color:var(--accent);border-color:#e3b7b3}
+.story .srcs{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.6}
+.story .srcs .lbl{font-weight:600;color:#555}
+.story .srcs a{color:var(--accent);text-decoration:none;margin-right:8px}
+.story .srcs a:hover{text-decoration:underline}
+.story details.reps{font-size:12px;color:var(--muted);margin-top:4px}
+.story details.reps summary{cursor:pointer;color:#555}
+.story details.reps summary:hover{color:var(--accent)}
+.story details.reps ul{margin:6px 0 0;padding-left:18px;line-height:1.53}
+.story details.reps li{margin:3px 0}
+.story details.reps a{color:var(--ink);text-decoration:none}
+.story details.reps a:hover{color:var(--accent)}
+.story.promoted{border-bottom-color:#e3d6c2}
+.notice-box{border:1px solid #e6c98a;background:#fdf7e8;border-radius:9px;padding:11px 12px;font-size:13px;line-height:1.5;margin:14px 0;color:#5a4a24}
+.notice-box button{font:600 12px/1 inherit;color:#fff;background:var(--accent);border:0;border-radius:7px;padding:8px 10px;cursor:pointer;margin-left:4px}
+#smart-list h3.sub{margin:18px 0 0}
+.tray{margin:26px 0 0;border:1px solid var(--line);border-radius:10px;background:#fff}
+.tray>summary{cursor:pointer;list-style:none;padding:11px 13px;font:700 12px/1.4 inherit;letter-spacing:.03em;color:#555;display:flex;justify-content:space-between;gap:8px;align-items:center;user-select:none}
+.tray>summary::-webkit-details-marker{display:none}
+.tray>summary .cnt{font-weight:400;color:var(--muted);letter-spacing:0;font-size:11px}
+.tray>summary:hover{color:var(--accent)}
+#tray-list{padding:0 13px 4px}
+.wire{list-style:none;margin:8px 0 0;padding:0}
+.wire li.wi{border-bottom:1px solid var(--line);padding:12px 0}
+.wire li.wi:last-child{border-bottom:0}
+.wi-top{font:600 10px/1.3 inherit;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;margin-bottom:3px}
+.wi-top .wtag{color:var(--accent)}
+.wi.read .wt{color:#9a968e}
+.wt{display:block;color:var(--ink);text-decoration:none;font:700 16px/1.38 -apple-system,'Segoe UI',Arial,sans-serif}
+.wt:hover{color:var(--accent)}
+.wx{margin:4px 0 0;color:#3d3a35;font-size:14px;line-height:1.5}
+.wi .row-actions{margin-top:6px;gap:8px}
+.row-actions button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+#full-view .wire{margin-top:14px}
+.more-row{padding:12px 0;text-align:center}
+.more-row button{font:600 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--accent);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:8px 12px;cursor:pointer}
+.more-row button:hover{border-color:var(--accent)}
+</style></head><body><div class='wrap'>
+<header><div class='kicker'>UPSC Daily · InsightsIAS</div>
+<h1>InsightsIAS Prelims</h1><div class='date'>Monday, 28 December 2026 · 7 topics</div>
+<details class='sync'><summary><span class='dot'></span>Synced 28 Dec 2026, 6:55 PM IST · 14/14 sources OK · AI off</summary><div class='sync-panel'><div class='sync-line'><b>Last sync:</b> 28 Dec 2026, 6:55 PM IST · <b>Raw items in today's wire:</b> 1711</div><div class='sync-line'><b>AI curation:</b> off — no API key found. Add LLM_API_KEY to turn on Smart Exam View (see README).</div><div class='sync-line'><b>PIB freshness:</b> 65 releases stored for today (28 Dec 2026).</div><div class='sync-wrap'><table><thead><tr><th>Source</th><th>Status</th><th>Fetched</th><th>New</th><th>Last OK (IST)</th><th>Note</th></tr></thead><tbody><tr><td><b>PIB</b></td><td class='st-ok'>OK</td><td>65</td><td>4</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>today: 65 releases · 65 releases (5 without publish time)</td></tr><tr><td><b>The Hindu</b></td><td class='st-ok'>OK</td><td>235</td><td>7</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>4/4 feeds OK</td></tr><tr><td><b>Indian Express</b></td><td class='st-ok'>OK</td><td>1200</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>6/6 feeds OK</td></tr><tr><td><b>PRS Legislative Research</b></td><td class='st-ok'>OK</td><td>20</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>20 articles</td></tr><tr><td><b>Down To Earth</b></td><td class='st-ok'>OK</td><td>4</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Mongabay India</b></td><td class='st-ok'>OK</td><td>20</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Business Standard</b></td><td class='st-ok'>OK</td><td>35</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Mint</b></td><td class='st-ok'>OK</td><td>35</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>RBI</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>MEA</b></td><td class='st-ok'>OK</td><td>30</td><td>1</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>30 releases</td></tr><tr><td><b>ISRO</b></td><td class='st-ok'>OK</td><td>25</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>25 press releases</td></tr><tr><td><b>InsightsIAS</b></td><td class='st-ok'>OK</td><td>5</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>ForumIAS</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Civilsdaily</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr></tbody></table></div><div class='sync-note'>Fetched = items returned by this run. New = items added to the wire today. No fetched item is deleted: older items stay in the archive and in Full Wire for their day.</div></div></details>
+<nav><a href='index.html'>Today</a><a href='pib.html'>PIB</a><a href='insights.html'>Insights</a><a href='quiz.html'>Quiz</a><a href='archive/index.html'>Archive</a></nav>
+</header>
+<div class='layout'><main class='main'>
+<p class='pib-note'>Prelims-only notes from today's InsightsIAS daily current affairs. Only Prelims in Focus and Mapping are copied. <a href='https://www.insightsonindia.com/2026/12/28/upsc-current-affairs-28-december-2026/' target='_blank' rel='noopener'>Open the full post on InsightsIAS →</a></p>
+<div class='insights' id='ins'><div class='bar'><div class='row'>
+<input id='ins-q' type='search' placeholder='Search these prelims notes: keyword, scheme, place…' aria-label='Search InsightsIAS prelims notes'>
+<select id='ins-group' aria-label='Filter by section'></select>
+<button type='button' id='ins-hide' aria-pressed='false'>Hide read</button>
+</div><div class='bar-status' id='ins-status'>Showing 7 of 7 topics</div></div>
+<div id='ins-view'>
+<article id='ffp-ca4' class='topic' data-k='2026-12-28|ffp-ca4' data-day='2026-12-28' data-group='Prelims in Focus' data-title='pradhan mantri rashtriya bal puraskar (pmrbp)'><div class='tg'>Prelims in Focus</div><h3>Pradhan Mantri Rashtriya Bal Puraskar (PMRBP)</h3><div class='tmeta'>Awards and Honours · <a href='https://www.deccanherald.com/india/president-droupadi-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-on-22-children-4268091' target='_blank' rel='noopener'>DH</a></div><div class='tbody'><p><strong><u>Context:</u></strong> President Droupadi Murmu conferred the <a href='https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355472&amp;amp;lang=2&amp;amp;reg=48' target='_blank' rel='noopener'>Pradhan Mantri Rashtriya Bal Puraskar</a> 2026 on <strong>22 children from 16 States and Union Territories</strong> on the occasion of Veer Bal Diwas (December 26).</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/PMRBP.jpg' alt='Pradhan Mantri Rashtriya Bal Puraskar' loading='lazy'><figcaption>Pradhan Mantri Rashtriya Bal Puraskar</figcaption></figure>
+<p><strong><u>About </u></strong><a href='https://www.insightsonindia.com/tag/pradhan-mantri-rashtriya-bal-puraskar/' target='_blank' rel='noopener'>Pradhan Mantri Rashtriya Bal Puraskar</a><strong><u>:</u></strong></p>
+<ul>
+<li><strong><u>What it is:</u></strong> One of India&#8217;s highest civilian honours for children, recognising exceptional achievements and outstanding contributions to society.</li>
+<li><strong><u>Nodal Ministry:</u></strong> Ministry of Women and Child Development.</li>
+<li><strong><u>Frequency:</u></strong> Awarded annually by the President of India.</li>
+</ul>
+<p><strong><u>Key features</u></strong></p>
+<ul>
+<li><strong><u>Eligibility:</u></strong> Indian citizens residing in India, aged above 5 years and not exceeding 18 years.</li>
+<li><strong><u>Achievement Period:</u></strong> The recognised achievement must have occurred within two years preceding the last date for submission of nominations.</li>
+<li><strong><u>Maximum Awards:</u></strong> Up to 25 awards annually, subject to the recommendations of the selection committee.</li>
+<li><strong><u>Award Components:</u></strong> A medal, certificate and citation.</li>
+<li><strong><u>Nomination:</u></strong> Through the <a href='https://awards.gov.in/' target='_blank' rel='noopener'>Rashtriya Puraskar Portal</a>, including self-nomination by eligible children.</li>
+<li><strong><u>Selection:</u></strong> Based on the recommendations of the Pradhan Mantri Rashtriya Bal Puraskar Committee.</li>
+<li><strong><u>Categories of Awards</u></strong><u>:</u> Bravery, Art and Culture, Environment, Science and Technology, Social Service, Sports</li>
+</ul>
+<p><strong><u>About </u></strong><a href='https://www.thehindu.com/news/national/pm-modi-interacts-with-bal-puraskar-winners-urges-them-to-learn-about-sahibzadas-sacrifice/article71864218.ece' target='_blank' rel='noopener'>Veer Bal Diwas</a></p>
+<ul>
+<li><strong><u>Observed On:</u></strong> December 26 annually since 2022.</li>
+<li><strong><u>Commemoration:</u></strong> Honours the martyrdom of Sahibzada Zorawar Singh and Sahibzada Fateh Singh, the two younger sons of Guru Gobind Singh, the tenth Sikh Guru.</li>
+<li><strong><u>Objective:</u></strong> Inculcates courage, sacrifice, moral conviction and commitment to justice among younger generations.</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/28/upsc-current-affairs-28-december-2026/#ffp-ca4' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='ffp-ca5' class='topic' data-k='2026-12-28|ffp-ca5' data-day='2026-12-28' data-group='Prelims in Focus' data-title='railways (amendment) bill, 2026'><div class='tg'>Prelims in Focus</div><h3>Railways (Amendment) Bill, 2026</h3><div class='tmeta'>Economy– Railway Infrastructure and Safety Regulation · <a href='https://timesofindia.indiatimes.com/business/india-business/railways-amendment-bill-proposes-rs-2000-fine-for-taking-blankets-and-linen-rs-3000-for-damaging-seats-and-stone-pelting-offenders-who-fail-to-pay-could-face-jail-bill-also-proposes-enabling-a-separate-regulatory-framework-for-bullet-trains-high-speed-corridors/articleshow/137095936.cms' target='_blank' rel='noopener'>TOI</a></div><div class='tbody'><p><strong><u>Context:</u></strong> The Centre has proposed amendments to the <a href='https://refunds.indianrail.gov.in/railway_act_1989.pdf' target='_blank' rel='noopener'>Railways Act, 1989</a>, to establish a separate regulatory and safety framework for high-speed railway corridors, including India&#8217;s bullet train project.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Railways-Amendment-Bill-2026.jpg' alt='Railways-Amendment-Bill-2026' loading='lazy'><figcaption>Railways-Amendment-Bill-2026</figcaption></figure>
+<p><strong><u>About </u></strong><a href='https://timesofindia.indiatimes.com/business/india-business/train-wrecking-offences-to-be-brought-under-nia-act-through-proposed-railways-bill/articleshow/137062802.cms' target='_blank' rel='noopener'>Key Provisions of the Proposed Bill</a></p>
+<ul>
+<li><strong><u>Separate Regulatory Framework:</u></strong> Empowers the Central Government to prescribe specialised regulations governing the construction, operation, maintenance, safety, certification, financing and dispute resolution of high-speed railways.</li>
+<li><strong><u>Notified Railways:</u></strong> Enables the Centre to designate particular railway systems as notified railways and exempt them from specified provisions of the existing Act.</li>
+<li><strong><u>Expanded Definition of Railways:</u></strong> Includes modern railway infrastructure, high-speed corridors and integrated transport systems.</li>
+<li><strong><u>Alternative Safety Oversight:</u></strong> Empowers the Centre to designate an authority, board or other body to function as the Commissioner for notified railways and PPP projects.</li>
+<li><a href='https://indianexpress.com/article/business/bullet-train-operations-linen-theft-penalty-railways-to-change-37-year-old-law-11021214/' target='_blank' rel='noopener'>NIA Jurisdiction</a><strong><u>:</u></strong> Proposes empowering the National Investigation Agency to investigate serious offences involving deliberate wrecking or attempted wrecking of trains.</li>
+<li><strong><u>Enhanced Penalties:</u></strong> Expands the scope of Section 145 to include interference with passenger amenities.
+<ul>
+<li>Unauthorised removal of items provided for passenger use: ₹2,000.</li>
+<li>Intentional damage to railway coach fittings: ₹3,000.</li>
+</ul>
+</li>
+</ul>
+<p><strong><u>About </u></strong><a href='https://www.insightsonindia.com/2023/06/08/commission-of-railway-safety-crs/' target='_blank' rel='noopener'>Commission of Railway Safety (CRS)</a></p>
+<ul>
+<li><strong><u>Status:</u></strong> Statutory body functioning under the Railways Act, 1989.</li>
+<li><strong><u>Administrative Ministry:</u></strong> Ministry of Civil Aviation, rather than the Ministry of Railways, to ensure functional independence.</li>
+<li><strong><u>Headquarters:</u></strong> Lucknow, Uttar Pradesh.</li>
+<li><strong><u>Major Functions:</u></strong>
+<ul>
+<li>Inspection and safety certification of new railway lines.</li>
+<li>Authorisation for opening railway lines to passenger traffic.</li>
+<li>Investigation of serious railway accidents.</li>
+<li>Examination of proposals involving new rolling stock and increased train speeds.</li>
+</ul>
+</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/28/upsc-current-affairs-28-december-2026/#ffp-ca5' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='ffp-ca6' class='topic' data-k='2026-12-28|ffp-ca6' data-day='2026-12-28' data-group='Prelims in Focus' data-title='great nicobar island (gni) project'><div class='tg'>Prelims in Focus</div><h3>Great Nicobar Island (GNI) Project</h3><div class='tmeta'>Environment and Geography · <a href='https://www.thehindu.com/news/national/andaman-and-nicobar-islands/being-asked-to-give-up-ancestral-village-in-exchange-for-returning-to-others-nicobar-islanders/article71859665.ece' target='_blank' rel='noopener'>TH</a></div><div class='tbody'><p><strong><u>Context:</u></strong> The <a href='https://m.thewire.in/article/environment/great-nicobar-project-tribal-council-accuses-officials-of-pressuring-them/amp' target='_blank' rel='noopener'>Tribal Council of Great and Little Nicobar</a> has alleged that the administration is pressuring the Nicobarese community to relinquish claims over their ancestral village, Chingenh, for the implementation of the ₹92,000-crore <a href='https://www.insightsonindia.com/2025/09/12/great-nicobar-island-project/' target='_blank' rel='noopener'>Great Nicobar Island Project</a>.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Great-Nicobar-Island-GNI.jpg' alt='Great Nicobar Island (GNI) Project' loading='lazy'><figcaption>Great Nicobar Island (GNI) Project</figcaption></figure>
+<p><strong><u>About the </u></strong><a href='https://www.insightsonindia.com/2025/09/12/great-nicobar-island-project/' target='_blank' rel='noopener'>Great Nicobar Island (GNI) Project</a><strong><u>: </u></strong></p>
+<ul>
+<li><strong><u>Implementing Agency:</u></strong> The ₹72,000–₹92,000 crore project is spearheaded by the Andaman and Nicobar Islands Integrated Development Corporation (ANIIDCO).</li>
+<li><strong><u>Land Footprint:</u></strong> Covers 166.10 sq. km, including 130.75 sq. km of forest land and 35.35 sq. km of revenue land.</li>
+<li><strong><u>Tribal Reserve:</u></strong> Of the 84.10 sq. km overlapping the Tribal Reserve, 73.07 sq. km is proposed for de-notification, with 76.98 sq. km proposed as compensatory tribal reserve.</li>
+<li><a href='https://www.insightsonindia.com/2025/09/12/great-nicobar-island-project/' target='_blank' rel='noopener'>Four Core Components</a><strong><u>:</u></strong>
+<ul>
+<li><strong>International Container Transhipment Port (ICTP):</strong> At Galathea Bay, around 40 nautical miles from the East–West shipping route, with a natural depth exceeding 20 metres.</li>
+<li><strong>Greenfield International Airport:</strong> For civilian and military use.</li>
+<li><strong>Power Plant:</strong> 450 MVA gas- and solar-based captive power plant.</li>
+<li><strong>Integrated Township:</strong> Residential infrastructure and tourism development.</li>
+</ul>
+</li>
+</ul>
+<p><strong><u>Indigenous Communities and Legal Safeguards</u></strong></p>
+<ul>
+<li><strong><u>Nicobarese:</u></strong> A Scheduled Tribe primarily inhabiting coastal settlements, displaced by the 2004 tsunami to rehabilitation colonies such as Rajiv Nagar and New Chingenh.</li>
+<li><strong><u>Shompen:</u></strong> A <a href='https://www.insightsonindia.com/2025/09/05/particularly-vulnerable-tribal-groups/' target='_blank' rel='noopener'>Particularly Vulnerable Tribal Group (PVTG)</a> of around 200–300 individuals inhabiting Great Nicobar&#8217;s interior rainforests, protected under the <strong>Shompen Policy, 2015</strong>.</li>
+<li><a href='https://andamannicobar.gov.in/admin-pannel/pressupload/1-2-AN_Gazette_june_30_1956%20PAT%20Regulation.pdf' target='_blank' rel='noopener'>Andaman and Nicobar Islands (Protection of Aboriginal Tribes) Regulation, 1956:</a> Protects notified tribal reserves against encroachment and alienation. Covers six tribes — Great Andamanese, Jarawas, Onges, Sentinelese, Nicobarese and Shompen.</li>
+<li><a href='https://www.insightsonindia.com/2026/11/17/forest-rights-act-fra-2006-key-provisions-and-analysis/' target='_blank' rel='noopener'>Forest Rights Act (FRA), 2006:</a> Recognises community habitat rights of PVTGs and pre-agricultural communities and prohibits eviction before completion of rights recognition and verification.</li>
+</ul>
+<p><strong><u>Significance</u></strong></p>
+<ul>
+<li><strong><u>Strategic Importance:</u></strong> Strengthens India&#8217;s maritime presence in the Indian Ocean and reduces dependence on foreign transhipment ports.</li>
+<li><strong><u>Indigenous Rights:</u></strong> Raises concerns regarding <strong>Free, Prior and Informed Consent (FPIC)</strong>, ancestral land rights and cultural preservation under Article 21.</li>
+<li><strong><u>Ecological Governance:</u></strong> Tests India&#8217;s ability to balance strategic infrastructure development with biodiversity conservation and statutory tribal safeguards.</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/28/upsc-current-affairs-28-december-2026/#ffp-ca6' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='ffp-ca7' class='topic' data-k='2026-12-28|ffp-ca7' data-day='2026-12-28' data-group='Prelims in Focus' data-title='gulf of mannar marine national park'><div class='tg'>Prelims in Focus</div><h3>Gulf of Mannar Marine National Park</h3><div class='tmeta'>Environment – Marine Biodiversity and Protected Areas · <a href='https://www.thehindu.com/news/national/tamil-nadu/gulf-of-mannar-marine-national-park-among-indias-best-managed-marine-protected-areas/article71858850.ece' target='_blank' rel='noopener'>TH</a></div><div class='tbody'><p><strong><u>Context:</u></strong> The Gulf of Mannar Marine National Park in Tamil Nadu and Thane Creek Flamingo Wildlife Sanctuary in Maharashtra jointly secured the highest <a href='https://wii.gov.in/mee-reports' target='_blank' rel='noopener'>Management Effectiveness Evaluation (MEE)</a><strong> score of 80.23%</strong> in India&#8217;s first nationwide assessment of coastal and marine protected areas.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Gulf-of-Mannar-Marine-National-Park.jpg' alt='Gulf of Mannar Marine National Park' loading='lazy'><figcaption>Gulf of Mannar Marine National Park</figcaption></figure>
+<p><strong><u>About </u></strong><a href='https://www.tamilnadutourism.tn.gov.in/destinations/gulf-of-mannar-marine-national-park' target='_blank' rel='noopener'>Gulf of Mannar Marine National Park</a></p>
+<ul>
+<li><strong><u>Location:</u></strong> Along the southeastern coast of Tamil Nadu, between Rameswaram and Thoothukudi, in the Gulf of Mannar.</li>
+<li><strong><u>Establishment:</u></strong></li>
+<li><strong><u>Geographical Extent:</u></strong> Covers approximately 560 sq. km, comprising 21 uninhabited islands and surrounding marine waters.</li>
+<li><strong><u>Recognition:</u></strong> Forms the core area of the Gulf of Mannar Marine Biosphere Reserve.</li>
+<li><strong><u>Biosphere Reserve:</u></strong> Established in 1989, it is the first marine biosphere reserve in South and Southeast Asia.</li>
+<li><strong><u>International Recognition:</u></strong> Included in <a href='https://www.insightsonindia.com/tag/unesco-world-network-of-biosphere-reserves/' target='_blank' rel='noopener'>UNESCO&#8217;s World Network of Biosphere Reserves</a> in 2001 and designated a Ramsar Site in 2022 (the biosphere reserve).</li>
+<li><strong><u>Major Ecosystems:</u></strong> Coral reefs, seagrass meadows, mangroves and coastal wetlands.</li>
+<li><strong><u>Marine Biodiversity:</u></strong> Dugongs, sea turtles, seahorses, dolphins, corals and numerous marine fish species.</li>
+<li><strong><u>Major Threats:</u></strong> Coral bleaching, ocean warming, siltation, destructive fishing, coastal erosion and unsustainable seaweed harvesting.</li>
+</ul>
+<p><strong><u>About </u></strong><a href='https://v1.wii.gov.in/mee_about' target='_blank' rel='noopener'>Management Effectiveness Evaluation (MEE)</a></p>
+<ul>
+<li><strong><u>What it is:</u></strong> A systematic assessment of the effectiveness of management and conservation practices in protected areas.</li>
+<li><strong><u>Assessment Agency:</u></strong> Wildlife Institute of India (WII), in collaboration with the Ministry of Environment, Forest and Climate Change (MoEFCC) and GIZ.</li>
+<li><strong><u>Coverage:</u></strong> The 2024–26 assessment covered 108 Coastal and Marine Protected Areas (CMPAs).</li>
+<li><strong><u>Evaluation Framework:</u></strong> Based on the IUCN-WCPA framework, comprising six components — context, planning, inputs, processes, outputs and outcomes.</li>
+<li><strong><u>National Average Score:</u></strong>71%.</li>
+</ul>
+<p><a href='https://ntca.gov.in/wp-content/uploads/2026/09/MEE-Manual-2026_28.09.2026.pdf' target='_blank' rel='noopener'>Key Findings of MEE 2026</a></p>
+<table>
+<tbody>
+<tr>
+<td><strong>Protected Area</strong></td>
+<td><strong>State</strong></td>
+<td><strong>MEE Score</strong></td>
+</tr>
+<tr>
+<td>Gulf of Mannar Marine National Park</td>
+<td>Tamil Nadu</td>
+<td>80.23%</td>
+</tr>
+<tr>
+<td>Thane Creek Flamingo Wildlife Sanctuary</td>
+<td>Maharashtra</td>
+<td>80.23%</td>
+</tr>
+<tr>
+<td>Chorao Island Wildlife Sanctuary</td>
+<td>Goa</td>
+<td>77.90%</td>
+</tr>
+</tbody>
+</table>
+<p><strong><u>Significance</u></strong></p>
+<ul>
+<li><strong><u>Effective Marine Governance:</u></strong> Shifts conservation from mere protected-area designation towards measurable management effectiveness and evidence-based resource allocation.</li>
+<li><strong><u>Community-based Conservation:</u></strong> Demonstrates the importance of integrating biodiversity protection with sustainable livelihoods and local community participation.</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/28/upsc-current-affairs-28-december-2026/#ffp-ca7' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='ffp-ca8' class='topic' data-k='2026-12-28|ffp-ca8' data-day='2026-12-28' data-group='Prelims in Focus' data-title='western hoolock gibbon'><div class='tg'>Prelims in Focus</div><h3>Western Hoolock Gibbon</h3><div class='tmeta'>Environment – Biodiversity and Species Conservation · <a href='https://www.thehindu.com/sci-tech/energy-and-environment/study-outlines-why-25-village-assam-cluster-treats-endangered-apes-as-neighbours/article71862063.ece' target='_blank' rel='noopener'>TH</a></div><div class='tbody'><p><strong><u>Context:</u></strong> A study published in <em>Revue d’ethnoécologie</em> has highlighted the unique human–wildlife relationship between the western hoolock gibbons and residents of Barekuri, a cluster of 25 villages in Assam’s Tinsukia district.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Western-Hoolock-Gibbon_.jpg' alt='Western Hoolock Gibbon' loading='lazy'><figcaption>Western Hoolock Gibbon</figcaption></figure>
+<p><strong><u>About </u></strong><a href='https://www.downtoearth.org.in/wildlife-biodiversity/the-ape-in-our-stories' target='_blank' rel='noopener'>Western Hoolock Gibbon</a></p>
+<ul>
+<li><strong><u>What it is:</u></strong> India&#8217;s only native non-human ape, belonging to the family Hylobatidae (lesser apes).</li>
+<li><strong><u>Geographical Distribution:</u></strong> Northeastern India, Bangladesh and western Myanmar.</li>
+<li><strong><u>Indian Distribution:</u></strong> Assam, Arunachal Pradesh, Meghalaya, Manipur, Mizoram, Nagaland and Tripura.</li>
+<li><strong><u>Habitat:</u></strong> Tropical evergreen and semi-evergreen forests with continuous tree canopies.</li>
+<li><strong><u>Feeding Habit:</u></strong> Predominantly frugivorous, although it also consumes leaves, flowers and insects.</li>
+<li><strong><u>Locomotion:</u></strong> Uses <strong>brachiation</strong>, a specialised form of arboreal movement involving swinging between branches using its arms.</li>
+<li><strong><u>Social Behaviour:</u></strong> Generally forms small, territorial family groups consisting of pair-bonded adults and their offspring.</li>
+<li><strong><u>Sexual Dimorphism:</u></strong> Adult males generally have black fur with distinctive white eyebrows, while adult females have lighter, buff-coloured fur.</li>
+<li><strong><u>Physical Characteristics:</u></strong> Long arms, absence of a tail and distinctive loud vocalisations.</li>
+<li><strong><u>Ecological Role:</u></strong> Acts as an important seed disperser, contributing to forest regeneration.</li>
+<li><strong><u>Conservation Status:</u></strong> IUCN – <strong>Endangered;</strong> CITES – Appendix I; Wildlife (Protection) Act, 1972 –<strong> Schedule I.</strong></li>
+<li><strong><u>Major Threats:</u></strong> Habitat loss and fragmentation, agricultural expansion, hunting, illegal wildlife trade, electrocution, disrupted canopy connectivity and human feeding (nutritional imbalance and zoonotic diseases).</li>
+</ul>
+<p><strong><u>About </u></strong><a href='https://www.insightsonindia.com/2025/01/13/hoollongapar-gibbon-wildlife-sanctuary/' target='_blank' rel='noopener'>Hollongapar Gibbon Wildlife Sanctuary</a></p>
+<ul>
+<li><strong><u>Location:</u></strong> Jorhat district, Assam.</li>
+<li><strong><u>Established:</u></strong></li>
+<li><strong><u>Area:</u></strong> Approximately 20.98 sq. km.</li>
+<li><strong><u>Significance:</u></strong> India&#8217;s only wildlife sanctuary named after gibbons.</li>
+<li><strong><u>Major Primates:</u></strong> Western hoolock gibbon, Bengal slow loris, capped langur, stump-tailed macaque, northern pig-tailed macaque, Assamese macaque and rhesus macaque.</li>
+<li><strong><u>Conservation Measure:</u></strong> Canopy bridges help restore arboreal connectivity across fragmented forest habitats.</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/28/upsc-current-affairs-28-december-2026/#ffp-ca8' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='ffp-ca9' class='topic' data-k='2026-12-28|ffp-ca9' data-day='2026-12-28' data-group='Prelims in Focus' data-title='tianwen-4 mission'><div class='tg'>Prelims in Focus</div><h3>Tianwen-4 Mission</h3><div class='tmeta'>Science and Technology – Space Technology and Planetary Exploration · <a href='https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece' target='_blank' rel='noopener'>TH</a></div><div class='tbody'><p><strong><u>Context:</u></strong> China is preparing to launch its <a href='https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece' target='_blank' rel='noopener'>Tianwen-4 mission</a> around 2030 to explore Jupiter and undertake a soft landing on its moon Callisto.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Tianwen-4-Mission.jpg' alt='Tianwen-4 Mission' loading='lazy'><figcaption>Tianwen-4 Mission</figcaption></figure>
+<p><strong><u>About </u></strong><a href='https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece' target='_blank' rel='noopener'>Tianwen-4 Mission</a></p>
+<ul>
+<li><strong><u>What it is:</u></strong> China&#8217;s ambitious planetary exploration mission targeting Jupiter and its moon Callisto.</li>
+<li><strong><u>Space Agency:</u></strong> China National Space Administration (CNSA).</li>
+<li><strong><u>Proposed Launch:</u></strong> Around 2030, aboard a Long March 5 rocket.</li>
+<li><strong><u>Mission Architecture:</u></strong> Comprises an orbiter and a lander, designed to orbit Jupiter and conduct orbital and surface exploration of Callisto.</li>
+<li><strong><u>Proposed Timeline:</u></strong> Arrival at Jupiter by 2035 and attempted landing on Callisto in 2038.</li>
+<li><strong><u>Trajectory:</u></strong> Expected to employ Venus–Earth–Earth gravity-assist manoeuvres to reduce fuel consumption.</li>
+<li><strong><u>Scientific Objectives:</u></strong> Study Callisto’s surface composition, geological evolution, magnetic environment and the formation of the Jovian system.</li>
+</ul>
+<p><strong><u>About Callisto</u></strong></p>
+<ul>
+<li><strong><u>Discovery and Size:</u></strong> Discovered by Galileo Galilei in 1610, it is Jupiter’s second-largest moon and the Solar System’s third-largest satellite after Ganymede and Titan.</li>
+<li><strong><u>Location and Orbit:</u></strong> Outermost Galilean moon, with relatively low radiation exposure; not part of the 4:2:1 Laplace orbital resonance.</li>
+<li><strong><u>Composition and Surface:</u></strong> Composed of rock and water ice, with an ancient, heavily cratered surface featuring the Valhalla multi-ring impact basin.</li>
+<li><strong><u>Atmosphere:</u></strong> Possesses a thin exosphere containing carbon dioxide and molecular oxygen.</li>
+<li><strong><u>Subsurface Ocean:</u></strong> Scientific evidence suggests the possible presence of a salty liquid-water ocean beneath its icy crust.</li>
+</ul>
+<p><a href='https://www.insightsonindia.com/2024/12/14/jupiter-moon/' target='_blank' rel='noopener'>Important Missions to Jupiter and Its Moons</a></p>
+<ul>
+<li><strong><u>NASA Missions:</u></strong> Pioneer 10 and 11, Voyager 1 and 2 (flyby exploration); Galileo (Jupiter and its moons); Juno (atmosphere, magnetic field and interior); Europa Clipper (Europa’s habitability).</li>
+<li><strong><u>Other Missions:</u></strong> JUICE (ESA) – exploration of Ganymede, Europa and Callisto; Tianwen-4 (CNSA) – proposed exploration of Jupiter and Callisto.</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/28/upsc-current-affairs-28-december-2026/#ffp-ca9' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='map-ca9' class='topic' data-k='2026-12-28|map-ca9' data-day='2026-12-28' data-group='Mapping' data-title='chad'><div class='tg'>Mapping</div><h3>Chad</h3><div class='tmeta'>Geography — Places in the News · <a href='https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece' target='_blank' rel='noopener'>TH</a></div><div class='tbody'><p><strong><u>Context:</u></strong> Renewed attacks by Boko Haram in Chad have highlighted growing security concerns in the <strong>Lake Chad Basin</strong> and the wider Sahel region.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Chad.png' alt='Chad' loading='lazy'><figcaption>Chad</figcaption></figure>
+<p><strong><u>About</u></strong> <a href='https://www.britannica.com/place/Chad' target='_blank' rel='noopener'><strong>Chad</strong></a></p>
+<ul>
+<li><strong><u>Location and Area:</u></strong> A landlocked country in north-central Africa, extending across the <strong>Sahara and Sahel regions;</strong> <strong>Africa’s fifth-largest country (</strong>284 million sq. km).</li>
+<li><strong><u>Capital:</u></strong> N&#8217;Djamena, situated near the confluence of the Chari and Logone rivers.</li>
+<li><strong><u>Bordering Countries:</u></strong> Libya (north), Sudan (east), Central African Republic (south), Cameroon and Nigeria (southwest), and Niger (west).</li>
+<li><strong><u>Currency and Official Languages:</u></strong> Central African CFA Franc; Arabic and French.</li>
+</ul>
+<p><strong><u>Major geographical features</u></strong></p>
+<ul>
+<li><strong><u>Mountains and Plateaus:</u></strong> Tibesti Mountains, Emi Koussi (3,445 m; Sahara’s highest peak) and Ennedi Plateau.</li>
+<li><strong><u>Rivers and Lakes:</u></strong> Chari and Logone rivers; Lake Chad, Lake Fitri and Lakes of Ounianga.</li>
+<li><strong><u>Climate and Vegetation:</u></strong> Saharan desert (north), semi-arid Sahelian grasslands (centre) and Sudanian savanna (south).</li>
+<li><a href='https://www.insightsonindia.com/tag/lake-chad/' target='_blank' rel='noopener'>Lake Chad:</a> A shallow, endorheic freshwater lake bordering Chad, Nigeria, Niger and Cameroon; fed by the Chari–Logone and Komadougou Yobe rivers; threatened by droughts and excessive water withdrawal.</li>
+<li><a href='https://cblt.org/' target='_blank' rel='noopener'>Lake Chad Basin Commission (LCBC):</a> Established in 1964 under the Fort-Lamy Convention; headquartered in N&#8217;Djamena. Members include Chad, Cameroon, Niger, Nigeria, Central African Republic and Libya; promotes sustainable water management, ecosystem conservation and regional security.</li>
+</ul>
+<p><strong><u>Strategic and economic significance</u></strong></p>
+<ul>
+<li><strong><u>Regional Security:</u></strong> Plays a crucial role in counterterrorism across the Sahel and Lake Chad Basin.</li>
+<li><strong><u>Energy Resources:</u></strong> Petroleum is a major export commodity, supported by the Chad–Cameroon oil pipeline.</li>
+<li><strong><u>Agriculture:</u></strong> Cotton, sorghum, millet, sesame and livestock are major economic resources.</li>
+<li><strong><u>Geostrategic Location:</u></strong> Connects North, West and Central Africa.</li>
+<li><strong><u>India’s Interests:</u></strong> Energy cooperation, development assistance and trade under the TEAM-9 initiative.</li>
+<li><a href='https://www.insightsonindia.com/2026/10/21/3-new-addition-to-the-unesco-world-heritage-tentative-list/' target='_blank' rel='noopener'>UNESCO World Heritage Sites</a><strong><u>:</u></strong> Lakes of Ounianga (lakes in the hyper-arid Sahara) and Ennedi Massif (sandstone formations, rock art and desert ecosystems).</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/28/upsc-current-affairs-28-december-2026/#map-ca9' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article>
+</div></div>
+<script>(function(){
+  var view=document.getElementById('ins-view');
+  if(!view||!window.JSON) return;
+  var cards=Array.prototype.slice.call(view.querySelectorAll('.topic'));
+  var q=document.getElementById('ins-q'), grp=document.getElementById('ins-group'), dayEl=document.getElementById('ins-day'), sortEl=document.getElementById('ins-sort'), hideEl=document.getElementById('ins-hide'), status=document.getElementById('ins-status');
+  var read={}; try{read=JSON.parse(localStorage.getItem('insights-read')||'{}')||{};}catch(e){read={};}
+  function save(){try{localStorage.setItem('insights-read',JSON.stringify(read));}catch(e){}}
+  var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function dayName(d){var p=String(d||'').split('-'); if(p.length!==3) return d||''; return parseInt(p[2],10)+' '+MON[parseInt(p[1],10)-1]+' '+p[0];}
+  function paint(c){
+    var on=!!read[c._k];
+    c.classList.toggle('read',on);
+    var btn=c.querySelector('.mark-read'); if(btn) btn.textContent=on?'Read ✓':'Mark read';
+  }
+  function toggleRead(c){ if(read[c._k]) delete read[c._k]; else read[c._k]=1; save(); paint(c); render(); }
+  cards.forEach(function(c,i){
+    c._day=c.getAttribute('data-day')||''; c._grp=c.getAttribute('data-group')||''; c._title=c.getAttribute('data-title')||''; c._k=c.getAttribute('data-k')||''; c._order=i;
+    c._hay=(c.textContent||'').toLowerCase();
+    var btn=c.querySelector('.mark-read');
+    if(btn) btn.addEventListener('click',function(){ toggleRead(c); });
+    c.addEventListener('click',function(e){ var a=e.target&&e.target.closest?e.target.closest('a'):null; if(a&&!read[c._k]){ read[c._k]=1; save(); paint(c); render(); } });
+    paint(c);
+  });
+  if(grp){
+    var groups=[], seenG={};
+    cards.forEach(function(c){ if(c._grp&&!seenG[c._grp]){seenG[c._grp]=1; groups.push(c._grp);} });
+    var og=document.createElement('option'); og.value=''; og.textContent='All sections ('+cards.length+')'; grp.appendChild(og);
+    groups.forEach(function(g){var o=document.createElement('option'); o.value=g; o.textContent=g; grp.appendChild(o);});
+  }
+  if(dayEl){
+    var ds=[], seenD={};
+    cards.forEach(function(c){ if(c._day&&!seenD[c._day]){seenD[c._day]=1; ds.push(c._day);} });
+    ds.sort().reverse();
+    var od=document.createElement('option'); od.value=''; od.textContent='All days ('+cards.length+')'; dayEl.appendChild(od);
+    ds.forEach(function(d){ var n=cards.filter(function(c){return c._day===d;}).length; var o=document.createElement('option'); o.value=d; o.textContent=dayName(d)+' ('+n+')'; dayEl.appendChild(o); });
+  }
+  function sortCards(){
+    if(!sortEl) return;
+    var list=cards.slice();
+    if(sortEl.value==='az') list.sort(function(a,b){return a._title.localeCompare(b._title);});
+    else if(sortEl.value==='old') list.sort(function(a,b){return a._day.localeCompare(b._day)||(a._order-b._order);});
+    else list.sort(function(a,b){return b._day.localeCompare(a._day)||(a._order-b._order);});
+    list.forEach(function(c){ view.appendChild(c); });
+  }
+  var hideRead=false;
+  function render(){
+    var terms=(q&&q.value||'').trim().toLowerCase().split(/\s+/).filter(Boolean);
+    var g=grp?grp.value:'', d=dayEl?dayEl.value:'', shown=0, nRead=0;
+    cards.forEach(function(c){
+      if(read[c._k]) nRead++;
+      var ok=true;
+      if(g&&c._grp!==g) ok=false;
+      if(d&&c._day!==d) ok=false;
+      if(hideRead&&read[c._k]) ok=false;
+      for(var k=0;ok&&k<terms.length;k++){ if(c._hay.indexOf(terms[k])===-1) ok=false; }
+      c.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    if(status) status.textContent='Showing '+shown+' of '+cards.length+' topics'+(nRead?' · '+nRead+' read':'');
+  }
+  if(q) q.addEventListener('input',render);
+  if(q) q.addEventListener('keydown',function(e){if(e.key==='Escape'){q.value='';render();}});
+  if(grp) grp.addEventListener('change',render);
+  if(dayEl) dayEl.addEventListener('change',render);
+  if(sortEl) sortEl.addEventListener('change',function(){sortCards();render();});
+  if(hideEl) hideEl.addEventListener('click',function(){hideRead=!hideRead; hideEl.classList.toggle('on',hideRead); hideEl.setAttribute('aria-pressed',hideRead?'true':'false'); render();});
+  sortCards(); render();
+})();</script>
+</main>
+<aside class='side'><div class='cal'><div class='cal-head'><button type='button' class='cal-prev' aria-label='Previous month'>‹</button><span class='cal-title'>Insights calendar</span><button type='button' class='cal-next' aria-label='Next month'>›</button></div><div class='cal-wd'><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div><div class='cal-grid'></div><div class='cal-note'>Number = items on that day. Click a highlighted day to open it.</div><script class='cal-data' type='application/json'>{"days": [["2026-12-28", 7], ["2026-12-26", 7], ["2026-12-25", 6], ["2026-12-24", 7], ["2026-12-23", 7], ["2026-12-22", 7], ["2026-12-21", 7], ["2026-12-19", 7], ["2026-12-18", 7], ["2026-12-17", 7], ["2026-12-16", 7], ["2026-12-15", 7], ["2026-12-14", 7], ["2026-12-12", 7], ["2026-12-11", 6]], "hrefs": {"2026-12-28": "insights/2026-12-28.html", "2026-12-26": "insights/2026-12-26.html", "2026-12-25": "insights/2026-12-25.html", "2026-12-24": "insights/2026-12-24.html", "2026-12-23": "insights/2026-12-23.html", "2026-12-22": "insights/2026-12-22.html", "2026-12-21": "insights/2026-12-21.html", "2026-12-19": "insights/2026-12-19.html", "2026-12-18": "insights/2026-12-18.html", "2026-12-17": "insights/2026-12-17.html", "2026-12-16": "insights/2026-12-16.html", "2026-12-15": "insights/2026-12-15.html", "2026-12-14": "insights/2026-12-14.html", "2026-12-12": "insights/2026-12-12.html", "2026-12-11": "insights/2026-12-11.html"}, "today": "2026-12-28"}</script><div class='side-links'><a href='insights/index.html'>All Insights days →</a></div></div><script>(function(){
+  var MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var roots=document.querySelectorAll('.cal');
+  if(!roots.length||!window.JSON) return;
+  Array.prototype.forEach.call(roots,function(root){
+    var dataEl=root.querySelector('script.cal-data');
+    if(!dataEl) return;
+    var cfg={}; try{cfg=JSON.parse(dataEl.textContent||'{}');}catch(e){return;}
+    var grid=root.querySelector('.cal-grid'), titleEl=root.querySelector('.cal-title');
+    if(!grid) return;
+    var byDay={}; (cfg.days||[]).forEach(function(row){byDay[row[0]]=row[1];});
+    var hrefs=cfg.hrefs||{}, today=cfg.today||'';
+    var start=today||Object.keys(byDay).sort().pop()||'';
+    var cur=start?parseInt(start.slice(0,4),10):new Date().getFullYear();
+    var mon=start?parseInt(start.slice(5,7),10)-1:new Date().getMonth();
+    function pad(n){return n<10?'0'+n:''+n;}
+    function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+    function draw(){
+      if(titleEl) titleEl.textContent=MON[mon]+' '+cur;
+      var first=new Date(cur,mon,1), lead=(first.getDay()+6)%7, dim=new Date(cur,mon+1,0).getDate();
+      var h='';
+      for(var i=0;i<lead;i++) h+='<span class="cal-day cal-blank"></span>';
+      for(var d=1;d<=dim;d++){
+        var ds=cur+'-'+pad(mon+1)+'-'+pad(d), n=byDay[ds]||0;
+        var cls='cal-day'+(ds===today?' cal-today':'');
+        if(n){h+='<a class="'+cls+' cal-has" href="'+esc(hrefs[ds]||'#')+'" title="'+n+' items on '+ds+'"><span>'+d+'</span><i>'+n+'</i></a>';}
+        else{h+='<span class="'+cls+'">'+d+'</span>';}
+      }
+      grid.innerHTML=h;
+    }
+    var prev=root.querySelector('.cal-prev'), next=root.querySelector('.cal-next');
+    if(prev) prev.addEventListener('click',function(){mon--; if(mon<0){mon=11;cur--;} draw();});
+    if(next) next.addEventListener('click',function(){mon++; if(mon>11){mon=0;cur++;} draw();});
+    draw();
+  });
+})();</script></aside>
+</div>
+<footer>InsightsIAS Prelims notes are copied from the daily current affairs post on insightsonindia.com for personal reading. <a href='index.html'>Today</a> · <a href='pib.html'>PIB</a> · <a href='insights/index.html'>All Insights days</a> · <a href='quiz.html'>Quiz</a> · <a href='archive/index.html'>Archive</a></footer>
+</div></body></html>

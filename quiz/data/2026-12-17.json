@@ -1,0 +1,168 @@
+{
+"date": "2026-12-17",
+"url": "https://www.insightsonindia.com/2026/12/17/upsc-current-affairs-quiz-17-december-2026-daily-prelims-quiz/",
+"quiz_id": "524",
+"title": "UPSC Current Affairs Quiz : 17 December 2026",
+"time_limit": 960,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>Consider the following statements:</p>",
+"parts": [
+"<p>Statement-I: Post-quantum cryptography can be implemented in existing digital communication networks through appropriate technological upgrades.</p>",
+"<p>Statement-II: Post-quantum cryptography relies on computationally difficult mathematical problems rather than specialised quantum communication hardware.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I</p>",
+"b": "<p>Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I</p>",
+"c": "<p>Statement-I is correct but Statement-II is incorrect</p>",
+"d": "<p>Statement-I is incorrect but Statement-II is correct</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Both statements are correct:</strong> Post-quantum cryptography (PQC) consists of cryptographic algorithms designed to withstand attacks using conventional computers as well as sufficiently powerful quantum computers.</li>\n<li>Unlike quantum key distribution (QKD), which uses quantum phenomena for exchanging cryptographic keys, PQC algorithms execute on ordinary computing hardware. They do not require quantum communication channels.</li>\n<li>Consequently, banks can introduce PQC into existing digital infrastructure through appropriate changes to software, cryptographic libraries, protocols and supporting systems. <strong>Statement-II therefore explains Statement-I.</strong></li>\n<li>PQC commonly relies on mathematical problems involving lattices or hash functions. These approaches differ from traditional public key methods relying on integer factorisation and discrete logarithms.</li>\n<li>The United States National Institute of Standards and Technology (NIST) approved three initial PQC standards in August 2024, covering key establishment and digital signatures.</li>\n<li>Migration is important because encrypted information intercepted today could become readable in the future. Nevertheless, PQC adoption requires compatibility testing and careful phased implementation.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following pairs regarding the committees of the Constituent Assembly of India:</p>\n<table>\n<thead>\n<tr>\n<th>Constituent Assembly Committee</th>\n<th>Chairperson</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Provincial Constitution Committee</td>\n<td>Sardar Vallabhbhai Patel</td>\n</tr>\n<tr>\n<td>2. Advisory Committee on Fundamental Rights, Minorities and Tribal and Excluded Areas</td>\n<td>Sardar Vallabhbhai Patel</td>\n</tr>\n<tr>\n<td>3. States Committee</td>\n<td>Sardar Vallabhbhai Patel</td>\n</tr>\n<tr>\n<td>4. Union Powers Committee</td>\n<td>B. R. Ambedkar</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>How many of the pairs given above are correctly matched?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>Only three</p>",
+"d": "<p>All four</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Pair 1 is correctly matched:</strong> Sardar Vallabhbhai Patel chaired the Provincial Constitution Committee, which examined institutional arrangements for the provinces within the proposed constitutional framework.</li>\n<li><strong>Pair 2 is correctly matched:</strong> Patel also headed the Advisory Committee on Fundamental Rights, Minorities and Tribal and Excluded Areas. It considered individual liberties, minority safeguards and arrangements for vulnerable communities.</li>\n<li><strong>Pair 3 is incorrectly matched:</strong> Jawaharlal Nehru chaired the States Committee responsible for negotiations involving princely states during the constitution making process.</li>\n<li>Patel subsequently played a prominent role in political integration through the States Department. His executive responsibilities must be distinguished from the chairmanship of the Constituent Assembly committee.</li>\n<li><strong>Pair 4 is incorrectly matched:</strong> Nehru chaired the Union Powers Committee, which examined the distribution of legislative authority, as well as the Union Constitution Committee.</li>\n<li>B. R. Ambedkar chaired the Drafting Committee, which translated constitutional decisions into draft provisions for detailed consideration by the Assembly.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements:</p>",
+"parts": [
+"<p>Statement I: Samarium–Cobalt magnets may be preferred over standard Neodymium–Iron–Boron magnets in aerospace actuators operating at high temperatures.</p>",
+"<p>Statement II: Samarium–Cobalt magnets generally exhibit greater resistance to thermal demagnetisation than standard Neodymium–Iron–Boron magnets.</p>",
+"<p>Statement III: Sintered Neodymium–Iron–Boron magnets generally possess a higher maximum magnetic energy product at ordinary operating temperatures.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement II and Statement III are correct and both of them explain Statement I</p>",
+"b": "<p>Both Statement II and Statement III are correct but only one of them explains Statement I</p>",
+"c": "<p>Only one of Statements II and III is correct and that explains Statement I</p>",
+"d": "<p>Neither Statement II nor Statement III is correct</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement II is correct:</strong> Samarium–Cobalt (SmCo) magnets generally maintain their magnetic properties better than standard Neodymium–Iron–Boron (NdFeB) magnets under elevated temperatures. They resist irreversible thermal demagnetisation more effectively.</li>\n<li>This explains Statement I because high temperature actuators require magnets that maintain reliable performance despite demanding operational conditions. Loss of magnetisation can impair the functioning of an actuator.</li>\n<li><strong>Statement III is correct:</strong> Sintered NdFeB magnets generally offer a higher maximum magnetic energy product at ordinary operating temperatures. This enables compact and efficient motor designs.</li>\n<li>However, Statement III does not explain Statement I. Greater magnetic energy density primarily explains the attractiveness of NdFeB magnets where compactness and efficiency are important.</li>\n<li>Both magnet families contain rare earth elements. Their suitability depends upon operating temperature, coercivity, cost, magnetic energy density and design constraints.</li>\n<li>Special NdFeB grades can also operate at elevated temperatures. Therefore, material selection depends on specific engineering requirements rather than any universal superiority.</li>\n</ul>\n<p>&nbsp;</p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>An eligible Overseas Citizen of India holds a Foreign Currency Non-Resident (Bank) deposit mobilised under the Reserve Bank of India's special foreign exchange swap facility introduced in June 2026. If the depositor dies before the completion of the stipulated lock-in period, which one of the following is correct?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>The bank may settle the death claim only after the completion of the lock-in period.</p>",
+"b": "<p>Premature settlement of the death claim requires cancellation of the corresponding foreign exchange swap.</p>",
+"c": "<p>The bank may settle the death claim prematurely without cancelling the corresponding foreign exchange swap.</p>",
+"d": "<p>The bank may settle the death claim prematurely, provided the tenure of the corresponding foreign exchange swap is reduced.</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Option (c) is correct:</strong> The Reserve Bank of India (RBI) clarified in December 2026 that banks may settle death claims concerning eligible Foreign Currency Non-Resident (Bank) deposits before their lock-in period ends.</li>\n<li>The clarification applies to deposits mobilised under the special swap facility introduced in June 2026. The facility covers fresh eligible deposits with maturities ranging from three to five years.</li>\n<li>A foreign exchange swap is a separate contractual arrangement between an authorised dealer bank and the RBI. It involves an exchange of currencies followed by an agreed reverse exchange.</li>\n<li>Settlement of the deceased depositor’s claim does not terminate the corresponding swap. The bank must maintain the swap arrangement even after settling the underlying claim.</li>\n<li>This distinction prevents unnecessary hardship for beneficiaries while preserving contractual continuity between the central bank and participating banks.</li>\n<li>FCNR(B) accounts are foreign currency term deposits. Death claim settlement remains subject to applicable documentation and procedures.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the institutional and regulatory framework of the Securities and Exchange Board of India (SEBI), consider the following statements:</p>",
+"parts": [
+"<p>SEBI acquired statutory status after initially functioning as a non-statutory body.</p>",
+"<p>SEBI's regulatory jurisdiction over public issues begins only after the securities are listed on a recognised stock exchange.</p>",
+"<p>The Securities Appellate Tribunal provides a statutory appellate mechanism against eligible orders passed by SEBI.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2 and 3 only</p>",
+"c": "<p>3 only</p>",
+"d": "<p>1 and 3 only</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong> The Securities and Exchange Board of India (SEBI) initially operated as a nonstatutory body before acquiring statutory status through the SEBI Act, 1992.</li>\n<li>Its administrative matters are handled by the Department of Economic Affairs under the Ministry of Finance. SEBI regulates securities markets rather than administering general company law.</li>\n<li><strong>Statement 2 is incorrect:</strong> SEBI's authority extends beyond regulating listed securities. It also covers public issuance, substantial acquisition of shares, takeover activities and insider trading.</li>\n<li>The regulatory framework aims to protect investors and prevent unfair practices, including dealings based on unpublished price sensitive information.</li>\n<li><strong>Statement 3 is correct:</strong> Under Section 15T of the SEBI Act, eligible orders can ordinarily be challenged before the Securities Appellate Tribunal (SAT).</li>\n<li>Under Section 15Z, further statutory appeals against tribunal decisions may reach the Supreme Court on questions of law. This specialised mechanism does not extinguish constitutional judicial review by High Courts.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Which one of the following South American countries has access to both the Pacific Ocean and the Caribbean Sea and shares a land boundary with a Central American country?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Ecuador</p>",
+"b": "<p>Venezuela</p>",
+"c": "<p>Colombia</p>",
+"d": "<p>Peru</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Colombia</strong> is located in northwestern South America and possesses coastlines facing the Pacific Ocean and the Caribbean Sea. Its northern maritime frontage provides access to the wider Atlantic Ocean.</li>\n<li>It shares a land boundary with Panama, linking South America geographically with Central America. The Darién region straddles this international boundary and contains extensive tropical forests and wetlands.</li>\n<li>The <strong>Darién Gap</strong> interrupts the otherwise extensive Pan-American Highway network, preventing uninterrupted road travel between the two continents.</li>\n<li>Colombia also shares land borders with Venezuela, Brazil, Peru and Ecuador. Its territory includes Andean mountains, Amazonian forests, Caribbean lowlands and Pacific coastal environments.</li>\n<li>Venezuela has a Caribbean and Atlantic coastline but lacks direct access to the Pacific Ocean. Ecuador and Peru face the Pacific without Caribbean coastlines.</li>\n<li>Buenaventura is an important Colombian Pacific port, whereas Cartagena and Barranquilla serve its Caribbean coast. This geographical configuration gives Colombia maritime access to two major commercial regions.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/Colombia_3.jpg' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Colombia_3.jpg' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to Sardar Vallabhbhai Patel and commemorations associated with his legacy, consider the following statements:</p>",
+"parts": [
+"<p>The Statue of Unity is situated within the Tapi river basin.</p>",
+"<p>Both Rashtriya Ekta Diwas and Civil Services Day commemorate events associated with Sardar Vallabhbhai Patel.</p>",
+"<p>The first observance of Rashtriya Ekta Diwas coincided with the dedication of the Statue of Unity.</p>"
+],
+"prompt": "<p>Which of the statements given above is/are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2 and 3 only</p>",
+"c": "<p>1 only</p>",
+"d": "<p>2 only</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect:</strong> The Statue of Unity is located at Sadhu Bet near Ekta Nagar in Gujarat, downstream from the Sardar Sarovar Dam on the Narmada River.</li>\n<li>The Narmada and Tapi are separate west flowing rivers of peninsular India. Both ultimately discharge into the Arabian Sea, but the monument belongs to the Narmada basin.</li>\n<li><strong>Statement 2 is correct:</strong> Rashtriya Ekta Diwas commemorates Sardar Vallabhbhai Patel's birth anniversary on 31 October and celebrates national unity and territorial integration.</li>\n<li><strong>Civil Services Day</strong> is observed on 21 April, commemorating Patel's historic address to civil service probationers in 1947, highlighting their responsibilities in independent India.</li>\n<li><strong>Statement 3 is incorrect:</strong> Rashtriya Ekta Diwas has been observed since 2014, whereas the monument was dedicated in 2018. Thus, these events did not originate in the same year.</li>\n<li>Patel helped integrate princely states into the Indian Union. His legacy includes both territorial consolidation and institutional administrative continuity.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements regarding Foreign Currency Non-Resident (Bank) deposit scheme:</p>",
+"parts": [
+"<p>Statement-I: Depreciation of the Indian rupee against the deposit currency does not reduce the foreign currency value of the principal held in an FCNR(B) account.</p>",
+"<p>Statement-II: FCNR(B) deposits constitute repayment obligations of authorised banks in the agreed foreign currency rather than Indian rupees.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I</p>",
+"b": "<p>Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I</p>",
+"c": "<p>Statement-I is correct but Statement-II is incorrect</p>",
+"d": "<p>Statement-I is incorrect but Statement-II is correct</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Both statements are correct:</strong> The Foreign Currency Non-Resident (Bank) deposit scheme permits eligible non-residents to maintain term deposits in specified freely convertible foreign currencies at authorised Indian banks.</li>\n<li>Unlike Non-Resident External (NRE) and Non-Resident Ordinary (NRO) accounts, FCNR(B) accounts are denominated in foreign currency rather than Indian rupees.</li>\n<li>When an FCNR(B) deposit is denominated in dollars, depreciation of the rupee against the dollar does not reduce the contractual dollar value of its principal.</li>\n<li>The bank owes repayment in the agreed foreign currency. Consequently, <strong>Statement-II directly explains Statement-I</strong>, since the denomination of the deposit protects its value against rupee depreciation.</li>\n<li>Banks may match their foreign currency liabilities with foreign currency assets or use hedging instruments to manage potential currency mismatches.</li>\n<li>The protection is limited to fluctuations between the rupee and the deposit currency. It does not eliminate inflation, premature withdrawal conditions or losses arising when converting proceeds into another foreign currency.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the regulatory jurisdiction of the Securities and Exchange Board of India (SEBI), consider the following statements:</p>",
+"parts": [
+"<p>SEBI regulates securities market intermediaries, including mutual funds, depositories and stockbrokers.</p>",
+"<p>Regulation of exchange-traded commodity derivatives falls within the jurisdiction of SEBI.</p>",
+"<p>Prescribing safeguards for dormant demat accounts falls within the regulatory jurisdiction of SEBI.</p>",
+"<p>SEBI administers India's official foreign exchange reserves to the extent that they are invested in foreign securities.</p>"
+],
+"prompt": "<p>How many of the statements given above are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>Only three</p>",
+"d": "<p>All four</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong> SEBI regulates securities market intermediaries and infrastructure, including stockbrokers, mutual funds and depositories, with the objective of promoting markets and protecting investor interests.</li>\n<li><strong>Statement 2 is correct:</strong> SEBI exercises regulatory oversight over commodity derivatives traded on recognised exchanges. This jurisdiction expanded following the merger of the Forward Markets Commission with SEBI.</li>\n<li><strong>Statement 3 is correct:</strong> Rules concerning the identification and safeguarding of dormant dematerialised securities accounts fall within the securities regulator's mandate.</li>\n<li>In December 2026, SEBI issued a consultation document proposing additional protections for dormant demat accounts and greater consistency between demat and trading account dormancy criteria.</li>\n<li>These proposals should not be confused with final mandatory requirements. Consultation provides stakeholders an opportunity to comment before regulatory changes are adopted.</li>\n<li><strong>Statement 4 is incorrect:</strong> Management of foreign exchange reserves belongs to the Reserve Bank of India. Regulation of securities markets does not confer this central banking responsibility.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following preventive measures against infections caused by <em>Naegleria fowleri</em>:</p>",
+"parts": [
+"<p>Minimising the entry of warm freshwater into the nasal passages during recreational swimming.</p>",
+"<p>Using sterile, distilled or previously boiled and cooled water for nasal irrigation.</p>",
+"<p>Selecting clear freshwater bodies without visible algal growth as a reliable means of avoiding exposure to the organism.</p>"
+],
+"prompt": "<p>How many of the above measures are scientifically appropriate?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Measure 1 is appropriate:</strong> <em>Naegleria fowleri</em> is a free living amoeba found in warm freshwater environments. Infection generally occurs when contaminated water enters the nose and the organism reaches the brain.</li>\n<li>Limiting nasal water entry during swimming or diving can reduce exposure. Avoidance of potentially contaminated warm freshwater provides an additional preventive measure.</li>\n<li><strong>Measure 2 is appropriate:</strong> Water suitable for ordinary consumption is not necessarily safe for nasal irrigation. Amoebae may also occur in inadequately treated water supplies.</li>\n<li>Using distilled, sterile, or previously boiled and cooled water for nasal cleansing reduces the risk of introducing harmful organisms into nasal passages.</li>\n<li><strong>Measure 3 is inappropriate:</strong> Water appearing clear does not reliably establish that it is free of microscopic amoebae. Visual inspection cannot substitute for suitable preventive precautions.</li>\n<li>Primary amoebic meningoencephalitis is rare but extremely serious. Severe headache, fever, vomiting or neurological changes following relevant freshwater exposure warrant urgent professional medical assessment.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}

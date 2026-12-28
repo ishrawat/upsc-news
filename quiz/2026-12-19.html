@@ -1,0 +1,488 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>InsightsIAS Daily Quiz — 19 Dec 2026</title>
+<style>
+:root{--ink:#1a1a1a;--muted:#6b6b6b;--line:#e6e2da;--paper:#fcfbf8;--accent:#a4261f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Georgia,'Times New Roman',serif}
+.wrap{max-width:992px;margin:0 auto;padding:28px 20px 60px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 224px;gap:28px;align-items:start}
+.main{min-width:0;max-width:700px}
+.side{position:sticky;top:12px;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.side-links{font-size:12px;line-height:1.9;margin-top:10px}
+.side-links a{color:var(--accent);text-decoration:none;display:block}
+.side-links a:hover{text-decoration:underline}
+.cal{border:1px solid var(--line);border-radius:10px;padding:10px 10px 8px;background:#fff}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.cal-title{font-weight:700;font-size:13px}
+.cal button{font:600 14px/1 inherit;color:var(--muted);background:#fff;border:1px solid #d8d3c8;border-radius:6px;width:26px;height:26px;cursor:pointer;padding:0}
+.cal button:hover{border-color:var(--accent);color:var(--accent)}
+.cal-wd,.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
+.cal-wd span{font-size:10px;color:var(--muted);text-transform:uppercase;padding:2px 0}
+.cal-day{position:relative;display:flex;align-items:center;justify-content:center;height:27px;border-radius:6px;color:#a6a299;font-size:12px;text-decoration:none}
+.cal-has{background:#fbeae8;color:var(--accent);font-weight:700}
+.cal-has:hover{background:var(--accent);color:#fff}
+.cal-has i{position:absolute;top:1px;right:2px;font-style:normal;font-size:8px;font-weight:600;line-height:1;opacity:.85}
+.cal-today{outline:1px solid var(--accent)}
+.cal-note{font-size:11px;line-height:1.4;color:var(--muted);margin-top:6px}
+.tlist{list-style:none;padding:0;margin:10px 0 0;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.tlist li{border-bottom:1px solid var(--line);padding:9px 0}
+.tlist a{color:var(--ink);text-decoration:none;font-size:16px;line-height:1.35}
+.tlist a:hover{color:var(--accent)}
+.tlist .tg{display:inline-block;font:600 10px/1 inherit;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+.insights,.quizbox{font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.topic{border-bottom:1px solid var(--line);padding:18px 0}
+.topic .tg{font:600 10px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:5px}
+.topic h3{margin:0 0 4px;font-family:Georgia,'Times New Roman',serif;font-size:21px;line-height:1.3}
+.topic.read h3{color:#9a968e}
+.topic .tmeta{font:12px/1.5 inherit;color:var(--muted)}
+.topic .tmeta a{color:var(--accent);text-decoration:none}
+.topic .tbody{font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.6;color:#2b2925;margin-top:8px}
+.topic .tbody p{margin:8px 0}
+.topic .tbody ul,.topic .tbody ol{margin:8px 0;padding-left:22px}
+.topic .tbody li{margin:4px 0}
+.topic .tbody img{max-width:100%;height:auto;border-radius:6px}
+.topic .tbody figure{margin:10px 0}
+.topic .tbody figcaption{font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin-top:3px}
+.topic .tbody table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0;display:block;overflow-x:auto}
+.topic .tbody th,.topic .tbody td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.topic .tbody a{color:var(--accent)}
+.row-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:10px;font:12px/1.4 inherit}
+.row-actions a{color:var(--accent);text-decoration:none}
+.row-actions button{font:600 12px/1 inherit;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:7px;padding:7px 9px;cursor:pointer}
+.row-actions button:hover{border-color:var(--accent);color:var(--accent)}
+.topic.read .row-actions button{background:#f3f1ec}
+.q{border-bottom:1px solid var(--line);padding:16px 0}
+.qnum{font:600 10px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.qtext{font-family:Georgia,serif;font-size:17px;line-height:1.5}
+.qtext p,.qpart p,.qprompt p{margin:4px 0}
+.qpart{font-family:Georgia,serif;font-size:16px;line-height:1.5;color:#3d3a35;padding-left:12px;border-left:2px solid var(--line);margin:6px 0}
+.qprompt{font-family:Georgia,serif;font-size:16px;line-height:1.5;margin:6px 0 2px}
+.opts{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.opt{display:flex;gap:9px;align-items:flex-start;border:1px solid #e2ded6;border-radius:8px;padding:9px 10px;cursor:pointer;font-size:15px;line-height:1.45;background:#fff}
+.opt:hover{border-color:#c9c3b8}
+.opt input{margin:3px 0 0;flex:0 0 auto}
+.opt .ltr{font-weight:700;color:var(--muted);flex:0 0 auto}
+.opt .otxt p{margin:0}
+.opt.picked{border-color:#8b877f}
+.opt.correct{border-color:#2e7d32;background:#eef7ee}
+.opt.correct .ltr{color:#2e7d32}
+.opt.wrong{border-color:#b3261e;background:#fbeeee}
+.opt.wrong .ltr{color:#b3261e}
+.qa{display:flex;align-items:center;gap:12px;margin-top:9px}
+.qa button{font:600 12px/1 inherit;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:7px;padding:7px 9px;cursor:pointer}
+.qa button:hover{border-color:var(--accent);color:var(--accent)}
+.qres{font-size:12px;color:var(--muted)}
+.q .expl{margin-top:10px;padding:10px 12px;background:#f6f3ed;border-radius:8px;font-size:15px;line-height:1.55;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.q .expl .ansline{font-weight:700;color:var(--accent);margin-bottom:4px}
+.q .expl ul{margin:6px 0;padding-left:20px}
+.q .expl p{margin:6px 0}
+.q .expl img{max-width:100%;height:auto}
+.qres-box{border:1px solid var(--line);border-radius:10px;padding:14px;margin:16px 0;background:#fff}
+.qres-big{font:700 30px/1.1 inherit;color:var(--accent)}
+.qres-big small{font-size:14px;color:var(--muted);font-weight:400}
+.qres-sub{font-size:13px;color:#444;margin-top:4px}
+.qres-msg{font-size:14px;margin-top:6px}
+.qres-box button{margin-top:10px;font:600 13px/1 inherit;color:#fff;background:var(--accent);border:0;border-radius:8px;padding:9px 12px;cursor:pointer}
+.quizbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.quizbar .timer{font:700 18px/1 inherit;font-variant-numeric:tabular-nums;color:var(--ink);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:7px 10px}
+.quizbar .timer.low{color:var(--accent);border-color:var(--accent)}
+.quizbar button[type=submit],.quizbar .submit{font:600 13px/1 inherit;color:#fff;background:var(--accent);border:0;border-radius:8px;padding:10px 14px;cursor:pointer}
+.quizbar .submit:disabled{opacity:.55;cursor:default}
+.qhist{list-style:none;padding:0;margin:8px 0 0}
+.qhist li{border-bottom:1px solid var(--line)}
+.qhist a{display:flex;justify-content:space-between;gap:10px;padding:10px 0;color:var(--ink);text-decoration:none;font-size:14px}
+.qhist a:hover{color:var(--accent)}
+.qhist span{color:var(--muted)}
+header{border-bottom:2px solid var(--ink);padding-bottom:14px}
+.kicker{font:600 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+h1{font-size:30px;line-height:1.15;margin:0 0 8px;font-weight:700}
+.date{font:14px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted)}
+nav{font:13px/1 -apple-system,'Segoe UI',Arial,sans-serif;margin:12px 0 0}
+nav a{color:var(--muted);text-decoration:none;margin-right:16px}
+nav a:hover{color:var(--ink)}
+.notice{font:14px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);padding:14px 0 0}
+h2{font:700 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:34px 0 4px;padding-bottom:8px;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+h2.must{color:var(--accent);border-bottom-color:var(--accent)}
+h2 span{font-weight:400}
+h3.sub{font:700 11px/1.3 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#444;margin:22px 0 0}
+.note{font:13px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin:8px 0 0}
+article{padding:16px 0;border-bottom:1px solid var(--line)}
+.tag{font:600 11px/1 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+article a.title{color:var(--ink);text-decoration:none;font-size:19px;line-height:1.3;font-weight:700}
+article a.title:hover{color:var(--accent)}
+article p{margin:6px 0 0;color:#3d3a35;font-size:16px;line-height:1.55}
+.meta{font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin-top:8px}
+.meta .src{font-weight:600;color:#444;text-transform:uppercase;letter-spacing:.04em}
+.meta a{color:var(--accent);text-decoration:none;margin-left:10px}
+.cover{font:12px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;margin-top:5px;color:#555}
+.cover .also{font-weight:600}
+.cover .prep{color:var(--accent);margin-left:6px}
+footer{margin-top:44px;font:13px/1.6 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+ul.archive{list-style:none;padding:0;margin:24px 0 0;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+ul.archive li{border-bottom:1px solid var(--line)}
+ul.archive a{display:flex;justify-content:space-between;padding:13px 0;color:var(--ink);text-decoration:none;font-size:16px}
+ul.archive a:hover{color:var(--accent)}
+ul.archive span{color:var(--muted);font-size:13px}
+.pib-note{font:13px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin:8px 0 2px}
+.pib-note a{color:var(--accent);text-decoration:none;margin-left:4px}
+.pib,.news{font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);padding:10px 0 8px;border-bottom:1px solid var(--line);margin-top:14px}
+.bar .row{display:flex;gap:8px;flex-wrap:wrap}
+.bar input[type=search]{flex:1 1 200px;min-width:0;font:15px/1.4 inherit;color:var(--ink);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:8px 10px;outline:none;-webkit-appearance:none}
+.bar input[type=search]:focus{border-color:var(--accent);box-shadow:0 0 0 2px rgba(164,38,31,.12)}
+.bar select{font:14px/1.4 inherit;color:var(--ink);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:8px;max-width:100%}
+.bar button{font:600 13px/1 -apple-system,'Segoe UI',Arial,sans-serif;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:9px 11px;cursor:pointer}
+.bar button:hover{border-color:var(--accent);color:var(--accent)}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.bar-status{font:13px/1.4 inherit;color:var(--muted);margin-top:7px}
+.pib details{border-bottom:1px solid var(--line)}
+.pib details>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;font:700 11px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:13px 0 10px;user-select:none}
+.pib details>summary::-webkit-details-marker{display:none}
+.pib details>summary:hover{color:var(--accent)}
+.pib details>summary .chev{display:inline-block;width:13px;transition:transform .15s;color:var(--accent)}
+.pib details[open]>summary .chev{transform:rotate(90deg)}
+.pib details>summary .cnt{font-weight:600;letter-spacing:0;color:var(--muted);font-size:12px}
+.pib ul{list-style:none;margin:0;padding:0 0 6px}
+.pib li{border-top:1px solid var(--line)}
+.pib li a{display:block;padding:9px 0;color:var(--ink);text-decoration:none;font-size:16px;line-height:1.4}
+.pib li a:hover{color:var(--accent)}
+.pib li.read a{color:#9a968e}
+.pib li.read a:hover{color:var(--accent)}
+.pib .min{display:block;font:600 10px/1.3 inherit;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.empty{font:14px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);padding:18px 0}
+mark{background:#fde9a8;color:inherit;padding:0 1px;border-radius:2px}
+@media(max-width:880px){.layout{display:flex;flex-direction:column;align-items:stretch;gap:10px}.side{order:-1;position:static;width:auto}.main{max-width:none;width:auto;align-self:stretch}}
+@media(max-width:520px){h1{font-size:25px}article a.title{font-size:18px}body{font-size:16px}}
+
+[hidden]{display:none!important}
+.sync{position:relative;font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;margin-top:8px;color:var(--muted);font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.sync>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:#fff;color:#555;user-select:none;max-width:100%}
+.sync>summary::-webkit-details-marker{display:none}
+.sync>summary:hover{border-color:var(--accent);color:var(--ink)}
+.sync .dot{width:7px;height:7px;border-radius:50%;background:#2e7d32;flex:0 0 auto}
+.sync .dot.warn{background:#c77700}
+.sync-panel{position:absolute;left:0;top:calc(100% + 6px);z-index:40;width:min(720px,88vw);background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);padding:12px 14px;color:var(--ink);font-size:12px;line-height:1.45}
+.sync-line{margin-bottom:7px}
+.sync-wrap{overflow-x:auto}
+.sync-panel table{width:100%;border-collapse:collapse;font-size:11.5px}
+.sync-panel th,.sync-panel td{text-align:left;border-top:1px solid var(--line);padding:5px 6px;vertical-align:top}
+.sync-panel th{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;border-top:0;white-space:nowrap}
+.sync-panel td.st-ok{color:#2e7d32;font-weight:600}
+.sync-panel td.st-warn{color:#b26a00;font-weight:600}
+.sync-panel td.st-fail{color:#b3261e;font-weight:600}
+.sync-panel td.st-off{color:#9a968e}
+.sync-panel .err{color:#8a2a22;min-width:140px}
+.sync-note{margin-top:8px;color:var(--muted);font-size:11px}
+.reader{font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.reader .bar{margin-top:8px}
+.seg{display:inline-flex;border:1px solid #d8d3c8;border-radius:8px;overflow:hidden;background:#fff}
+.seg button{font:600 13px/1 inherit;border:0;background:transparent;color:#555;padding:9px 12px;border-radius:0;cursor:pointer}
+.seg button+button{border-left:1px solid #d8d3c8}
+.seg button:hover{color:var(--accent)}
+.seg button.on{background:var(--accent);color:#fff}
+.bar select#day-nav{max-width:200px}
+.rev-btn{white-space:nowrap}
+.rev-panel{border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px 14px;margin:12px 0;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.rev-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font:13px/1.4 inherit}
+.rev-head .rev-acts{display:inline-flex;gap:6px;flex-wrap:wrap}
+.rev-head button,.rev-item button{font:600 12px/1 inherit;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:7px;padding:7px 9px;cursor:pointer}
+.rev-head button:hover,.rev-item button:hover{border-color:var(--accent);color:var(--accent)}
+.rev-item{border-top:1px solid var(--line);padding:10px 0;font-size:14px;margin-top:6px}
+.rev-item .rt{font-weight:700;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.4}
+.rev-item .rt:hover{color:var(--accent)}
+.rev-item .rmeta{font-size:11px;color:var(--muted);margin:3px 0;text-transform:capitalize}
+.rev-item p{margin:4px 0;font-size:13px;color:#3d3a35}
+.rev-item ul{margin:4px 0 4px 18px;padding:0;font-size:13px}
+.rev-item .rlinks{font-size:12px;margin:4px 0}
+.rev-item .rlinks a{color:var(--accent);text-decoration:none;margin-right:10px}
+.rev-item button{margin-top:5px}
+.story{padding:18px 0;border-bottom:1px solid var(--line)}
+.story.read h3 a{color:#9a968e}
+.story h3{margin:0 0 6px;font-family:Georgia,'Times New Roman',serif;font-size:21px;line-height:1.3}
+.story h3 a{color:var(--ink);text-decoration:none}
+.story h3 a:hover{color:var(--accent)}
+.story .sum{margin:4px 0 0;font-size:16px;line-height:1.55;color:#3d3a35;font-family:Georgia,'Times New Roman',serif}
+.take{border-left:3px solid var(--accent);background:#faf6f0;border-radius:0 8px 8px 0;padding:9px 12px;margin:10px 0;font-size:14px;line-height:1.5;color:#3a352e}
+.take .th{font:700 10px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
+.take p{margin:0 0 4px}
+.take ul{margin:4px 0 0;padding-left:18px}
+.take li{margin:2px 0}
+.imp{display:inline-block;font:700 9px/1 inherit;letter-spacing:.08em;text-transform:uppercase;padding:3px 6px;border-radius:999px;border:1px solid #d8d3c8;color:#666;background:#fff;margin-left:6px;vertical-align:1px}
+.imp.major{background:#a4261f;border-color:#a4261f;color:#fff}
+.imp.standard{color:var(--accent);border-color:#e3b7b3}
+.story .srcs{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.6}
+.story .srcs .lbl{font-weight:600;color:#555}
+.story .srcs a{color:var(--accent);text-decoration:none;margin-right:8px}
+.story .srcs a:hover{text-decoration:underline}
+.story details.reps{font-size:12px;color:var(--muted);margin-top:4px}
+.story details.reps summary{cursor:pointer;color:#555}
+.story details.reps summary:hover{color:var(--accent)}
+.story details.reps ul{margin:6px 0 0;padding-left:18px;line-height:1.53}
+.story details.reps li{margin:3px 0}
+.story details.reps a{color:var(--ink);text-decoration:none}
+.story details.reps a:hover{color:var(--accent)}
+.story.promoted{border-bottom-color:#e3d6c2}
+.notice-box{border:1px solid #e6c98a;background:#fdf7e8;border-radius:9px;padding:11px 12px;font-size:13px;line-height:1.5;margin:14px 0;color:#5a4a24}
+.notice-box button{font:600 12px/1 inherit;color:#fff;background:var(--accent);border:0;border-radius:7px;padding:8px 10px;cursor:pointer;margin-left:4px}
+#smart-list h3.sub{margin:18px 0 0}
+.tray{margin:26px 0 0;border:1px solid var(--line);border-radius:10px;background:#fff}
+.tray>summary{cursor:pointer;list-style:none;padding:11px 13px;font:700 12px/1.4 inherit;letter-spacing:.03em;color:#555;display:flex;justify-content:space-between;gap:8px;align-items:center;user-select:none}
+.tray>summary::-webkit-details-marker{display:none}
+.tray>summary .cnt{font-weight:400;color:var(--muted);letter-spacing:0;font-size:11px}
+.tray>summary:hover{color:var(--accent)}
+#tray-list{padding:0 13px 4px}
+.wire{list-style:none;margin:8px 0 0;padding:0}
+.wire li.wi{border-bottom:1px solid var(--line);padding:12px 0}
+.wire li.wi:last-child{border-bottom:0}
+.wi-top{font:600 10px/1.3 inherit;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;margin-bottom:3px}
+.wi-top .wtag{color:var(--accent)}
+.wi.read .wt{color:#9a968e}
+.wt{display:block;color:var(--ink);text-decoration:none;font:700 16px/1.38 -apple-system,'Segoe UI',Arial,sans-serif}
+.wt:hover{color:var(--accent)}
+.wx{margin:4px 0 0;color:#3d3a35;font-size:14px;line-height:1.5}
+.wi .row-actions{margin-top:6px;gap:8px}
+.row-actions button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+#full-view .wire{margin-top:14px}
+.more-row{padding:12px 0;text-align:center}
+.more-row button{font:600 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--accent);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:8px 12px;cursor:pointer}
+.more-row button:hover{border-color:var(--accent)}
+</style></head><body><div class='wrap'>
+<header><div class='kicker'>UPSC Daily · Quiz</div>
+<h1>InsightsIAS Daily Quiz</h1><div class='date'>Saturday, 19 December 2026 · 10 questions</div>
+<details class='sync'><summary><span class='dot'></span>Synced 28 Dec 2026, 6:55 PM IST · 14/14 sources OK · AI off</summary><div class='sync-panel'><div class='sync-line'><b>Last sync:</b> 28 Dec 2026, 6:55 PM IST · <b>Raw items in today's wire:</b> 1711</div><div class='sync-line'><b>AI curation:</b> off — no API key found. Add LLM_API_KEY to turn on Smart Exam View (see README).</div><div class='sync-line'><b>PIB freshness:</b> 65 releases stored for today (28 Dec 2026).</div><div class='sync-wrap'><table><thead><tr><th>Source</th><th>Status</th><th>Fetched</th><th>New</th><th>Last OK (IST)</th><th>Note</th></tr></thead><tbody><tr><td><b>PIB</b></td><td class='st-ok'>OK</td><td>65</td><td>4</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>today: 65 releases · 65 releases (5 without publish time)</td></tr><tr><td><b>The Hindu</b></td><td class='st-ok'>OK</td><td>235</td><td>7</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>4/4 feeds OK</td></tr><tr><td><b>Indian Express</b></td><td class='st-ok'>OK</td><td>1200</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>6/6 feeds OK</td></tr><tr><td><b>PRS Legislative Research</b></td><td class='st-ok'>OK</td><td>20</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>20 articles</td></tr><tr><td><b>Down To Earth</b></td><td class='st-ok'>OK</td><td>4</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Mongabay India</b></td><td class='st-ok'>OK</td><td>20</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Business Standard</b></td><td class='st-ok'>OK</td><td>35</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Mint</b></td><td class='st-ok'>OK</td><td>35</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>RBI</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>MEA</b></td><td class='st-ok'>OK</td><td>30</td><td>1</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>30 releases</td></tr><tr><td><b>ISRO</b></td><td class='st-ok'>OK</td><td>25</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>25 press releases</td></tr><tr><td><b>InsightsIAS</b></td><td class='st-ok'>OK</td><td>5</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>ForumIAS</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Civilsdaily</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr></tbody></table></div><div class='sync-note'>Fetched = items returned by this run. New = items added to the wire today. No fetched item is deleted: older items stay in the archive and in Full Wire for their day.</div></div></details>
+<nav><a href='../index.html'>Today</a><a href='../pib.html'>PIB</a><a href='../insights.html'>Insights</a><a href='../quiz.html'>Quiz</a><a href='../archive/index.html'>Archive</a></nav>
+</header>
+<div class='layout'><main class='main'>
+<p class='pib-note'><b>Today's quiz is not out yet.</b> This is the latest quiz, from 19 Dec 2026. Pick an option, then submit to see your score and full solutions. <a href='https://www.insightsonindia.com/2026/12/19/upsc-current-affairs-quiz-19-december-2026-daily-prelims-quiz/' target='_blank' rel='noopener'>Open on InsightsIAS →</a></p>
+<div class='quizbox' id='quiz' data-day='2026-12-19' data-tl='960'>
+<div class='quizbar'>
+<span class='timer' id='quiz-timer'>16:00</span>
+<button type='button' class='submit' id='quiz-submit'>Submit answers</button>
+<span class='qres' id='quiz-status'></span>
+</div>
+<div id='quiz-result' hidden></div>
+<p class='pib-note' id='quiz-best'></p>
+<div id='quiz-view'>
+<div class='q' data-i='0' data-ans='c' data-pos='2' data-neg='0.66'><div class='qnum'>Question 1</div><div class='qtext'><p>A farmer grows rice in a field that is periodically drained and irrigated. During the aerated phases, which one of the following effects of neem coating on urea helps reduce nitrogen loss through nitrate leaching?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q0' value='a'><span class='ltr'>A</span><span class='otxt'><p>It slows the conversion of nitrate into gaseous nitrogen by denitrifying bacteria.</p></span></label><label class='opt' data-k='b'><input type='radio' name='q0' value='b'><span class='ltr'>B</span><span class='otxt'><p>It increases the retention of nitrate on negatively charged clay surfaces.</p></span></label><label class='opt' data-k='c'><input type='radio' name='q0' value='c'><span class='ltr'>C</span><span class='otxt'><p>It slows the microbial oxidation of ammonium, delaying nitrate formation.</p></span></label><label class='opt' data-k='d'><input type='radio' name='q0' value='d'><span class='ltr'>D</span><span class='otxt'><p>It promotes the conversion of nitrate into organic nitrogen in microbial cells.</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: C</div><ul>
+<li>Urea undergoes <strong>hydrolysis in moist soil</strong>. The resulting ammonium carries a positive charge and can be held on negatively charged surfaces of clay and organic matter. Plant roots can absorb ammonium directly. They can also absorb nitrate while it remains within their reach.</li>
+<li>When oxygen becomes available during drainage, nitrifying microorganisms oxidise ammonium to nitrite and subsequently to nitrate. Nitrate carries a negative charge and generally moves more readily with water percolating through the soil.</li>
+<li><strong>Neem compounds inhibit nitrification.</strong> Slowing this process keeps more nitrogen in the ammonium form for longer, giving roots an opportunity to absorb it before subsequent irrigation carries nitrate below the root zone.</li>
+<li>Denitrification occurs mainly under oxygen deficiency and converts nitrate into gases. Suppressing it would leave more nitrate available for leaching. Microbial incorporation of nitrogen into organic matter is called immobilisation. Neither immobilisation nor stronger nitrate adsorption explains the principal effect of neem coating.</li>
+</ul></div></div><div class='q' data-i='1' data-ans='b' data-pos='2' data-neg='0.66'><div class='qnum'>Question 2</div><div class='qtext'><p>With reference to the Public Accounts Committee of Parliament, consider the following statements:</p></div><div class='qpart'><p>Statement I: A Lok Sabha member elected to the Committee ceases to be a member of the Committee on appointment as a Minister.</p></div><div class='qpart'><p>Statement II: Lok Sabha elects its representatives to the Committee annually by proportional representation through the single transferable vote.</p></div><div class='qprompt'><p>Which one of the following is correct in respect of the above statements?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q1' value='a'><span class='ltr'>A</span><span class='otxt'><p>Both Statement I and Statement II are correct and Statement II explains Statement I</p></span></label><label class='opt' data-k='b'><input type='radio' name='q1' value='b'><span class='ltr'>B</span><span class='otxt'><p>Both Statement I and Statement II are correct but Statement II does not explain Statement I</p></span></label><label class='opt' data-k='c'><input type='radio' name='q1' value='c'><span class='ltr'>C</span><span class='otxt'><p>Statement I is correct but Statement II is incorrect</p></span></label><label class='opt' data-k='d'><input type='radio' name='q1' value='d'><span class='ltr'>D</span><span class='otxt'><p>Statement I is incorrect but Statement II is correct</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: B</div><ul>
+<li><strong>Statement I is correct.</strong> Rule 309 of the Rules of Procedure and Conduct of Business in Lok Sabha bars a Minister from election to the Public Accounts Committee. If an elected member subsequently joins the Union Council of Ministers, committee membership ends on the date of appointment.</li>
+<li>The Committee examines how the executive has used money authorised by Parliament. Excluding Ministers prevents members of the executive from participating as committee members in parliamentary scrutiny of expenditure for which the executive is accountable.</li>
+<li><strong>Statement II is correct.</strong> Lok Sabha elects its representatives annually from among its members. Proportional representation through the single transferable vote allows different political groups to secure representation broadly in proportion to their strength in the House.</li>
+<li>The electoral method determines how seats are distributed. A separate eligibility provision determines whether an elected member may continue after joining the ministry. Consequently, <strong>Statement II does not explain Statement I.</strong></li>
+</ul></div></div><div class='q' data-i='2' data-ans='a' data-pos='2' data-neg='0.66'><div class='qnum'>Question 3</div><div class='qtext'><p>Match List I with List II and select the correct answer using the code given below.</p>
+<table>
+<thead>
+<tr>
+<th>List I – Initiative</th>
+<th>List II – Feature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A. PM-PRANAM</td>
+<td>1. Participatory certification of organic farming clusters</td>
+</tr>
+<tr>
+<td>B. Soil Health Card Scheme</td>
+<td>2. Incentives for States linked to savings in fertiliser subsidy</td>
+</tr>
+<tr>
+<td>C. Paramparagat Krishi Vikas Yojana</td>
+<td>3. Nutrient recommendations based on analysis of a farmer’s soil</td>
+</tr>
+<tr>
+<td>D. National Mission on Natural Farming</td>
+<td>4. Bio-input Resource Centres for natural farming preparations</td>
+</tr>
+</tbody>
+</table></div><div class='qprompt'><p>Code:</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q2' value='a'><span class='ltr'>A</span><span class='otxt'><p>A–2, B–3, C–1, D–4</p></span></label><label class='opt' data-k='b'><input type='radio' name='q2' value='b'><span class='ltr'>B</span><span class='otxt'><p>A–3, B–2, C–1, D–4</p></span></label><label class='opt' data-k='c'><input type='radio' name='q2' value='c'><span class='ltr'>C</span><span class='otxt'><p>A–2, B–3, C–4, D–1</p></span></label><label class='opt' data-k='d'><input type='radio' name='q2' value='d'><span class='ltr'>D</span><span class='otxt'><p>A–3, B–2, C–4, D–1</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: A</div><ul>
+<li><strong>PM-PRANAM</strong> rewards States and Union Territories for reducing consumption of specified chemical fertilisers relative to a prescribed baseline. A share of the resulting fertiliser subsidy savings is returned as a grant to the participating State or Union Territory.</li>
+<li>The <strong>Soil Health Card Scheme</strong> provides farmers with information about the nutrient status of their soil. Testing helps identify deficiencies and guides decisions about the quantities of fertilisers and soil amendments required for particular crops.</li>
+<li><strong>Paramparagat Krishi Vikas Yojana</strong> promotes organic farming through groups of farmers. Under the Participatory Guarantee System, farmers assess one another’s practices against organic production standards and maintain records to support certification.</li>
+<li>The <strong>National Mission on Natural Farming</strong> encourages farmers to prepare biological inputs using locally available materials. Bio-input Resource Centres make these preparations available to farmers who may lack the resources or facilities to produce them on their own farms. These centres also support local input production.</li>
+</ul>
+<p>&nbsp;</p></div></div><div class='q' data-i='3' data-ans='d' data-pos='2' data-neg='0.66'><div class='qnum'>Question 4</div><div class='qtext'><p>With reference to fertiliser subsidies in India, consider the following statements:</p></div><div class='qpart'><p>The nitrogen content of di-ammonium phosphate is taken into account under the Nutrient Based Subsidy scheme.</p></div><div class='qpart'><p>Agricultural urea is covered under the Nutrient Based Subsidy scheme on the basis of its nitrogen content.</p></div><div class='qpart'><p>A statutory maximum retail price applies to agricultural urea.</p></div><div class='qprompt'><p>Which of the statements given above are correct?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q3' value='a'><span class='ltr'>A</span><span class='otxt'><p>1 and 2 only</p></span></label><label class='opt' data-k='b'><input type='radio' name='q3' value='b'><span class='ltr'>B</span><span class='otxt'><p>2 and 3 only</p></span></label><label class='opt' data-k='c'><input type='radio' name='q3' value='c'><span class='ltr'>C</span><span class='otxt'><p>1, 2 and 3</p></span></label><label class='opt' data-k='d'><input type='radio' name='q3' value='d'><span class='ltr'>D</span><span class='otxt'><p>1 and 3 only</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: D</div><ul>
+<li><strong>Statement 1 is correct.</strong> Under the Nutrient Based Subsidy scheme, the Government notifies subsidy rates per kilogram of nitrogen, phosphate, potash and sulphur for eligible phosphatic and potassic fertilisers. The subsidy for a particular grade depends on its specified nutrient composition and the applicable notified rates.</li>
+<li><strong>Di-ammonium phosphate</strong> supplies both nitrogen and phosphate. Both components contribute to the subsidy calculation. Consequently, nitrogen can attract support under this scheme even though the principal nitrogenous fertiliser, urea, falls outside its coverage.</li>
+<li><strong>Statement 2 is incorrect.</strong> Agricultural urea is excluded from the Nutrient Based Subsidy scheme despite its high nitrogen content. It is subsidised separately under the <strong>Urea Subsidy Scheme</strong>, which operates through a government-controlled pricing mechanism.</li>
+<li><strong>Statement 3 is correct.</strong> Farmers purchase agricultural urea at a statutorily controlled maximum retail price. The Government reimburses manufacturers or importers for the difference between the recognised delivered cost and the applicable market realisation.</li>
+</ul></div></div><div class='q' data-i='4' data-ans='b' data-pos='2' data-neg='0.66'><div class='qnum'>Question 5</div><div class='qtext'><p>With reference to parliamentary scrutiny of Union expenditure, consider the following statements:</p></div><div class='qpart'><p>The Comptroller and Auditor General of India submits Union audit reports to the President, who causes them to be laid before both Houses of Parliament.</p></div><div class='qpart'><p>The Public Accounts Committee examines the circumstances leading to expenditure in excess of a voted grant and makes recommendations.</p></div><div class='qpart'><p>A favourable recommendation by the Public Accounts Committee enables the excess to be regularised through a supplementary grant for the following financial year.</p></div><div class='qprompt'><p>How many of the above statements are correct?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q4' value='a'><span class='ltr'>A</span><span class='otxt'><p>Only one</p></span></label><label class='opt' data-k='b'><input type='radio' name='q4' value='b'><span class='ltr'>B</span><span class='otxt'><p>Only two</p></span></label><label class='opt' data-k='c'><input type='radio' name='q4' value='c'><span class='ltr'>C</span><span class='otxt'><p>All three</p></span></label><label class='opt' data-k='d'><input type='radio' name='q4' value='d'><span class='ltr'>D</span><span class='otxt'><p>None</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: B</div><ul>
+<li><strong>Statement 1 is correct.</strong> Article 151 requires the Comptroller and Auditor General of India to submit reports relating to Union accounts to the President. The President arranges for these reports to be laid before each House of Parliament.</li>
+<li><strong>Statement 2 is correct.</strong> Appropriation Accounts compare actual expenditure with amounts authorised by Parliament. Where expenditure exceeds a grant, the Public Accounts Committee examines the circumstances, considers the ministry’s explanation and reports its recommendations to the House.</li>
+<li><strong>Statement 3 is incorrect.</strong> A supplementary grant addresses an inadequacy in the provision for a service during the current financial year. Increasing the following year’s provision cannot retrospectively authorise expenditure incurred against an earlier grant.</li>
+<li><strong>Article 115 provides for an excess grant</strong> when money has already been spent beyond the amount granted for a service. The demand goes before Lok Sabha for a vote, followed by the appropriation procedure under Article 114 of the Constitution.</li>
+</ul></div></div><div class='q' data-i='5' data-ans='a' data-pos='2' data-neg='0.66'><div class='qnum'>Question 6</div><div class='qtext'><p>With reference to green ammonia, consider the following statements:</p></div><div class='qpart'><p>It can be produced using hydrogen obtained by splitting water with renewable electricity.</p></div><div class='qpart'><p>Carbon dioxide is an essential raw material for its production.</p></div><div class='qpart'><p>It can be used in the manufacture of nitrogenous fertilisers.</p></div><div class='qprompt'><p>Which of the statements given above are correct?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q5' value='a'><span class='ltr'>A</span><span class='otxt'><p>1 and 3 only</p></span></label><label class='opt' data-k='b'><input type='radio' name='q5' value='b'><span class='ltr'>B</span><span class='otxt'><p>2 and 3 only</p></span></label><label class='opt' data-k='c'><input type='radio' name='q5' value='c'><span class='ltr'>C</span><span class='otxt'><p>1 and 2 only</p></span></label><label class='opt' data-k='d'><input type='radio' name='q5' value='d'><span class='ltr'>D</span><span class='otxt'><p>3 only</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: A</div><ul>
+<li><strong>Statement 1 is correct.</strong> Green ammonia is produced by combining green hydrogen with nitrogen obtained from the atmosphere. Green hydrogen can be generated through electrolysis of water using electricity derived from renewable energy sources such as solar and wind.</li>
+<li><strong>Statement 2 is incorrect.</strong> Ammonia consists of nitrogen and hydrogen. Carbon dioxide is not an essential raw material for ammonia synthesis. However, carbon dioxide is used in combination with ammonia for manufacturing urea, an important nitrogenous fertiliser.</li>
+<li><strong>Statement 3 is correct.</strong> Green ammonia can serve as a raw material for manufacturing nitrogenous fertilisers such as urea and ammonium nitrate. Its adoption can help reduce the carbon footprint associated with conventional fertiliser manufacturing.</li>
+<li>Green ammonia is also being explored as an alternative marine fuel and a carrier for transporting hydrogen. Its production can contribute to industrial decarbonisation, reduce dependence on fossil fuels and support the transition towards cleaner energy systems globally.</li>
+</ul></div></div><div class='q' data-i='6' data-ans='c' data-pos='2' data-neg='0.66'><div class='qnum'>Question 7</div><div class='qtext'><p>A Union Ministry submits an interim reply to a recommendation of the Public Accounts Committee. Which one of the following best describes the procedure available to the Committee?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q6' value='a'><span class='ltr'>A</span><span class='otxt'><p>It may treat the interim reply as a fresh audit objection and require its inclusion in the next Union audit report.</p></span></label><label class='opt' data-k='b'><input type='radio' name='q6' value='b'><span class='ltr'>B</span><span class='otxt'><p>It may refer the recommendation to the Estimates Committee for a final decision on compliance.</p></span></label><label class='opt' data-k='c'><input type='radio' name='q6' value='c'><span class='ltr'>C</span><span class='otxt'><p>It may record the interim reply in its Action Taken Report and seek a final reply from the Ministry.</p></span></label><label class='opt' data-k='d'><input type='radio' name='q6' value='d'><span class='ltr'>D</span><span class='otxt'><p>It may require the Ministry to obtain a vote of Lok Sabha on the reply before submitting further information</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: C</div><ul>
+<li>After the <strong>Public Accounts Committee</strong> presents a report, the ministries concerned submit replies describing the action taken on its recommendations. The Committee examines these replies to determine whether the government has addressed the issues raised in its original report.</li>
+<li>An <strong>Action Taken Report</strong> distinguishes recommendations accepted by the government from those the Committee decides to pursue further. It can also identify recommendations for which the government has supplied interim replies or has yet to furnish final replies.</li>
+<li>An interim reply may indicate that an inquiry is underway or that a decision remains pending. The Committee can seek a final response and examine whether the measures eventually adopted address the original concern.</li>
+<li>The Committee conducts this review through its own reporting procedure. It need not transfer the matter to the Estimates Committee, secure a vote on the ministry’s reply or require the auditor to reproduce the observation in a subsequent report.</li>
+</ul></div></div><div class='q' data-i='7' data-ans='d' data-pos='2' data-neg='0.66'><div class='qnum'>Question 8</div><div class='qtext'><p>Manila, the capital of the Philippines, is situated on which one of the following islands?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q7' value='a'><span class='ltr'>A</span><span class='otxt'><p>Mindanao</p></span></label><label class='opt' data-k='b'><input type='radio' name='q7' value='b'><span class='ltr'>B</span><span class='otxt'><p>Palawan</p></span></label><label class='opt' data-k='c'><input type='radio' name='q7' value='c'><span class='ltr'>C</span><span class='otxt'><p>Cebu</p></span></label><label class='opt' data-k='d'><input type='radio' name='q7' value='d'><span class='ltr'>D</span><span class='otxt'><p>Luzon</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: D</div><ul>
+<li><strong>Option (d) is correct.</strong> Manila, the capital of the Philippines, is located on the western coast of Luzon Island, along Manila Bay, which opens into the South China Sea. Luzon is the largest and most populous island of the Philippines.</li>
+<li>The Philippine archipelago is broadly divided into three major geographical groups, namely <strong>Luzon in the north, Visayas in the centre and Mindanao in the south.</strong></li>
+<li><strong>Mindanao</strong> is the second-largest island of the Philippines and lies in the southern part of the archipelago, facing the Celebes Sea towards the south.</li>
+<li><strong>Palawan</strong> is an elongated island situated between the South China Sea and the Sulu Sea. It extends southwestwards towards the island of Borneo.</li>
+<li><strong>Cebu</strong> forms part of the Central Visayas region and is an important commercial centre.</li>
+<li>Luzon is separated from Taiwan by the <strong>Luzon Strait</strong>, which connects the South China Sea with the Philippine Sea.</li>
+</ul>
+<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/Luzon.png' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Luzon.png' alt='' loading='lazy'></a></p></div></div><div class='q' data-i='8' data-ans='c' data-pos='2' data-neg='0.66'><div class='qnum'>Question 9</div><div class='qtext'><p>A commercial vessel travelling from the South China Sea towards the open waters of the Indian Ocean follows a route through the Strait of Malacca. Which one of the following correctly represents the geographical sequence of major water bodies encountered along this route?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q8' value='a'><span class='ltr'>A</span><span class='otxt'><p>South China Sea – Andaman Sea – Strait of Malacca – Indian Ocean</p></span></label><label class='opt' data-k='b'><input type='radio' name='q8' value='b'><span class='ltr'>B</span><span class='otxt'><p>South China Sea – Strait of Malacca – Gulf of Thailand – Indian Ocean</p></span></label><label class='opt' data-k='c'><input type='radio' name='q8' value='c'><span class='ltr'>C</span><span class='otxt'><p>South China Sea – Singapore Strait – Strait of Malacca – Andaman Sea – Indian Ocean</p></span></label><label class='opt' data-k='d'><input type='radio' name='q8' value='d'><span class='ltr'>D</span><span class='otxt'><p>South China Sea – Singapore Strait – Andaman Sea – Strait of Malacca – Indian Ocean</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: C</div><ul>
+<li><strong>South China Sea:</strong>This marginal sea of the western Pacific Ocean connects major East Asian and Southeast Asian maritime economies with international shipping networks.</li>
+<li><strong>Singapore Strait:</strong>Situated between Singapore and adjoining Indonesian islands, this maritime passage connects the southern approaches of the South China Sea with the Strait of Malacca.</li>
+<li><strong>Strait of Malacca:</strong>Located between the Malay Peninsula and Sumatra, it constitutes a major maritime corridor linking the Pacific and Indian Ocean regions through adjoining seas.</li>
+<li><strong>Andaman Sea:</strong>Situated east of the Andaman and Nicobar Islands, this marginal sea connects the northwestern approaches of the Strait of Malacca with the wider Indian Ocean.</li>
+<li><strong>Strategic significance:</strong>This maritime corridor facilitates international merchandise trade and energy transportation between Asian economies and other regions. Its geographical configuration creates navigational constraints, making maritime security, uninterrupted commercial movement and alternative shipping routes important considerations for regional economic stability and international supply chains.</li>
+</ul>
+<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/South-China-Sea_1.png' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/South-China-Sea_1.png' alt='' loading='lazy'></a></p></div></div><div class='q' data-i='9' data-ans='b' data-pos='2' data-neg='0.66'><div class='qnum'>Question 10</div><div class='qtext'><p>Consider the following statements:</p></div><div class='qpart'><p>Statement-I: Peninsular Malaysia and East Malaysia possess distinct geographical patterns of terrestrial connectivity with neighbouring countries.</p></div><div class='qpart'><p>Statement-II: Peninsular Malaysia shares a land boundary with Thailand, whereas East Malaysia shares land boundaries with Indonesia and Brunei.</p></div><div class='qpart'><p>Statement-III: Peninsular Malaysia and East Malaysia are geographically separated by the South China Sea.</p></div><div class='qprompt'><p>Which one of the following is correct in respect of the above statements?</p></div><div class='opts'><label class='opt' data-k='a'><input type='radio' name='q9' value='a'><span class='ltr'>A</span><span class='otxt'><p>Both Statement-II and Statement-III are correct, but neither of them explains Statement-I.</p></span></label><label class='opt' data-k='b'><input type='radio' name='q9' value='b'><span class='ltr'>B</span><span class='otxt'><p>Both Statement-II and Statement-III are correct and both of them explain Statement-I.</p></span></label><label class='opt' data-k='c'><input type='radio' name='q9' value='c'><span class='ltr'>C</span><span class='otxt'><p>Only one of Statement-II and Statement-III is correct and that explains Statement-I.</p></span></label><label class='opt' data-k='d'><input type='radio' name='q9' value='d'><span class='ltr'>D</span><span class='otxt'><p>Neither Statement-II nor Statement-III is correct.</p></span></label></div><div class='qa'><button type='button' class='reveal'>Show answer</button><span class='qres' aria-live='polite'></span></div><div class='expl' hidden><div class='ansline'>Correct answer: B</div><ul>
+<li><strong>Statement-I is correct:</strong>Malaysia consists of two geographically separated regions, Peninsular Malaysia and East Malaysia. Their locations produce distinct patterns of terrestrial connectivity, regional interaction and access to neighbouring countries.</li>
+<li><strong>Statement-II is correct:</strong>Peninsular Malaysia occupies the southern portion of the Malay Peninsula and shares a land boundary with Thailand. East Malaysia occupies northern Borneo, sharing terrestrial boundaries with Indonesia and Brunei.</li>
+<li><strong>Statement-III is correct:</strong>The South China Sea separates these two Malaysian regions, preventing continuous terrestrial connectivity between them and necessitating maritime or aerial transportation for direct movement.</li>
+<li><strong>Relationship between statements:</strong>Statement-II identifies their different terrestrial neighbours, while Statement-III explains the geographical separation underlying these distinct connectivity patterns. Both statements therefore explain Statement-I.</li>
+<li>Malaysia's geographical configuration connects mainland and maritime Southeast Asia. Its strategic location facilitates international shipping, regional economic integration and participation in important maritime trade networks linking the Indian and Pacific Oceans.</li>
+</ul>
+<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/malasia.png' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/malasia.png' alt='' loading='lazy'></a></p></div></div>
+</div></div>
+<script>(function(){
+  var root=document.getElementById('quiz');
+  var view=document.getElementById('quiz-view');
+  if(!root||!view||!window.JSON) return;
+  var qs=Array.prototype.slice.call(view.querySelectorAll('.q'));
+  var tl=parseInt(root.getAttribute('data-tl')||'0',10);
+  var day=root.getAttribute('data-day')||'';
+  var submitBtn=document.getElementById('quiz-submit'), timerEl=document.getElementById('quiz-timer'), statusEl=document.getElementById('quiz-status'), resEl=document.getElementById('quiz-result'), bestEl=document.getElementById('quiz-best');
+  var sel={}, done=false, timer=null, started=false, startTs=0;
+  var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function dayName(d){var p=String(d||'').split('-'); if(p.length!==3) return d||''; return parseInt(p[2],10)+' '+MON[parseInt(p[1],10)-1]+' '+p[0];}
+  function fmt(n){var m=Math.floor(n/60), s=n%60; return m+':'+(s<10?'0':'')+s;}
+  function qpos(q){var v=parseFloat(q.getAttribute('data-pos')); return isNaN(v)?1:v;}
+  function qneg(q){var v=parseFloat(q.getAttribute('data-neg')); return isNaN(v)?0:v;}
+  function answered(){var n=0; qs.forEach(function(q,i){ if(sel[i]) n++; }); return n;}
+  function updateStatus(){
+    if(!statusEl) return;
+    statusEl.textContent=answered()+' of '+qs.length+' answered'+(done?'':(tl?' · timer starts when you pick an option':' · select an option for each question'));
+  }
+  function startTimer(){
+    if(started||done||!tl) return;
+    started=true; startTs=Date.now();
+    timer=setInterval(function(){
+      var left=Math.max(0, tl-Math.floor((Date.now()-startTs)/1000));
+      if(timerEl){ timerEl.textContent=fmt(left); timerEl.classList.toggle('low',left<=60); }
+      if(left<=0){ clearInterval(timer); doSubmit(true); }
+    },500);
+  }
+  function markQuestion(q){
+    var i=parseInt(q.getAttribute('data-i'),10), ans=q.getAttribute('data-ans'), pick=sel[i]||'';
+    q.classList.add('revealed');
+    Array.prototype.forEach.call(q.querySelectorAll('.opt'),function(l){
+      var k=l.getAttribute('data-k');
+      l.classList.remove('correct','wrong','picked');
+      if(k===ans) l.classList.add('correct');
+      if(pick&&k===pick) l.classList.add('picked');
+      if(pick&&k===pick&&pick!==ans) l.classList.add('wrong');
+      var inp=l.querySelector('input'); if(inp) inp.disabled=true;
+    });
+    var ex=q.querySelector('.expl'); if(ex) ex.hidden=false;
+    var b=q.querySelector('.reveal'); if(b){ b.textContent='Answer shown'; b.disabled=true; }
+  }
+  function up(el,cls){ while(el&&el!==view){ if(el.classList&&el.classList.contains(cls)) return el; el=el.parentNode; } return null; }
+  view.addEventListener('change',function(e){
+    var t=e.target; if(!t||t.type!=='radio'||done) return;
+    var q=up(t,'q'); if(!q) return;
+    sel[parseInt(q.getAttribute('data-i'),10)]=t.value;
+    startTimer(); updateStatus();
+  });
+  view.addEventListener('click',function(e){
+    var b=e.target&&e.target.closest?e.target.closest('.reveal'):null;
+    if(!b||done) return;
+    var q=up(b,'q'); if(q) markQuestion(q);
+  });
+  function saveHistory(r){
+    try{ var h=JSON.parse(localStorage.getItem('quiz-history')||'{}')||{}; h[day]=r; localStorage.setItem('quiz-history',JSON.stringify(h)); }catch(e){}
+    showBest();
+  }
+  function showBest(){
+    if(!bestEl) return;
+    try{ var h=JSON.parse(localStorage.getItem('quiz-history')||'{}')||{}; var r=h[day];
+      bestEl.textContent=r?('Your last attempt: '+r.score+' / '+r.max+' ('+r.pct+'%) — '+r.correct+' correct, '+r.wrong+' wrong, '+r.skipped+' skipped'):'Not attempted yet on this device.';
+    }catch(e){}
+  }
+  function doSubmit(auto){
+    if(done) return;
+    var un=qs.length-answered();
+    if(!auto&&un>0&&!confirm('You have '+un+' unanswered question'+(un>1?'s':'')+'. Submit anyway?')) return;
+    done=true; if(timer) clearInterval(timer);
+    var correct=0, wrong=0, skipped=0, score=0, max=0;
+    qs.forEach(function(q){
+      var ans=q.getAttribute('data-ans'), i=parseInt(q.getAttribute('data-i'),10), pick=sel[i], p=qpos(q), n=qneg(q);
+      max+=p;
+      if(!pick) skipped++; else if(pick===ans){ correct++; score+=p; } else { wrong++; score-=n; }
+      markQuestion(q);
+      var res=q.querySelector('.qres'); if(res) res.textContent=pick?(pick===ans?'Correct':'Incorrect — answer is '+ans.toUpperCase()):'Skipped';
+    });
+    if(score<0) score=0; score=Math.round(score*100)/100; max=Math.round(max*100)/100;
+    var pct=max?Math.round(score/max*100):0;
+    var msg=pct>=70?'Great job! Review the explanations once.':(pct>=40?'Good effort. Read the explanations for the wrong ones.':'Keep practicing. Read the explanations and try again later.');
+    if(resEl){
+      resEl.hidden=false;
+      resEl.innerHTML='<div class="qres-box"><div class="qres-big">'+score+' <small>/ '+max+'</small></div><div class="qres-sub">'+correct+' correct · '+wrong+' wrong · '+skipped+' skipped · '+pct+'%</div><div class="qres-msg">'+(auto?'Time is up. ':'')+msg+'</div><button type="button" id="quiz-again">Try again</button></div>';
+      var again=document.getElementById('quiz-again');
+      if(again) again.addEventListener('click',function(){ location.reload(); });
+      if(resEl.scrollIntoView) resEl.scrollIntoView({behavior:'smooth',block:'nearest'});
+    }
+    saveHistory({score:score,max:max,correct:correct,wrong:wrong,skipped:skipped,pct:pct,at:Date.now()});
+    if(submitBtn) submitBtn.disabled=true;
+    updateStatus();
+  }
+  if(submitBtn) submitBtn.addEventListener('click',function(){ doSubmit(false); });
+  if(timerEl) timerEl.textContent=tl?fmt(tl):'No time limit';
+  updateStatus(); showBest();
+})();</script>
+</main>
+<aside class='side'><div class='cal'><div class='cal-head'><button type='button' class='cal-prev' aria-label='Previous month'>‹</button><span class='cal-title'>Quiz calendar</span><button type='button' class='cal-next' aria-label='Next month'>›</button></div><div class='cal-wd'><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div><div class='cal-grid'></div><div class='cal-note'>Number = items on that day. Click a highlighted day to open it.</div><script class='cal-data' type='application/json'>{"days": [["2026-12-25", 10], ["2026-12-24", 10], ["2026-12-23", 10], ["2026-12-22", 10], ["2026-12-21", 10], ["2026-12-19", 10], ["2026-12-18", 10], ["2026-12-17", 10], ["2026-12-16", 10], ["2026-12-15", 10], ["2026-12-14", 10], ["2026-12-12", 10], ["2026-12-10", 10]], "hrefs": {"2026-12-25": "2026-12-25.html", "2026-12-24": "2026-12-24.html", "2026-12-23": "2026-12-23.html", "2026-12-22": "2026-12-22.html", "2026-12-21": "2026-12-21.html", "2026-12-19": "2026-12-19.html", "2026-12-18": "2026-12-18.html", "2026-12-17": "2026-12-17.html", "2026-12-16": "2026-12-16.html", "2026-12-15": "2026-12-15.html", "2026-12-14": "2026-12-14.html", "2026-12-12": "2026-12-12.html", "2026-12-10": "2026-12-10.html"}, "today": "2026-12-28"}</script><div class='side-links'><a href='index.html'>All quizzes →</a></div></div><script>(function(){
+  var MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var roots=document.querySelectorAll('.cal');
+  if(!roots.length||!window.JSON) return;
+  Array.prototype.forEach.call(roots,function(root){
+    var dataEl=root.querySelector('script.cal-data');
+    if(!dataEl) return;
+    var cfg={}; try{cfg=JSON.parse(dataEl.textContent||'{}');}catch(e){return;}
+    var grid=root.querySelector('.cal-grid'), titleEl=root.querySelector('.cal-title');
+    if(!grid) return;
+    var byDay={}; (cfg.days||[]).forEach(function(row){byDay[row[0]]=row[1];});
+    var hrefs=cfg.hrefs||{}, today=cfg.today||'';
+    var start=today||Object.keys(byDay).sort().pop()||'';
+    var cur=start?parseInt(start.slice(0,4),10):new Date().getFullYear();
+    var mon=start?parseInt(start.slice(5,7),10)-1:new Date().getMonth();
+    function pad(n){return n<10?'0'+n:''+n;}
+    function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+    function draw(){
+      if(titleEl) titleEl.textContent=MON[mon]+' '+cur;
+      var first=new Date(cur,mon,1), lead=(first.getDay()+6)%7, dim=new Date(cur,mon+1,0).getDate();
+      var h='';
+      for(var i=0;i<lead;i++) h+='<span class="cal-day cal-blank"></span>';
+      for(var d=1;d<=dim;d++){
+        var ds=cur+'-'+pad(mon+1)+'-'+pad(d), n=byDay[ds]||0;
+        var cls='cal-day'+(ds===today?' cal-today':'');
+        if(n){h+='<a class="'+cls+' cal-has" href="'+esc(hrefs[ds]||'#')+'" title="'+n+' items on '+ds+'"><span>'+d+'</span><i>'+n+'</i></a>';}
+        else{h+='<span class="'+cls+'">'+d+'</span>';}
+      }
+      grid.innerHTML=h;
+    }
+    var prev=root.querySelector('.cal-prev'), next=root.querySelector('.cal-next');
+    if(prev) prev.addEventListener('click',function(){mon--; if(mon<0){mon=11;cur--;} draw();});
+    if(next) next.addEventListener('click',function(){mon++; if(mon>11){mon=0;cur++;} draw();});
+    draw();
+  });
+})();</script></aside>
+</div>
+<footer>Quiz questions and solutions are copied from the InsightsIAS daily prelims quiz on insightsonindia.com for personal practice. Scores are saved on this device only. <a href='../index.html'>Today</a> · <a href='../pib.html'>PIB</a> · <a href='../quiz.html'>Quiz</a> · <a href='index.html'>All quizzes</a> · <a href='../archive/index.html'>Archive</a></footer>
+</div></body></html>

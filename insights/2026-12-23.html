@@ -1,0 +1,617 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>InsightsIAS Prelims — 23 Dec 2026</title>
+<style>
+:root{--ink:#1a1a1a;--muted:#6b6b6b;--line:#e6e2da;--paper:#fcfbf8;--accent:#a4261f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Georgia,'Times New Roman',serif}
+.wrap{max-width:992px;margin:0 auto;padding:28px 20px 60px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 224px;gap:28px;align-items:start}
+.main{min-width:0;max-width:700px}
+.side{position:sticky;top:12px;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.side-links{font-size:12px;line-height:1.9;margin-top:10px}
+.side-links a{color:var(--accent);text-decoration:none;display:block}
+.side-links a:hover{text-decoration:underline}
+.cal{border:1px solid var(--line);border-radius:10px;padding:10px 10px 8px;background:#fff}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.cal-title{font-weight:700;font-size:13px}
+.cal button{font:600 14px/1 inherit;color:var(--muted);background:#fff;border:1px solid #d8d3c8;border-radius:6px;width:26px;height:26px;cursor:pointer;padding:0}
+.cal button:hover{border-color:var(--accent);color:var(--accent)}
+.cal-wd,.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
+.cal-wd span{font-size:10px;color:var(--muted);text-transform:uppercase;padding:2px 0}
+.cal-day{position:relative;display:flex;align-items:center;justify-content:center;height:27px;border-radius:6px;color:#a6a299;font-size:12px;text-decoration:none}
+.cal-has{background:#fbeae8;color:var(--accent);font-weight:700}
+.cal-has:hover{background:var(--accent);color:#fff}
+.cal-has i{position:absolute;top:1px;right:2px;font-style:normal;font-size:8px;font-weight:600;line-height:1;opacity:.85}
+.cal-today{outline:1px solid var(--accent)}
+.cal-note{font-size:11px;line-height:1.4;color:var(--muted);margin-top:6px}
+.tlist{list-style:none;padding:0;margin:10px 0 0;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.tlist li{border-bottom:1px solid var(--line);padding:9px 0}
+.tlist a{color:var(--ink);text-decoration:none;font-size:16px;line-height:1.35}
+.tlist a:hover{color:var(--accent)}
+.tlist .tg{display:inline-block;font:600 10px/1 inherit;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+.insights,.quizbox{font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.topic{border-bottom:1px solid var(--line);padding:18px 0}
+.topic .tg{font:600 10px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:5px}
+.topic h3{margin:0 0 4px;font-family:Georgia,'Times New Roman',serif;font-size:21px;line-height:1.3}
+.topic.read h3{color:#9a968e}
+.topic .tmeta{font:12px/1.5 inherit;color:var(--muted)}
+.topic .tmeta a{color:var(--accent);text-decoration:none}
+.topic .tbody{font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.6;color:#2b2925;margin-top:8px}
+.topic .tbody p{margin:8px 0}
+.topic .tbody ul,.topic .tbody ol{margin:8px 0;padding-left:22px}
+.topic .tbody li{margin:4px 0}
+.topic .tbody img{max-width:100%;height:auto;border-radius:6px}
+.topic .tbody figure{margin:10px 0}
+.topic .tbody figcaption{font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin-top:3px}
+.topic .tbody table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0;display:block;overflow-x:auto}
+.topic .tbody th,.topic .tbody td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.topic .tbody a{color:var(--accent)}
+.row-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:10px;font:12px/1.4 inherit}
+.row-actions a{color:var(--accent);text-decoration:none}
+.row-actions button{font:600 12px/1 inherit;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:7px;padding:7px 9px;cursor:pointer}
+.row-actions button:hover{border-color:var(--accent);color:var(--accent)}
+.topic.read .row-actions button{background:#f3f1ec}
+.q{border-bottom:1px solid var(--line);padding:16px 0}
+.qnum{font:600 10px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.qtext{font-family:Georgia,serif;font-size:17px;line-height:1.5}
+.qtext p,.qpart p,.qprompt p{margin:4px 0}
+.qpart{font-family:Georgia,serif;font-size:16px;line-height:1.5;color:#3d3a35;padding-left:12px;border-left:2px solid var(--line);margin:6px 0}
+.qprompt{font-family:Georgia,serif;font-size:16px;line-height:1.5;margin:6px 0 2px}
+.opts{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.opt{display:flex;gap:9px;align-items:flex-start;border:1px solid #e2ded6;border-radius:8px;padding:9px 10px;cursor:pointer;font-size:15px;line-height:1.45;background:#fff}
+.opt:hover{border-color:#c9c3b8}
+.opt input{margin:3px 0 0;flex:0 0 auto}
+.opt .ltr{font-weight:700;color:var(--muted);flex:0 0 auto}
+.opt .otxt p{margin:0}
+.opt.picked{border-color:#8b877f}
+.opt.correct{border-color:#2e7d32;background:#eef7ee}
+.opt.correct .ltr{color:#2e7d32}
+.opt.wrong{border-color:#b3261e;background:#fbeeee}
+.opt.wrong .ltr{color:#b3261e}
+.qa{display:flex;align-items:center;gap:12px;margin-top:9px}
+.qa button{font:600 12px/1 inherit;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:7px;padding:7px 9px;cursor:pointer}
+.qa button:hover{border-color:var(--accent);color:var(--accent)}
+.qres{font-size:12px;color:var(--muted)}
+.q .expl{margin-top:10px;padding:10px 12px;background:#f6f3ed;border-radius:8px;font-size:15px;line-height:1.55;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.q .expl .ansline{font-weight:700;color:var(--accent);margin-bottom:4px}
+.q .expl ul{margin:6px 0;padding-left:20px}
+.q .expl p{margin:6px 0}
+.q .expl img{max-width:100%;height:auto}
+.qres-box{border:1px solid var(--line);border-radius:10px;padding:14px;margin:16px 0;background:#fff}
+.qres-big{font:700 30px/1.1 inherit;color:var(--accent)}
+.qres-big small{font-size:14px;color:var(--muted);font-weight:400}
+.qres-sub{font-size:13px;color:#444;margin-top:4px}
+.qres-msg{font-size:14px;margin-top:6px}
+.qres-box button{margin-top:10px;font:600 13px/1 inherit;color:#fff;background:var(--accent);border:0;border-radius:8px;padding:9px 12px;cursor:pointer}
+.quizbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.quizbar .timer{font:700 18px/1 inherit;font-variant-numeric:tabular-nums;color:var(--ink);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:7px 10px}
+.quizbar .timer.low{color:var(--accent);border-color:var(--accent)}
+.quizbar button[type=submit],.quizbar .submit{font:600 13px/1 inherit;color:#fff;background:var(--accent);border:0;border-radius:8px;padding:10px 14px;cursor:pointer}
+.quizbar .submit:disabled{opacity:.55;cursor:default}
+.qhist{list-style:none;padding:0;margin:8px 0 0}
+.qhist li{border-bottom:1px solid var(--line)}
+.qhist a{display:flex;justify-content:space-between;gap:10px;padding:10px 0;color:var(--ink);text-decoration:none;font-size:14px}
+.qhist a:hover{color:var(--accent)}
+.qhist span{color:var(--muted)}
+header{border-bottom:2px solid var(--ink);padding-bottom:14px}
+.kicker{font:600 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+h1{font-size:30px;line-height:1.15;margin:0 0 8px;font-weight:700}
+.date{font:14px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted)}
+nav{font:13px/1 -apple-system,'Segoe UI',Arial,sans-serif;margin:12px 0 0}
+nav a{color:var(--muted);text-decoration:none;margin-right:16px}
+nav a:hover{color:var(--ink)}
+.notice{font:14px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);padding:14px 0 0}
+h2{font:700 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:34px 0 4px;padding-bottom:8px;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+h2.must{color:var(--accent);border-bottom-color:var(--accent)}
+h2 span{font-weight:400}
+h3.sub{font:700 11px/1.3 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#444;margin:22px 0 0}
+.note{font:13px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin:8px 0 0}
+article{padding:16px 0;border-bottom:1px solid var(--line)}
+.tag{font:600 11px/1 -apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+article a.title{color:var(--ink);text-decoration:none;font-size:19px;line-height:1.3;font-weight:700}
+article a.title:hover{color:var(--accent)}
+article p{margin:6px 0 0;color:#3d3a35;font-size:16px;line-height:1.55}
+.meta{font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin-top:8px}
+.meta .src{font-weight:600;color:#444;text-transform:uppercase;letter-spacing:.04em}
+.meta a{color:var(--accent);text-decoration:none;margin-left:10px}
+.cover{font:12px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;margin-top:5px;color:#555}
+.cover .also{font-weight:600}
+.cover .prep{color:var(--accent);margin-left:6px}
+footer{margin-top:44px;font:13px/1.6 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+ul.archive{list-style:none;padding:0;margin:24px 0 0;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+ul.archive li{border-bottom:1px solid var(--line)}
+ul.archive a{display:flex;justify-content:space-between;padding:13px 0;color:var(--ink);text-decoration:none;font-size:16px}
+ul.archive a:hover{color:var(--accent)}
+ul.archive span{color:var(--muted);font-size:13px}
+.pib-note{font:13px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);margin:8px 0 2px}
+.pib-note a{color:var(--accent);text-decoration:none;margin-left:4px}
+.pib,.news{font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);padding:10px 0 8px;border-bottom:1px solid var(--line);margin-top:14px}
+.bar .row{display:flex;gap:8px;flex-wrap:wrap}
+.bar input[type=search]{flex:1 1 200px;min-width:0;font:15px/1.4 inherit;color:var(--ink);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:8px 10px;outline:none;-webkit-appearance:none}
+.bar input[type=search]:focus{border-color:var(--accent);box-shadow:0 0 0 2px rgba(164,38,31,.12)}
+.bar select{font:14px/1.4 inherit;color:var(--ink);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:8px;max-width:100%}
+.bar button{font:600 13px/1 -apple-system,'Segoe UI',Arial,sans-serif;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:9px 11px;cursor:pointer}
+.bar button:hover{border-color:var(--accent);color:var(--accent)}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.bar-status{font:13px/1.4 inherit;color:var(--muted);margin-top:7px}
+.pib details{border-bottom:1px solid var(--line)}
+.pib details>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;font:700 11px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:13px 0 10px;user-select:none}
+.pib details>summary::-webkit-details-marker{display:none}
+.pib details>summary:hover{color:var(--accent)}
+.pib details>summary .chev{display:inline-block;width:13px;transition:transform .15s;color:var(--accent)}
+.pib details[open]>summary .chev{transform:rotate(90deg)}
+.pib details>summary .cnt{font-weight:600;letter-spacing:0;color:var(--muted);font-size:12px}
+.pib ul{list-style:none;margin:0;padding:0 0 6px}
+.pib li{border-top:1px solid var(--line)}
+.pib li a{display:block;padding:9px 0;color:var(--ink);text-decoration:none;font-size:16px;line-height:1.4}
+.pib li a:hover{color:var(--accent)}
+.pib li.read a{color:#9a968e}
+.pib li.read a:hover{color:var(--accent)}
+.pib .min{display:block;font:600 10px/1.3 inherit;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.empty{font:14px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted);padding:18px 0}
+mark{background:#fde9a8;color:inherit;padding:0 1px;border-radius:2px}
+@media(max-width:880px){.layout{display:flex;flex-direction:column;align-items:stretch;gap:10px}.side{order:-1;position:static;width:auto}.main{max-width:none;width:auto;align-self:stretch}}
+@media(max-width:520px){h1{font-size:25px}article a.title{font-size:18px}body{font-size:16px}}
+
+[hidden]{display:none!important}
+.sync{position:relative;font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;margin-top:8px;color:var(--muted);font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.sync>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:#fff;color:#555;user-select:none;max-width:100%}
+.sync>summary::-webkit-details-marker{display:none}
+.sync>summary:hover{border-color:var(--accent);color:var(--ink)}
+.sync .dot{width:7px;height:7px;border-radius:50%;background:#2e7d32;flex:0 0 auto}
+.sync .dot.warn{background:#c77700}
+.sync-panel{position:absolute;left:0;top:calc(100% + 6px);z-index:40;width:min(720px,88vw);background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);padding:12px 14px;color:var(--ink);font-size:12px;line-height:1.45}
+.sync-line{margin-bottom:7px}
+.sync-wrap{overflow-x:auto}
+.sync-panel table{width:100%;border-collapse:collapse;font-size:11.5px}
+.sync-panel th,.sync-panel td{text-align:left;border-top:1px solid var(--line);padding:5px 6px;vertical-align:top}
+.sync-panel th{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;border-top:0;white-space:nowrap}
+.sync-panel td.st-ok{color:#2e7d32;font-weight:600}
+.sync-panel td.st-warn{color:#b26a00;font-weight:600}
+.sync-panel td.st-fail{color:#b3261e;font-weight:600}
+.sync-panel td.st-off{color:#9a968e}
+.sync-panel .err{color:#8a2a22;min-width:140px}
+.sync-note{margin-top:8px;color:var(--muted);font-size:11px}
+.reader{font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.reader .bar{margin-top:8px}
+.seg{display:inline-flex;border:1px solid #d8d3c8;border-radius:8px;overflow:hidden;background:#fff}
+.seg button{font:600 13px/1 inherit;border:0;background:transparent;color:#555;padding:9px 12px;border-radius:0;cursor:pointer}
+.seg button+button{border-left:1px solid #d8d3c8}
+.seg button:hover{color:var(--accent)}
+.seg button.on{background:var(--accent);color:#fff}
+.bar select#day-nav{max-width:200px}
+.rev-btn{white-space:nowrap}
+.rev-panel{border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px 14px;margin:12px 0;font-family:-apple-system,'Segoe UI',Arial,sans-serif}
+.rev-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font:13px/1.4 inherit}
+.rev-head .rev-acts{display:inline-flex;gap:6px;flex-wrap:wrap}
+.rev-head button,.rev-item button{font:600 12px/1 inherit;color:#444;background:#fff;border:1px solid #d8d3c8;border-radius:7px;padding:7px 9px;cursor:pointer}
+.rev-head button:hover,.rev-item button:hover{border-color:var(--accent);color:var(--accent)}
+.rev-item{border-top:1px solid var(--line);padding:10px 0;font-size:14px;margin-top:6px}
+.rev-item .rt{font-weight:700;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.4}
+.rev-item .rt:hover{color:var(--accent)}
+.rev-item .rmeta{font-size:11px;color:var(--muted);margin:3px 0;text-transform:capitalize}
+.rev-item p{margin:4px 0;font-size:13px;color:#3d3a35}
+.rev-item ul{margin:4px 0 4px 18px;padding:0;font-size:13px}
+.rev-item .rlinks{font-size:12px;margin:4px 0}
+.rev-item .rlinks a{color:var(--accent);text-decoration:none;margin-right:10px}
+.rev-item button{margin-top:5px}
+.story{padding:18px 0;border-bottom:1px solid var(--line)}
+.story.read h3 a{color:#9a968e}
+.story h3{margin:0 0 6px;font-family:Georgia,'Times New Roman',serif;font-size:21px;line-height:1.3}
+.story h3 a{color:var(--ink);text-decoration:none}
+.story h3 a:hover{color:var(--accent)}
+.story .sum{margin:4px 0 0;font-size:16px;line-height:1.55;color:#3d3a35;font-family:Georgia,'Times New Roman',serif}
+.take{border-left:3px solid var(--accent);background:#faf6f0;border-radius:0 8px 8px 0;padding:9px 12px;margin:10px 0;font-size:14px;line-height:1.5;color:#3a352e}
+.take .th{font:700 10px/1.3 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
+.take p{margin:0 0 4px}
+.take ul{margin:4px 0 0;padding-left:18px}
+.take li{margin:2px 0}
+.imp{display:inline-block;font:700 9px/1 inherit;letter-spacing:.08em;text-transform:uppercase;padding:3px 6px;border-radius:999px;border:1px solid #d8d3c8;color:#666;background:#fff;margin-left:6px;vertical-align:1px}
+.imp.major{background:#a4261f;border-color:#a4261f;color:#fff}
+.imp.standard{color:var(--accent);border-color:#e3b7b3}
+.story .srcs{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.6}
+.story .srcs .lbl{font-weight:600;color:#555}
+.story .srcs a{color:var(--accent);text-decoration:none;margin-right:8px}
+.story .srcs a:hover{text-decoration:underline}
+.story details.reps{font-size:12px;color:var(--muted);margin-top:4px}
+.story details.reps summary{cursor:pointer;color:#555}
+.story details.reps summary:hover{color:var(--accent)}
+.story details.reps ul{margin:6px 0 0;padding-left:18px;line-height:1.53}
+.story details.reps li{margin:3px 0}
+.story details.reps a{color:var(--ink);text-decoration:none}
+.story details.reps a:hover{color:var(--accent)}
+.story.promoted{border-bottom-color:#e3d6c2}
+.notice-box{border:1px solid #e6c98a;background:#fdf7e8;border-radius:9px;padding:11px 12px;font-size:13px;line-height:1.5;margin:14px 0;color:#5a4a24}
+.notice-box button{font:600 12px/1 inherit;color:#fff;background:var(--accent);border:0;border-radius:7px;padding:8px 10px;cursor:pointer;margin-left:4px}
+#smart-list h3.sub{margin:18px 0 0}
+.tray{margin:26px 0 0;border:1px solid var(--line);border-radius:10px;background:#fff}
+.tray>summary{cursor:pointer;list-style:none;padding:11px 13px;font:700 12px/1.4 inherit;letter-spacing:.03em;color:#555;display:flex;justify-content:space-between;gap:8px;align-items:center;user-select:none}
+.tray>summary::-webkit-details-marker{display:none}
+.tray>summary .cnt{font-weight:400;color:var(--muted);letter-spacing:0;font-size:11px}
+.tray>summary:hover{color:var(--accent)}
+#tray-list{padding:0 13px 4px}
+.wire{list-style:none;margin:8px 0 0;padding:0}
+.wire li.wi{border-bottom:1px solid var(--line);padding:12px 0}
+.wire li.wi:last-child{border-bottom:0}
+.wi-top{font:600 10px/1.3 inherit;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;margin-bottom:3px}
+.wi-top .wtag{color:var(--accent)}
+.wi.read .wt{color:#9a968e}
+.wt{display:block;color:var(--ink);text-decoration:none;font:700 16px/1.38 -apple-system,'Segoe UI',Arial,sans-serif}
+.wt:hover{color:var(--accent)}
+.wx{margin:4px 0 0;color:#3d3a35;font-size:14px;line-height:1.5}
+.wi .row-actions{margin-top:6px;gap:8px}
+.row-actions button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+#full-view .wire{margin-top:14px}
+.more-row{padding:12px 0;text-align:center}
+.more-row button{font:600 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--accent);background:#fff;border:1px solid #d8d3c8;border-radius:8px;padding:8px 12px;cursor:pointer}
+.more-row button:hover{border-color:var(--accent)}
+</style></head><body><div class='wrap'>
+<header><div class='kicker'>UPSC Daily · InsightsIAS</div>
+<h1>InsightsIAS Prelims</h1><div class='date'>Wednesday, 23 December 2026 · 7 topics</div>
+<details class='sync'><summary><span class='dot'></span>Synced 28 Dec 2026, 6:55 PM IST · 14/14 sources OK · AI off</summary><div class='sync-panel'><div class='sync-line'><b>Last sync:</b> 28 Dec 2026, 6:55 PM IST · <b>Raw items in today's wire:</b> 1711</div><div class='sync-line'><b>AI curation:</b> off — no API key found. Add LLM_API_KEY to turn on Smart Exam View (see README).</div><div class='sync-line'><b>PIB freshness:</b> 65 releases stored for today (28 Dec 2026).</div><div class='sync-wrap'><table><thead><tr><th>Source</th><th>Status</th><th>Fetched</th><th>New</th><th>Last OK (IST)</th><th>Note</th></tr></thead><tbody><tr><td><b>PIB</b></td><td class='st-ok'>OK</td><td>65</td><td>4</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>today: 65 releases · 65 releases (5 without publish time)</td></tr><tr><td><b>The Hindu</b></td><td class='st-ok'>OK</td><td>235</td><td>7</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>4/4 feeds OK</td></tr><tr><td><b>Indian Express</b></td><td class='st-ok'>OK</td><td>1200</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>6/6 feeds OK</td></tr><tr><td><b>PRS Legislative Research</b></td><td class='st-ok'>OK</td><td>20</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>20 articles</td></tr><tr><td><b>Down To Earth</b></td><td class='st-ok'>OK</td><td>4</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Mongabay India</b></td><td class='st-ok'>OK</td><td>20</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Business Standard</b></td><td class='st-ok'>OK</td><td>35</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Mint</b></td><td class='st-ok'>OK</td><td>35</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>RBI</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>MEA</b></td><td class='st-ok'>OK</td><td>30</td><td>1</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>30 releases</td></tr><tr><td><b>ISRO</b></td><td class='st-ok'>OK</td><td>25</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'>25 press releases</td></tr><tr><td><b>InsightsIAS</b></td><td class='st-ok'>OK</td><td>5</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>ForumIAS</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr><tr><td><b>Civilsdaily</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>28 Dec 2026, 6:55 PM IST</td><td class='err'></td></tr></tbody></table></div><div class='sync-note'>Fetched = items returned by this run. New = items added to the wire today. No fetched item is deleted: older items stay in the archive and in Full Wire for their day.</div></div></details>
+<nav><a href='../index.html'>Today</a><a href='../pib.html'>PIB</a><a href='../insights.html'>Insights</a><a href='../quiz.html'>Quiz</a><a href='../archive/index.html'>Archive</a></nav>
+</header>
+<div class='layout'><main class='main'>
+<p class='pib-note'><b>Today's InsightsIAS post is not out yet.</b> This is the latest, from 23 Dec 2026. Only Prelims in Focus and Mapping are copied. <a href='https://www.insightsonindia.com/2026/12/23/upsc-current-affairs-23-december-2026/' target='_blank' rel='noopener'>Open the full post on InsightsIAS →</a></p>
+<div class='insights' id='ins'><div class='bar'><div class='row'>
+<input id='ins-q' type='search' placeholder='Search these prelims notes: keyword, scheme, place…' aria-label='Search InsightsIAS prelims notes'>
+<select id='ins-group' aria-label='Filter by section'></select>
+<button type='button' id='ins-hide' aria-pressed='false'>Hide read</button>
+</div><div class='bar-status' id='ins-status'>Showing 7 of 7 topics</div></div>
+<div id='ins-view'>
+<article id='ffp-ca4' class='topic' data-k='2026-12-23|ffp-ca4' data-day='2026-12-23' data-group='Prelims in Focus' data-title='national policy for rare diseases (nprd), 2021'><div class='tg'>Prelims in Focus</div><h3>National Policy for Rare Diseases (NPRD), 2021</h3><div class='tmeta'>Government Policies and Health · <a href='https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352965&amp;#038;reg=1&amp;#038;lang=9' target='_blank' rel='noopener'>PIB</a></div><div class='tbody'><p><strong><u>Context:</u></strong> The Ministry of Health and Family Welfare has expanded the coverage of the <a href='https://rarediseases.mohfw.gov.in/uploads/Content/1624967837_Final-NPRD-2021.pdf' target='_blank' rel='noopener'>National Policy for Rare Diseases (NPRD), 2021,</a> by including five additional diseases, increasing the total number of covered diseases from <strong>63 to 68</strong>.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/National-Policy.jpg' alt='National Policy for Rare Diseases' loading='lazy'><figcaption>National Policy for Rare Diseases</figcaption></figure>
+<p><strong><u>About </u></strong><strong><u>the </u></strong><a href='https://rarediseases.mohfw.gov.in/uploads/Content/1624967837_Final-NPRD-2021.pdf' target='_blank' rel='noopener'><strong>National Policy for Rare Diseases (NPRD), 2021</strong></a><strong><u>:</u></strong></p>
+<ul>
+<li><strong><u>Launch:</u></strong> March 2021.</li>
+<li><strong><u>Nodal Ministry:</u></strong> Ministry of Health and Family Welfare.</li>
+<li><strong><u>Objective:</u></strong> To improve the prevention, screening, early diagnosis, treatment and management of rare diseases while reducing the financial burden on affected families.</li>
+<li><strong><u>Financial assistance:</u></strong> Provides financial support of up to <strong>₹50 lakh per eligible patient</strong> across all three categories of identified rare diseases.</li>
+<li><strong><u>Implementation:</u></strong> Through 16 notified Centres of Excellence (CoEs) providing specialised diagnostic and treatment facilities.</li>
+<li><strong><u>Technical oversight:</u></strong> The Central Technical Committee for Rare Diseases (CTCRD), functioning under the Directorate General of Health Services (DGHS), periodically reviews the list of diseases.</li>
+</ul>
+<p><strong><u>Key Features:</u></strong></p>
+<ul>
+<li><strong><u>Crowdfunding mechanism:</u></strong> A dedicated digital platform facilitates voluntary contributions from individuals, institutions and corporate entities for the treatment of patients.</li>
+<li><strong><u>Disease registry:</u></strong> The Indian Council of Medical Research (ICMR) has initiated a hospital-based <a href='https://www.insightsonindia.com/wp-content/uploads/2022/01/National-Policy-for-Rare-Diseases-2021.pdf' target='_blank' rel='noopener'>National Registry for Rare Diseases</a> to generate epidemiological data.</li>
+<li><a href='https://www.thehindu.com/sci-tech/health/five-more-conditions-brought-under-national-policy-for-rare-diseases/article71845014.ece' target='_blank' rel='noopener'>Newly included rare diseases (2026):</a> Dyskeratosis Congenita, Congenital Amegakaryocytic Thrombocytopenia and Inherited Bone Marrow Failure Syndromes (Group 1); Tuberous Sclerosis and Lysinuric Protein Intolerance (Group 2); LRBA Deficiency (Group 1 or 2).</li>
+<li><strong><u>Rare diseases</u>:</strong> Low-prevalence disorders, often genetic in origin; India lacks a uniform prevalence-based definition.</li>
+<li><strong><u>Orphan drugs</u>:</strong> Medicines developed for rare diseases; <strong>Rare Disease Day</strong> is observed annually on the last day of February.</li>
+</ul>
+<p><a href='https://www.tribuneindia.com/news/health/health-ministry-expands-rare-disease-policy-coverage-to-68-conditions-in-india/' target='_blank' rel='noopener'><strong>Classification of Rare Diseases under NPRD</strong></a></p>
+<div class="su-table su-table-alternate">
+<table>
+<tbody>
+<tr>
+<td><strong>Category</strong></td>
+<td><strong>Characteristics</strong></td>
+</tr>
+<tr>
+<td><strong>Group 1</strong></td>
+<td>Disorders that can potentially be cured through a one-time therapeutic intervention.</td>
+</tr>
+<tr>
+<td><strong>Group 2</strong></td>
+<td>Disorders requiring prolonged or lifelong treatment at relatively lower costs, along with periodic monitoring.</td>
+</tr>
+<tr>
+<td><strong>Group 3</strong></td>
+<td>Disorders requiring expensive, lifelong therapies, involving challenges in identifying suitable patients.</td>
+</tr>
+</tbody>
+</table></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/23/upsc-current-affairs-23-december-2026/#ffp-ca4' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='ffp-ca5' class='topic' data-k='2026-12-23|ffp-ca5' data-day='2026-12-23' data-group='Prelims in Focus' data-title='appointment of supreme court judges'><div class='tg'>Prelims in Focus</div><h3>Appointment of Supreme Court Judges</h3><div class='tmeta'>Indian Polity – Supreme Court and Judiciary · <a href='https://www.thehindu.com/news/national/supreme-court-gets-two-new-judges-reaches-full-sanctioned-strength-of-38/article71844051.ece' target='_blank' rel='noopener'>TH</a></div><div class='tbody'><p><strong><u>Context:</u></strong> Chief Justice of India (CJI) Surya Kant administered the oath of office to Justices Ashwani Kumar Mishra and K.M. Nataraj, bringing the Supreme Court to its full sanctioned strength of <strong>38 judges</strong>.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Supreme-Court-Judges.jpg' alt='Appointment of Supreme Court Judges' loading='lazy'><figcaption>Appointment of Supreme Court Judges</figcaption></figure>
+<p><strong><u>About </u></strong><strong><u>the </u></strong><a href='https://www.thehindu.com/news/national/supreme-court-gets-two-new-judges-reaches-full-sanctioned-strength-of-38/article71844051.ece' target='_blank' rel='noopener'><strong>Appointment of Supreme Court Judges</strong></a></p>
+<ul>
+<li><strong><u>Constitutional provision:</u></strong> Article 124 of the Constitution provides for the establishment and constitution of the Supreme Court of India.</li>
+<li><strong><u>Appointing authority:</u></strong> Supreme Court judges are appointed by the President of India by warrant under his hand and seal under <a href='https://www.insightsonindia.com/polity/structure-organization-and-functioning-of-the/judiciary/sc/appointment-of-judges/' target='_blank' rel='noopener'>Article 124(2).</a></li>
+<li><strong><u>Sanctioned strength:</u></strong> The Supreme Court presently has a sanctioned strength of 38 judges, including the Chief Justice of India.</li>
+<li><strong><u>Power of Parliament:</u></strong> Parliament can alter the number of Supreme Court judges through ordinary legislation without requiring a constitutional amendment.</li>
+<li><strong><u>Tenure:</u></strong> Judges hold office until attaining the age of 65 years. The Constitution does not prescribe a fixed tenure or minimum age for appointment.</li>
+<li><strong><u>Oath of office:</u></strong> Under Article 124(6), judges take an oath before the President or a person appointed by the President for this purpose, in accordance with the Third Schedule.</li>
+<li><strong><u>Resignation:</u></strong> A judge may resign by submitting a written resignation addressed to the President.</li>
+<li><strong><u>Post-retirement restriction:</u></strong> Under Article 124(7), a former Supreme Court judge cannot plead or act before any court or authority within India.</li>
+</ul>
+<p><a href='https://www.insightsonindia.com/polity/structure-organization-and-functioning-of-the/judiciary/sc/appointment-of-judges/' target='_blank' rel='noopener'><strong>Qualifications for Appointment</strong></a></p>
+<p>Under Article 124(3), a person must be a citizen of India and fulfil any one of the following conditions:</p>
+<ul>
+<li>Have served as a High Court judge for at least <strong>five years</strong>.</li>
+<li>Have been an advocate of one or more High Courts for at least <strong>ten years</strong>.</li>
+<li>Be a <strong>distinguished jurist</strong> in the opinion of the President.</li>
+</ul>
+<p><strong><u>About the </u></strong><a href='https://www.insightsonindia.com/2026/03/19/the-collegium-system-in-india/' target='_blank' rel='noopener'><strong>Collegium System</strong></a></p>
+<ul>
+<li><strong><u>Nature:</u></strong> A judicially evolved mechanism for the appointment and transfer of judges, not explicitly mentioned in the Constitution.</li>
+<li><strong><u>Evolution:</u></strong> Developed primarily through the Second Judges Case (1993) and Third Judges Case (1998).</li>
+<li><strong><u>Composition:</u></strong> For appointments to the Supreme Court, the collegium comprises the CJI and four senior-most Supreme Court judges.</li>
+<li><strong><u>Appointment of CJI:</u></strong> By convention, the senior-most Supreme Court judge considered fit to hold the office is appointed as the Chief Justice of India.</li>
+</ul>
+<p><strong><u>Removal of Supreme Court Judges</u></strong></p>
+<ul>
+<li><strong><u>Constitutional provision:</u></strong> Article 124(4).</li>
+<li><strong><u>Grounds:</u></strong> Proved misbehaviour or incapacity.</li>
+<li><strong><u>Parliamentary majority:</u></strong> A majority of the total membership of each House and at least two-thirds of members present and voting.</li>
+<li><strong><u>Removing authority:</u></strong> The President, following an address passed by both Houses of Parliament in the same session.</li>
+<li><strong><u>Statutory framework:</u></strong> Judges (Inquiry) Act, 1968.</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/23/upsc-current-affairs-23-december-2026/#ffp-ca5' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='ffp-ca6' class='topic' data-k='2026-12-23|ffp-ca6' data-day='2026-12-23' data-group='Prelims in Focus' data-title='foreigners tribunals (fts)'><div class='tg'>Prelims in Focus</div><h3>Foreigners Tribunals (FTs)</h3><div class='tmeta'>Indian Polity – Citizenship and Quasi-Judicial Bodies · <a href='https://www.thehindu.com/news/national/assam/refrain-from-manufacturing-evidence-contrary-to-record-gauhati-high-court-to-foreigners-tribunal/article71845661.ece' target='_blank' rel='noopener'>TH</a></div><div class='tbody'><p><strong><u>Context:</u></strong> The Gauhati High Court set aside a Foreigners Tribunal&#8217;s decision declaring a woman an illegal migrant in Assam, observing that its findings were contrary to the evidence on record, and directed a fresh hearing.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/FTs.jpg' alt='Foreigners Tribunals (FTs)' loading='lazy'><figcaption>Foreigners Tribunals (FTs)</figcaption></figure>
+<p><strong><u>About </u></strong><a href='https://www.insightsonindia.com/2024/07/20/foreigners-tribunals-3/' target='_blank' rel='noopener'><strong>Foreigners Tribunals (FTs):</strong></a></p>
+<ul>
+<li><strong><u>What they are:</u></strong> Quasi-judicial bodies empowered to determine whether a person is a foreigner under India&#8217;s immigration laws.</li>
+<li><strong><u>Origin:</u></strong> Initially established under the Foreigners (Tribunals) Order, 1964, issued under the <a href='https://indiankanoon.org/doc/27376/' target='_blank' rel='noopener'>Foreigners Act, 1946.</a></li>
+<li><strong><u>Current legal framework:</u></strong> Governed by Chapter VI of the Immigration and Foreigners Order, 2025, issued under the <a href='https://prsindia.org/files/bills_acts/acts_parliament/2025/The_Immigration_and_Foreigners_Act,_2025.pdf' target='_blank' rel='noopener'>Immigration and Foreigners Act, 2025.</a></li>
+<li><strong><u>Constituting authority:</u></strong> Central Government.</li>
+<li><strong><u>Composition:</u></strong> A maximum of three members possessing judicial experience, appointed by the Central Government.</li>
+<li><strong><u>Referral authority:</u></strong> The Central Government, State Governments, Union Territory administrations, District Collectors and District Magistrates can refer cases to Foreigners Tribunals.</li>
+<li><strong><u>Jurisdiction:</u></strong> Although the legal framework has nationwide applicability, Foreigners Tribunals have predominantly operated in Assam.</li>
+<li><strong><u>Burden of proof:</u></strong> Under Section 16 of the Immigration and Foreigners Act, 2025, the burden of establishing that a person is not a foreigner generally lies upon the person concerned.</li>
+</ul>
+<p><a href='https://www.insightsonindia.com/2025/09/03/foreigners-tribunals-4/' target='_blank' rel='noopener'><strong>Powers and functions of Foreigners Tribunals</strong></a></p>
+<ul>
+<li><strong><u>Adjudicatory powers:</u></strong> Determines the status of suspected foreigners based on documentary and oral evidence.</li>
+<li><strong><u>Civil court powers:</u></strong> Exercises specified powers under the Code of Civil Procedure, 1908, including summoning witnesses and requiring the production of documents.</li>
+<li><strong><u>Magisterial powers:</u></strong> Exercises specified powers of a Judicial Magistrate of the First Class under the Bharatiya Nagarik Suraksha Sanhita, 2023.</li>
+<li><strong><u>NRC-related appeals:</u></strong> Adjudicates eligible appeals concerning exclusion from the National Register of Indian Citizens.</li>
+<li><strong><u>Judicial review:</u></strong> Its decisions can be challenged before the High Court through writ jurisdiction under Article 226 of the Constitution.</li>
+<li><strong><u>Res judicata:</u></strong> In <em>Abdul Kuddus v. Union of India</em> (2019), the Supreme Court recognised the quasi-judicial nature of Foreigners Tribunals and the applicability of the principle of res judicata to their decisions.</li>
+</ul>
+<p><strong><u>About </u></strong><a href='https://www.insightsonindia.com/2024/10/18/section-6a-of-the-citizenship-act-1955/' target='_blank' rel='noopener'><strong>Section 6A of the Citizenship Act, 1955</strong></a></p>
+<ul>
+<li><strong><u>Background:</u></strong> Inserted through the Citizenship (Amendment) Act, 1985, to implement the citizenship-related provisions of the Assam Accord.</li>
+<li><strong><u>Before January 1, 1966:</u></strong> Eligible migrants of Indian origin from the specified territory are deemed Indian citizens.</li>
+<li><strong><u>January 1, 1966, to March 24, 1971:</u></strong> Eligible migrants may acquire citizenship subject to prescribed registration requirements and a ten-year exclusion from electoral rolls following detection.</li>
+<li><strong><u>On or after March 25, 1971:</u></strong> Migrants are not entitled to citizenship protection under Section 6A.</li>
+<li><strong><u>Constitutional validity:</u></strong> The Supreme Court upheld Section 6A by a 4:1 majority in October 2024.</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/23/upsc-current-affairs-23-december-2026/#ffp-ca6' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='ffp-ca7' class='topic' data-k='2026-12-23|ffp-ca7' data-day='2026-12-23' data-group='Prelims in Focus' data-title='indira gandhi prize for peace, disarmament and development'><div class='tg'>Prelims in Focus</div><h3>Indira Gandhi Prize for Peace, Disarmament and Development</h3><div class='tmeta'>Awards and Honours · <a href='https://www.hindustantimes.com/india-news/azim-premji-to-receive-2026-indira-gandhi-prize-for-peace-disarmament-and-development-101797992119749.html' target='_blank' rel='noopener'>HT</a></div><div class='tbody'><p><strong><u>Context:</u></strong> Eminent Indian entrepreneur and philanthropist <a href='https://m.economictimes.com/news/india/azim-premji-wins-2026-indira-gandhi-peace-prize-for-philanthropy-and-nation-building/articleshow/136951816.cms' target='_blank' rel='noopener'><strong>Azim Premji</strong></a> has been selected for the Indira Gandhi Prize for Peace, Disarmament and Development for 2026 for his contributions to ethical entrepreneurship, philanthropy and nation-building.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Indira-Gandhi-Prize.jpg' alt='Indira Gandhi Prize' loading='lazy'><figcaption>Indira Gandhi Prize</figcaption></figure>
+<p><strong><u>About the </u></strong><a href='https://indiragandhi.in/en/awardees' target='_blank' rel='noopener'>Indira Gandhi Prize for Peace, Disarmament and Development</a></p>
+<ul>
+<li><strong><u>Institution:</u></strong> Instituted in 1985 to commemorate the contributions of former Prime Minister Indira Gandhi to national and international development.</li>
+<li><strong><u>Conferred by:</u></strong> <a href='https://indiragandhi.in/en/awardees' target='_blank' rel='noopener'>Indira Gandhi Memorial Trust.</a></li>
+<li><strong><u>Nature:</u></strong> An annual international award open to individuals and organisations irrespective of nationality, race or religion.</li>
+<li><strong><u>Objective:</u></strong> To recognise contributions towards global peace, disarmament, international economic cooperation, human development and the application of science for humanity&#8217;s welfare.</li>
+<li><strong><u>Award components:</u></strong> A cash prize of ₹1 crore, a trophy and a citation.</li>
+<li><strong><u>Funding:</u></strong> Financed through an endowment provided by the Government of India to the Indira Gandhi Memorial Trust.</li>
+<li><strong><u>Selection mechanism:</u></strong> The recipients are selected by a jury comprising five to nine eminent persons.</li>
+<li><strong><u>First recipient:</u></strong> Parliamentarians for Global Action in 1986.</li>
+</ul>
+<p><strong><u>About Azim Premji</u></strong></p>
+<ul>
+<li><strong><u>Business leadership:</u></strong> Transformed Wipro from a vegetable oil manufacturing company into a global information technology enterprise.</li>
+<li><strong><u>Azim Premji Foundation:</u></strong> Established in 2001 to promote equitable and sustainable development, particularly through public education.</li>
+<li><strong><u>Philanthropic contributions:</u></strong> Supports education, healthcare, social development and the welfare of disadvantaged communities.</li>
+<li><strong><u>2026 recognition:</u></strong> Selected by an international jury chaired by former National Security Adviser Shivshankar Menon.</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/23/upsc-current-affairs-23-december-2026/#ffp-ca7' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='ffp-ca8' class='topic' data-k='2026-12-23|ffp-ca8' data-day='2026-12-23' data-group='Prelims in Focus' data-title='resilience and logistics intervention for export facilitation (relief)'><div class='tg'>Prelims in Focus</div><h3>Resilience and Logistics Intervention for Export Facilitation (RELIEF)</h3><div class='tmeta'>Indian Economy – External Trade and Government Schemes · <a href='https://m.economictimes.com/news/economy/foreign-trade/over-10200-exporters-supported-under-export-promotion-mission-government-tells-parliament/articleshow/136955628.cms' target='_blank' rel='noopener'>ET</a></div><div class='tbody'><p><strong><u>Context:</u></strong> A total of 1,383 exporters, including 762 MSME exporters, have benefited from export credit insurance under the <a href='https://www.insightsonindia.com/2026/03/20/relief-resilience-logistics-intervention-for-export-facilitation/' target='_blank' rel='noopener'>RELIEF intervention</a>, covering shipments worth ₹318.81 crore.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/RELIEF.jpg' alt='Resilience and Logistics Intervention' loading='lazy'><figcaption>Resilience and Logistics Intervention</figcaption></figure>
+<p><strong><u>About the </u></strong><a href='https://www.insightsonindia.com/2026/03/20/relief-resilience-logistics-intervention-for-export-facilitation/' target='_blank' rel='noopener'>Resilience and Logistics Intervention for Export Facilitation (RELIEF):</a></p>
+<ul>
+<li><strong><u>Launch:</u></strong> March 19, 2026, under the Export Promotion Mission (EPM).</li>
+<li><strong><u>Nodal Ministry:</u></strong> Ministry of Commerce and Industry.</li>
+<li><strong><u>Implementing agency:</u></strong> ECGC Limited, formerly <a href='https://www.insightsonindia.com/tag/export-credit-guarantee-corporation-of-india-ecgc/' target='_blank' rel='noopener'>Export Credit Guarantee Corporation of India Limited.</a></li>
+<li><strong><u>Objective:</u></strong> To assist Indian exporters affected by geopolitical tensions, maritime disruptions, rising freight charges and increased insurance costs in West Asia.</li>
+<li><strong><u>Nature:</u></strong> A targeted, time-bound intervention covering eligible previous and prospective export consignments, particularly supporting MSMEs.</li>
+<li><strong><u>Financial mechanism:</u></strong> The government reimburses ECGC for eligible compensation exceeding the coverage provided under existing export credit insurance policies.</li>
+<li><strong><u>Monitoring:</u></strong> The Export Promotion Mission Steering Committee periodically reviews the intervention.</li>
+</ul>
+<p><a href='https://www.insightsonindia.com/2026/03/20/relief-resilience-logistics-intervention-for-export-facilitation/' target='_blank' rel='noopener'>Components of RELIEF</a></p>
+<div class="su-table su-table-alternate">
+<table>
+<tbody>
+<tr>
+<td><strong>Component</strong></td>
+<td><strong>Key provisions</strong></td>
+</tr>
+<tr>
+<td><strong>Component I</strong></td>
+<td>Enhanced risk protection of up to 100% for eligible shipments already insured by ECGC.</td>
+</tr>
+<tr>
+<td><strong>Component II</strong></td>
+<td>Risk coverage of up to 95% for eligible prospective export shipments to affected regions.</td>
+</tr>
+<tr>
+<td><strong>Component III</strong></td>
+<td>Reimbursement of up to 50% of eligible additional logistics costs for uninsured MSME exporters, subject to a ceiling of ₹50 lakh per exporter.</td>
+</tr>
+</tbody>
+</table>
+
+<p><strong>Note:</strong> The operational period of Component II has been extended until <strong>March 31, 2027</strong>.</p>
+<p><strong><u>About the </u></strong><a href='https://www.insightsonindia.com/2025/11/13/export-promotion-mission-epm/' target='_blank' rel='noopener'>Export Promotion Mission (EPM</a><strong><u>):</u></strong></p>
+<ul>
+<li><strong><u>Announcement:</u></strong> Union Budget 2025–26; approved by the Union Cabinet in November 2025.</li>
+<li><strong><u>Financial outlay:</u></strong> ₹25,060 crore for FY 2025–26 to FY 2030–31.</li>
+<li><strong><u>Implementing agency:</u></strong> <a href='https://www.insightsonindia.com/tag/dgft/' target='_blank' rel='noopener'>Directorate General of Foreign Trade (DGFT).</a></li>
+<li><strong><u>Objective:</u></strong> To strengthen India&#8217;s export competitiveness, particularly for MSMEs, first-time exporters and labour-intensive sectors.</li>
+</ul>
+<div class="su-table su-table-alternate">
+<table>
+<tbody>
+<tr>
+<td><strong>Sub-scheme</strong></td>
+<td><strong>Focus area</strong></td>
+</tr>
+<tr>
+<td><strong>Niryat Protsahan</strong></td>
+<td>Financial support through affordable export credit, interest subvention and credit enhancement.</td>
+</tr>
+<tr>
+<td><strong>Niryat Disha</strong></td>
+<td>Non-financial support through market access, quality compliance, export logistics and capacity building.</td>
+</tr>
+</tbody>
+</table>
+
+<p><strong><u>About ECGC Limited</u></strong></p>
+<ul>
+<li><strong><u>Ownership:</u></strong> Wholly owned by the Government of India.</li>
+<li><strong><u>Administrative Ministry:</u></strong> Ministry of Commerce and Industry.</li>
+<li><strong><u>Primary function:</u></strong> Provides export credit insurance against commercial and political risks associated with international trade.</li>
+<li><strong><u>Support to banks:</u></strong> Provides insurance cover to financial institutions extending export credit, thereby facilitating access to trade finance.</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/23/upsc-current-affairs-23-december-2026/#ffp-ca8' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='ffp-ca9' class='topic' data-k='2026-12-23|ffp-ca9' data-day='2026-12-23' data-group='Prelims in Focus' data-title='fund for responding to loss and damage (frld)'><div class='tg'>Prelims in Focus</div><h3>Fund for responding to loss and damage (FRLD)</h3><div class='tmeta'>Environment and Ecology – Climate Finance · <a href='https://www.downtoearth.org.in/climate-change/un-loss-and-damage-fund-approves-836-million-for-climate-hit-countries-far-short-of-demand' target='_blank' rel='noopener'>DTE</a></div><div class='tbody'><p><strong><u>Context:</u></strong> The <a href='https://www.frld.org/sites/default/files/FRLD_Press_Release_Nepal_22Oct2026-2.pdf' target='_blank' rel='noopener'>Fund for Responding to Loss and Damage (FRLD</a>), at its 10th Board meeting in Manila, Philippines, approved its first funding package of <strong>$83.6 million for five climate-vulnerable countries</strong> under the Barbados Implementation Modalities (BIM).</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/FRLD1.png' alt='Fund for Responding to Loss and Damage' loading='lazy'><figcaption>Fund for Responding to Loss and Damage</figcaption></figure>
+<p><strong><u>About the </u></strong><a href='https://www.frld.org/sites/default/files/FRLD_Press_Release_Nepal_22Oct2026-2.pdf' target='_blank' rel='noopener'>Fund for Responding to Loss and Damage (FRLD)</a></p>
+<ul>
+<li><strong><u>What it is</u>:</strong> A dedicated multilateral climate-finance mechanism under the <strong>UNFCCC</strong> and <a href='https://www.insightsonindia.com/tag/paris-agreement/' target='_blank' rel='noopener'>Paris Agreement</a> designed to assist developing countries in responding to both <strong>economic</strong> and <strong>non-economic</strong> losses and damage caused by climate change.</li>
+<li><strong><u>Establishment &amp; Operationalisation</u>:</strong> Agreed at <strong>COP27 (2022, Sharm el-Sheikh, Egypt)</strong> and formally operationalised at <strong>COP28 (2023, Dubai, UAE)</strong>.</li>
+<li><strong><u>Governance &amp; Hosting:</u></strong>
+<ul>
+<li><strong>Governing Board:</strong> 26 members — <strong>14 from developing countries</strong> and <strong>12 from developed countries</strong>.</li>
+<li><strong>Host Country:</strong> The Philippines hosts the Board (Manila).</li>
+<li><strong>Interim Trustee &amp; Secretariat:</strong> The World Bank serves as the interim trustee and provides Secretariat hosting arrangements.</li>
+</ul>
+</li>
+<li><strong><u>Aim:</u></strong> To deliver targeted finance for sudden-onset disasters and slow-onset climate events—including non-economic losses such as displacement, cultural heritage loss, weakened social cohesion, and psychosocial/mental-health impacts.</li>
+</ul>
+<p><strong><u>Key Highlights of the $83.6 Million First Package </u></strong></p>
+<ul>
+<li><strong><u>Five First Beneficiaries</u>:</strong> Jamaica ($20 million), Somalia ($20 million), Côte d’Ivoire ($19 million), Vanuatu ($18.2 million), and Armenia ($6.4 million)—plus approximately $6.5 million approved for implementation oversight.</li>
+<li><strong><u>Focus on Vulnerable Nations</u>:</strong> Roughly <strong>70%</strong> of the package is earmarked for <a href='https://www.insightsonindia.com/2024/05/29/small-island-developing-states-sids4/' target='_blank' rel='noopener'>Small Island Developing States (SIDS)</a> and <strong>Least Developed Countries (LDCs)</strong>.</li>
+<li><strong><u>Separate Nepal Allocation</u>:</strong> In September 2026, the Board separately allocated <strong>$20 million to Nepal</strong> following devastating August 2026 flash floods (subject to formal submission).</li>
+<li><strong><u>Severe Funding Gap</u>:</strong> The first call (December 2025 – June 2026) drew <strong>176 requests from 119 countries</strong> seeking approximately $2.8 billion, leaving over 97% of demand unmet; the Board plans to fast-track its first replenishment with a <strong>pledging conference targeted for 2028</strong>.</li>
+</ul>
+<p><strong><u>Significance</u></strong></p>
+<ul>
+<li><strong><u>Operational Proof of Concept</u>:</strong> Moves the FRLD beyond institutional design into actual project approvals—uniquely recognising non-economic losses rarely funded by conventional climate-finance mechanisms.</li>
+<li><strong><u>Highlighting Climate Justice Deficits</u>:</strong> Underscores the urgent gap between pledged start-up funds and escalating developing-world needs, intensifying pressure on developed nations to scale up grant-based replenishment.</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/23/upsc-current-affairs-23-december-2026/#ffp-ca9' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article><article id='map-ca9' class='topic' data-k='2026-12-23|map-ca9' data-day='2026-12-23' data-group='Mapping' data-title='brazil'><div class='tg'>Mapping</div><h3>Brazil</h3><div class='tmeta'>Geography — Places in the News · <a href='https://www.bbc.com/news/articles/cq1kk74exxmdo' target='_blank' rel='noopener'>BBC</a></div><div class='tbody'><p><strong><u>Context:</u></strong> Members of the <a href='https://www.bbc.com/news/articles/cq1kk74exxmdo' target='_blank' rel='noopener'>Awá Indigenous community</a> living in voluntary isolation have emerged from the Amazon rainforest in Brazil&#8217;s northeastern state of Maranhão, highlighting the threats posed by deforestation, illegal logging, poaching and climate change.</p>
+<figure><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Brazil1.jpg' alt='Brazil' loading='lazy'><figcaption>Brazil</figcaption></figure>
+<p><strong><u>About </u></strong><a href='https://www.britannica.com/place/Brazil' target='_blank' rel='noopener'>Brazil</a></p>
+<ul>
+<li><strong><u>Location:</u></strong> Eastern and central South America, bordering the Atlantic Ocean.</li>
+<li><strong><u>Capital:</u></strong> Brasília; <strong>Official language:</strong> Portuguese; <strong>Currency:</strong> Brazilian Real.</li>
+<li><strong><u>Geographical extent</u>:</strong> Largest country in South America and fifth-largest globally by total area.</li>
+<li><strong><u>Important latitudes</u>:</strong> Equator and <a href='https://www.insightsonindia.com/tropic_capricorn/' target='_blank' rel='noopener'>Tropic of Capricorn.</a></li>
+<li><strong><u>Borders:</u></strong> All South American countries except Chile and Ecuador, along with French Guiana.</li>
+</ul>
+<p><strong><u>Major geographical features</u></strong></p>
+<ul>
+<li><strong><u>Major geographical features</u>:</strong> Amazon Basin, Brazilian Highlands, Guiana Highlands, <a href='https://www.insightsonindia.com/2024/06/15/brazils-pantanal-wetlands/' target='_blank' rel='noopener'>Pantanal wetlands</a>, Iguazu Falls and Fernando de Noronha archipelago.</li>
+<li><strong><u>Highest peak</u>:</strong> Pico da Neblina, located in the Guiana Highlands.</li>
+<li><strong><u>Major rivers:</u></strong> Amazon, Madeira, Rio Negro, Tapajós, Xingu, São Francisco, Paraná and Paraguay.</li>
+<li><strong><u>Major biomes</u>:</strong> Amazon rainforest, Cerrado (savanna), Caatinga (semi-arid vegetation), Atlantic Forest, Pantanal (wetlands) and Pampa (temperate grasslands).</li>
+</ul>
+<p><strong><u>Strategic and economic significance</u></strong></p>
+<ul>
+<li><strong><u>Geopolitical importance:</u></strong> Brazil is a major regional power in Latin America and a prominent member of <a href='https://www.insightsonindia.com/2026/09/14/brics-new-delhi-declaration/' target='_blank' rel='noopener'>BRICS,</a> G20, IBSA, BASIC and G4, advocating greater representation of developing countries in global governance.</li>
+<li><strong><u>Maritime significance:</u></strong> Its extensive Atlantic coastline and maritime territory, popularly called the <em>Blue Amazon</em>, are strategically important for international trade, offshore energy resources and South Atlantic security.</li>
+<li><strong><u>Global agricultural powerhouse:</u></strong> Brazil is among the world&#8217;s leading producers and exporters of coffee, soybeans, sugarcane, maize and beef, contributing significantly to global food security.</li>
+<li><strong><u>Mineral resources:</u></strong> Possesses substantial reserves of iron ore, bauxite, manganese, niobium and gold, making it an important player in global mineral supply chains.</li>
+<li><strong><u>Energy security:</u></strong> Rich offshore petroleum reserves, extensive hydroelectric resources and a well-developed sugarcane-based ethanol industry make Brazil an important global energy producer.</li>
+<li><strong><u>Regional economic integration:</u></strong> A founding member of MERCOSUR, which promotes trade and economic integration among South American countries.</li>
+<li><strong><u>Climate and ecological significance:</u></strong> The Amazon rainforest plays a crucial role in carbon sequestration, biodiversity conservation, global climate regulation and regional rainfall patterns.</li>
+<li><strong><u>Industrial capabilities:</u></strong> Brazil possesses a diversified industrial base encompassing automobiles, steel, petrochemicals and aerospace manufacturing, represented notably by Embraer.</li>
+<li><strong><u>Significance for India:</u></strong> An important strategic partner in Latin America, with cooperation in energy security, biofuels, defence, agriculture and multilateral institutions such as BRICS, IBSA and the Global Biofuel Alliance.</li>
+</ul></div><div class='row-actions'><button type='button' class='mark-read'>Mark read</button><a href='https://www.insightsonindia.com/2026/12/23/upsc-current-affairs-23-december-2026/#map-ca9' target='_blank' rel='noopener'>Open on InsightsIAS →</a></div></article>
+</div></div>
+<script>(function(){
+  var view=document.getElementById('ins-view');
+  if(!view||!window.JSON) return;
+  var cards=Array.prototype.slice.call(view.querySelectorAll('.topic'));
+  var q=document.getElementById('ins-q'), grp=document.getElementById('ins-group'), dayEl=document.getElementById('ins-day'), sortEl=document.getElementById('ins-sort'), hideEl=document.getElementById('ins-hide'), status=document.getElementById('ins-status');
+  var read={}; try{read=JSON.parse(localStorage.getItem('insights-read')||'{}')||{};}catch(e){read={};}
+  function save(){try{localStorage.setItem('insights-read',JSON.stringify(read));}catch(e){}}
+  var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function dayName(d){var p=String(d||'').split('-'); if(p.length!==3) return d||''; return parseInt(p[2],10)+' '+MON[parseInt(p[1],10)-1]+' '+p[0];}
+  function paint(c){
+    var on=!!read[c._k];
+    c.classList.toggle('read',on);
+    var btn=c.querySelector('.mark-read'); if(btn) btn.textContent=on?'Read ✓':'Mark read';
+  }
+  function toggleRead(c){ if(read[c._k]) delete read[c._k]; else read[c._k]=1; save(); paint(c); render(); }
+  cards.forEach(function(c,i){
+    c._day=c.getAttribute('data-day')||''; c._grp=c.getAttribute('data-group')||''; c._title=c.getAttribute('data-title')||''; c._k=c.getAttribute('data-k')||''; c._order=i;
+    c._hay=(c.textContent||'').toLowerCase();
+    var btn=c.querySelector('.mark-read');
+    if(btn) btn.addEventListener('click',function(){ toggleRead(c); });
+    c.addEventListener('click',function(e){ var a=e.target&&e.target.closest?e.target.closest('a'):null; if(a&&!read[c._k]){ read[c._k]=1; save(); paint(c); render(); } });
+    paint(c);
+  });
+  if(grp){
+    var groups=[], seenG={};
+    cards.forEach(function(c){ if(c._grp&&!seenG[c._grp]){seenG[c._grp]=1; groups.push(c._grp);} });
+    var og=document.createElement('option'); og.value=''; og.textContent='All sections ('+cards.length+')'; grp.appendChild(og);
+    groups.forEach(function(g){var o=document.createElement('option'); o.value=g; o.textContent=g; grp.appendChild(o);});
+  }
+  if(dayEl){
+    var ds=[], seenD={};
+    cards.forEach(function(c){ if(c._day&&!seenD[c._day]){seenD[c._day]=1; ds.push(c._day);} });
+    ds.sort().reverse();
+    var od=document.createElement('option'); od.value=''; od.textContent='All days ('+cards.length+')'; dayEl.appendChild(od);
+    ds.forEach(function(d){ var n=cards.filter(function(c){return c._day===d;}).length; var o=document.createElement('option'); o.value=d; o.textContent=dayName(d)+' ('+n+')'; dayEl.appendChild(o); });
+  }
+  function sortCards(){
+    if(!sortEl) return;
+    var list=cards.slice();
+    if(sortEl.value==='az') list.sort(function(a,b){return a._title.localeCompare(b._title);});
+    else if(sortEl.value==='old') list.sort(function(a,b){return a._day.localeCompare(b._day)||(a._order-b._order);});
+    else list.sort(function(a,b){return b._day.localeCompare(a._day)||(a._order-b._order);});
+    list.forEach(function(c){ view.appendChild(c); });
+  }
+  var hideRead=false;
+  function render(){
+    var terms=(q&&q.value||'').trim().toLowerCase().split(/\s+/).filter(Boolean);
+    var g=grp?grp.value:'', d=dayEl?dayEl.value:'', shown=0, nRead=0;
+    cards.forEach(function(c){
+      if(read[c._k]) nRead++;
+      var ok=true;
+      if(g&&c._grp!==g) ok=false;
+      if(d&&c._day!==d) ok=false;
+      if(hideRead&&read[c._k]) ok=false;
+      for(var k=0;ok&&k<terms.length;k++){ if(c._hay.indexOf(terms[k])===-1) ok=false; }
+      c.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    if(status) status.textContent='Showing '+shown+' of '+cards.length+' topics'+(nRead?' · '+nRead+' read':'');
+  }
+  if(q) q.addEventListener('input',render);
+  if(q) q.addEventListener('keydown',function(e){if(e.key==='Escape'){q.value='';render();}});
+  if(grp) grp.addEventListener('change',render);
+  if(dayEl) dayEl.addEventListener('change',render);
+  if(sortEl) sortEl.addEventListener('change',function(){sortCards();render();});
+  if(hideEl) hideEl.addEventListener('click',function(){hideRead=!hideRead; hideEl.classList.toggle('on',hideRead); hideEl.setAttribute('aria-pressed',hideRead?'true':'false'); render();});
+  sortCards(); render();
+})();</script>
+</main>
+<aside class='side'><div class='cal'><div class='cal-head'><button type='button' class='cal-prev' aria-label='Previous month'>‹</button><span class='cal-title'>Insights calendar</span><button type='button' class='cal-next' aria-label='Next month'>›</button></div><div class='cal-wd'><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div><div class='cal-grid'></div><div class='cal-note'>Number = items on that day. Click a highlighted day to open it.</div><script class='cal-data' type='application/json'>{"days": [["2026-12-28", 7], ["2026-12-26", 7], ["2026-12-25", 6], ["2026-12-24", 7], ["2026-12-23", 7], ["2026-12-22", 7], ["2026-12-21", 7], ["2026-12-19", 7], ["2026-12-18", 7], ["2026-12-17", 7], ["2026-12-16", 7], ["2026-12-15", 7], ["2026-12-14", 7], ["2026-12-12", 7], ["2026-12-11", 6]], "hrefs": {"2026-12-28": "2026-12-28.html", "2026-12-26": "2026-12-26.html", "2026-12-25": "2026-12-25.html", "2026-12-24": "2026-12-24.html", "2026-12-23": "2026-12-23.html", "2026-12-22": "2026-12-22.html", "2026-12-21": "2026-12-21.html", "2026-12-19": "2026-12-19.html", "2026-12-18": "2026-12-18.html", "2026-12-17": "2026-12-17.html", "2026-12-16": "2026-12-16.html", "2026-12-15": "2026-12-15.html", "2026-12-14": "2026-12-14.html", "2026-12-12": "2026-12-12.html", "2026-12-11": "2026-12-11.html"}, "today": "2026-12-28"}</script><div class='side-links'><a href='index.html'>All Insights days →</a></div></div><script>(function(){
+  var MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var roots=document.querySelectorAll('.cal');
+  if(!roots.length||!window.JSON) return;
+  Array.prototype.forEach.call(roots,function(root){
+    var dataEl=root.querySelector('script.cal-data');
+    if(!dataEl) return;
+    var cfg={}; try{cfg=JSON.parse(dataEl.textContent||'{}');}catch(e){return;}
+    var grid=root.querySelector('.cal-grid'), titleEl=root.querySelector('.cal-title');
+    if(!grid) return;
+    var byDay={}; (cfg.days||[]).forEach(function(row){byDay[row[0]]=row[1];});
+    var hrefs=cfg.hrefs||{}, today=cfg.today||'';
+    var start=today||Object.keys(byDay).sort().pop()||'';
+    var cur=start?parseInt(start.slice(0,4),10):new Date().getFullYear();
+    var mon=start?parseInt(start.slice(5,7),10)-1:new Date().getMonth();
+    function pad(n){return n<10?'0'+n:''+n;}
+    function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+    function draw(){
+      if(titleEl) titleEl.textContent=MON[mon]+' '+cur;
+      var first=new Date(cur,mon,1), lead=(first.getDay()+6)%7, dim=new Date(cur,mon+1,0).getDate();
+      var h='';
+      for(var i=0;i<lead;i++) h+='<span class="cal-day cal-blank"></span>';
+      for(var d=1;d<=dim;d++){
+        var ds=cur+'-'+pad(mon+1)+'-'+pad(d), n=byDay[ds]||0;
+        var cls='cal-day'+(ds===today?' cal-today':'');
+        if(n){h+='<a class="'+cls+' cal-has" href="'+esc(hrefs[ds]||'#')+'" title="'+n+' items on '+ds+'"><span>'+d+'</span><i>'+n+'</i></a>';}
+        else{h+='<span class="'+cls+'">'+d+'</span>';}
+      }
+      grid.innerHTML=h;
+    }
+    var prev=root.querySelector('.cal-prev'), next=root.querySelector('.cal-next');
+    if(prev) prev.addEventListener('click',function(){mon--; if(mon<0){mon=11;cur--;} draw();});
+    if(next) next.addEventListener('click',function(){mon++; if(mon>11){mon=0;cur++;} draw();});
+    draw();
+  });
+})();</script></aside>
+</div>
+<footer>InsightsIAS Prelims notes are copied from the daily current affairs post on insightsonindia.com for personal reading. <a href='../index.html'>Today</a> · <a href='../pib.html'>PIB</a> · <a href='index.html'>All Insights days</a> · <a href='../quiz.html'>Quiz</a> · <a href='../archive/index.html'>Archive</a></footer>
+</div></body></html>

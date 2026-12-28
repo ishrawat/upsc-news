@@ -1,0 +1,164 @@
+{
+"date": "2026-12-16",
+"url": "https://www.insightsonindia.com/2026/12/16/upsc-current-affairs-quiz-16-december-2026-daily-prelims-quiz/",
+"quiz_id": "520",
+"title": "UPSC Current Affairs Quiz : 16 December 2026",
+"time_limit": 960,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>Consider the following statements regarding the Nature Relationship Index (NRI) and the Human Development Index (HDI):</p>",
+"parts": [
+"<p>Both indices use the geometric mean to aggregate their respective dimension indices.</p>",
+"<p>Unlike the Human Development Index, the Nature Relationship Index assigns different weights to its three dimensions to reflect their relative ecological significance.</p>"
+],
+"prompt": "<p>Which of the statements given above is/are correct?</p>",
+"a": "<p>1 only</p>",
+"b": "<p>2 only</p>",
+"c": "<p>Both 1 and 2</p>",
+"d": "<p>Neither 1 nor 2</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong> Both indices employ the geometric mean to combine their normalized dimension scores. This aggregation method gives greater importance to improving weak dimensions than would a simple arithmetic average.</li>\n<li><strong>Statement 2 is incorrect:</strong> The Nature Relationship Index accords equal weight to its three dimensions. The Human Development Index similarly combines health, education and standard of living with equal dimensional weights.</li>\n<li>The <strong>United Nations Development Programme (UNDP)</strong> introduced the Nature Relationship Index to assess conditions that support human wellbeing alongside flourishing ecosystems. Its dimensions examine whether nature is <strong>accessible, respected and safeguarded</strong>.</li>\n<li>The index considers multiple aspects of human interaction with nature, covering opportunities to experience natural environments and pressures arising from human activities, alongside measures to safeguard ecosystems.</li>\n<li>The geometric mean limits compensation across dimensions. Consequently, strong performance in one area cannot entirely offset serious deficiencies elsewhere. The index complements conventional human development measurement rather than replacing it.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to Guru Tegh Bahadur, consider the following statements:</p>",
+"parts": [
+"<p>His compositions form part of the Guru Granth Sahib.</p>",
+"<p>Chakk Nanaki, a settlement founded by him, subsequently became known as Anandpur Sahib.</p>",
+"<p>His compositions were incorporated into the original compilation of the Adi Granth undertaken by Guru Arjan.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>2 and 3 only</p>",
+"b": "<p>1 and 2 only</p>",
+"c": "<p>1 and 3 only</p>",
+"d": "<p>1, 2 and 3</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct:</strong> The compositions of Guru Tegh Bahadur form part of the Guru Granth Sahib, the sacred scripture of Sikhism. His teachings emphasize spiritual detachment, courage, equality and freedom from fear.</li>\n<li><strong>Statement 2 is correct:</strong> Guru Tegh Bahadur founded Chakk Nanaki near Makhowal after acquiring land from the ruler of Bilaspur. The settlement subsequently became known as <strong>Anandpur Sahib</strong> and is situated near the Sutlej River.</li>\n<li><strong>Statement 3 is incorrect:</strong> The original compilation of the Adi Granth was undertaken by Guru Arjan. Guru Tegh Bahadur lived subsequently, and his compositions were incorporated into the later version of Sikh scripture associated with Guru Gobind Singh.</li>\n<li>Guru Tegh Bahadur was the <strong>ninth Sikh Guru</strong> and succeeded Guru Har Krishan. His martyrdom during the reign of Aurangzeb holds enduring significance in Sikh tradition. He is remembered for defending freedom of conscience and resisting religious coercion, principles extending beyond individual religious communities.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to cloud computing, consider the following information:</p>\n<table>\n<thead>\n<tr>\n<th>Service model</th>\n<th>User management responsibility</th>\n<th>Application</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Infrastructure as a Service (IaaS)</td>\n<td>Operating systems and applications</td>\n<td>Virtual servers</td>\n</tr>\n<tr>\n<td>2. Platform as a Service (PaaS)</td>\n<td>Application code and associated data</td>\n<td>Managed application development environment</td>\n</tr>\n<tr>\n<td>3. Software as a Service (SaaS)</td>\n<td>Operating system hosting the application</td>\n<td>Browser-based enterprise email</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>In how many of the above rows is the given information correctly matched?</p>",
+"a": "<p>All three</p>",
+"b": "<p>Only one</p>",
+"c": "<p>Only two</p>",
+"d": "<p>None</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Row 1 is correctly matched:</strong> Infrastructure as a Service provides virtual computing resources, storage and networking. Customers manage their operating systems and deployed applications, while providers maintain underlying physical infrastructure and virtualization.</li>\n<li><strong>Row 2 is correctly matched:</strong> Platform as a Service offers a managed environment for developing, testing and deploying applications. Developers control their application code and associated data without directly administering the underlying operating system.</li>\n<li><strong>Row 3 is incorrectly matched:</strong> Software as a Service delivers usable applications through network access. Customers may configure permitted application settings but do not normally maintain the operating system hosting the software or administer its underlying cloud infrastructure.</li>\n<li>These distinctions follow the service models defined by the <strong>National Institute of Standards and Technology (NIST)</strong>. The division of responsibility changes according to the service selected.</li>\n<li>For instance, organizations requiring operating system customization may choose infrastructure services, whereas businesses seeking ready software can use application services instead.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements:</p>",
+"parts": [
+"<p>Statement I: Alang-Sosiya, situated along the Gulf of Khambhat, emerged as a major global ship recycling centre.</p>",
+"<p>Statement II: High tidal ranges and firm, gently sloping beaches facilitate the beaching of large vessels in the region.</p>",
+"<p>Statement III: India enacted the Recycling of Ships Act, 2019, to regulate ship recycling activities and associated environmental risks.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement II and Statement III are correct and both of them explain Statement I</p>",
+"b": "<p>Both Statement II and Statement III are correct but only one of them explains Statement I</p>",
+"c": "<p>Only one of Statements II and III is correct and that explains Statement I</p>",
+"d": "<p>Neither Statement II nor Statement III is correct</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement I is correct:</strong> Alang-Sosiya in Gujarat developed into a major ship recycling centre along the Gulf of Khambhat. Recycling activities at this location began well before enactment of the present national legislation.</li>\n<li><strong>Statement II is correct and explains Statement I:</strong> A large tidal range, firm ground and gently inclined beaches facilitate the movement of vessels onto the shore. These natural conditions make beaching convenient and help reduce infrastructure requirements associated with dismantling large ships.</li>\n<li><strong>Statement III is correct but does not explain Statement I:</strong> The Recycling of Ships Act, 2019 provides a statutory framework regulating ship recycling, including authorization of facilities, recycling permissions and management of hazardous materials.</li>\n<li>The legislation strengthens environmental safeguards and worker protection rather than explaining the historical location of recycling activity.</li>\n<li>Geographical suitability alone does not guarantee safe dismantling. Appropriate waste disposal, worker training, protective equipment and regulatory supervision remain essential for environmentally responsible operations.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to meteor showers, consider the following statements:</p>",
+"parts": [
+"<p>The peak intensity of a meteor shower necessarily coincides with Earth's closest approach to its parent comet or asteroid.</p>",
+"<p>The radiant of a meteor shower indicates the current position of its parent celestial body.</p>",
+"<p>Geminid meteors generally enter Earth's atmosphere at higher velocities than Leonid meteors owing to their asteroidal origin.</p>"
+],
+"prompt": "<p>How many of the statements given above are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect:</strong> Meteor showers arise when Earth crosses streams of particles remaining along the orbital paths of comets or asteroids. The peak depends on the distribution and density of debris encountered, not necessarily proximity to the parent object itself.</li>\n<li><strong>Statement 2 is incorrect:</strong> The radiant is the apparent point from which meteors diverge across the sky. This visual effect arises from perspective when particles enter the atmosphere along approximately parallel trajectories. It does not identify the current position of their parent body.</li>\n<li><strong>Statement 3 is incorrect:</strong> Leonid meteors enter Earth's atmosphere considerably faster than Geminid meteors. Their relative velocities depend on orbital geometry and motion rather than whether their originating object is an asteroid or comet.</li>\n<li>The Geminids are associated with asteroid Phaethon, whereas the Leonids originate from comet Tempel-Tuttle. Meteor showers are distinct from auroras, which involve charged particles interacting with the upper atmosphere and magnetic field.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/metero_shower.jpg' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/metero_shower.jpg' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>A property manager seeks to obtain a Digital Connectivity Rating certificate for a completed commercial building under the regulatory framework of the Telecom Regulatory Authority of India (TRAI).</p>\n<p>Which one of the following represents the correct sequence of activities for obtaining the rating certificate?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Infrastructure assessment → Property registration → Selection of rating agency → Issuance of rating certificate</p>",
+"b": "<p>Property registration → Infrastructure assessment → Selection of rating agency → Issuance of rating certificate</p>",
+"c": "<p>Selection of rating agency → On-site verification → Property registration → Issuance of rating certificate</p>",
+"d": "<p>Property registration → Selection of registered rating agency → Infrastructure assessment and verification → Issuance of rating certificate</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Option (d) is correct:</strong> The Telecom Regulatory Authority of India establishes a framework for independently assessing digital connectivity within properties. The rating process begins with registration and selection of a registered Digital Connectivity Rating Agency.</li>\n<li>For a completed commercial property, its manager submits the required information through the rating platform. The selected agency examines relevant documents and evaluates the installed digital connectivity infrastructure against applicable criteria.</li>\n<li>Physical verification and performance testing assess whether infrastructure and available services satisfy the prescribed standards. Assessment may cover matters such as cabling, indoor network coverage and associated connectivity arrangements.</li>\n<li>The rating certificate follows completion of the appropriate assessment process. Digital publication enables occupants and other stakeholders to consider connectivity quality when evaluating premises.</li>\n<li>The framework also provides separate assessment stages for properties under construction. Thus, a completed building is specified in the question to avoid confusing the final rating process with preliminary design evaluation.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Which one of the following best describes the institutional character and functioning of the Group of Twenty (G20)?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>An informal intergovernmental forum that facilitates international policy coordination through a rotating presidency and collective political commitments.</p>",
+"b": "<p>A treaty-based intergovernmental organization that coordinates macroeconomic policies through resolutions requiring ratification by member countries.</p>",
+"c": "<p>A multilateral economic institution that operates through a permanent secretariat and delegates policy implementation to national governments.</p>",
+"d": "<p>An intergovernmental regulatory framework that empowers participating countries to enforce collectively agreed economic obligations against other members.</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Option (a) is correct:</strong> The Group of Twenty originated in response to financial instability experienced during the Asian financial crisis. Initially, it brought together finance ministers and central bank governors from major economies.</li>\n<li>Following the global financial crisis, the forum acquired a role at the level of national leaders. Its agenda subsequently broadened to address development, climate change, health, trade, taxation and other shared concerns.</li>\n<li>Unlike treaty based international organizations, the G20 operates without a standing secretariat. Organizational responsibilities move with the rotating presidency, supported by cooperation among successive presidencies through the <strong>Troika</strong>.</li>\n<li>Its declarations express collective political commitments rather than independently imposing enforceable international legal obligations. Implementation generally depends on domestic decisions and cooperation among participating governments.</li>\n<li>Therefore, the forum exercises influence through policy coordination, agenda setting and consensus building. It is neither a supranational legislature nor an international institution empowered to automatically impose sanctions for noncompliance with declarations.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements:</p>",
+"parts": [
+"<p>Statement I: A failure in the infrastructure of a major cloud service provider can simultaneously disrupt airline operations across geographically distant locations.</p>",
+"<p>Statement II: Logical isolation of tenants in a cloud computing environment ensures that disruptions in common infrastructure services remain confined to individual tenants.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement I and Statement II are correct and Statement II is the correct explanation for Statement I</p>",
+"b": "<p>Both Statement I and Statement II are correct but Statement II is not the correct explanation for Statement I</p>",
+"c": "<p>Statement I is correct but Statement II is incorrect</p>",
+"d": "<p>Statement I is incorrect but Statement II is correct</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Statement I is correct:</strong> Airlines may depend on externally managed computing services for reservations, passenger processing and operational coordination. Failure of infrastructure shared by multiple applications can consequently interrupt services at separated airports.</li>\n<li><strong>Statement II is incorrect:</strong> Tenant isolation separates customer workloads and restricts unintended access between them. However, logically distinct tenant accounts may still rely on common networking, identity management or other supporting services.</li>\n<li>A failure affecting these shared dependencies can disrupt multiple workloads despite their logical separation. Tenant isolation primarily addresses separation and security concerns; it does not automatically ensure continuous service when common infrastructure fails.</li>\n<li><strong>Cloud computing</strong> enables scalable access to computing resources and can improve flexibility. Nevertheless, reliability depends on the architecture used and the nature of dependencies involved.</li>\n<li>Independent backup systems, appropriate failover arrangements and tested continuity procedures can reduce exposure to correlated outages. Effective resilience requires examining failure boundaries rather than merely counting accounts.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following pairs:</p>\n<table>\n<thead>\n<tr>\n<th>International convention</th>\n<th>Primary objective</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Hong Kong Convention</td>\n<td>Safe and environmentally sound recycling of ships</td>\n</tr>\n<tr>\n<td>2. Basel Convention</td>\n<td>Regulation of transboundary movement of hazardous wastes</td>\n</tr>\n<tr>\n<td>3. Ballast Water Management Convention</td>\n<td>Prevention of pollution arising from accidental oil discharges by ships</td>\n</tr>\n<tr>\n<td>4. Anti-Fouling Systems Convention</td>\n<td>Regulation of environmentally harmful substances used in ship coatings</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>How many of the above pairs are correctly matched?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>Only three</p>",
+"d": "<p>All four</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Pair 1 is correctly matched:</strong> The Hong Kong Convention establishes international requirements addressing environmental and occupational risks associated with dismantling ships. It entered into force in June 2025 and covers matters including hazardous material inventories and authorized recycling facilities.</li>\n<li><strong>Pair 2 is correctly matched:</strong> The Basel Convention regulates crossborder movement and disposal of hazardous and specified other wastes. Its control framework includes prior informed consent procedures designed to support environmentally sound waste management.</li>\n<li><strong>Pair 3 is incorrectly matched:</strong> The Ballast Water Management Convention addresses transfer of harmful aquatic organisms and pathogens through ballast water and sediments. Oil pollution from ships is addressed through Annex I of the International Convention for the Prevention of Pollution from Ships.</li>\n<li><strong>Pair 4 is correctly matched:</strong> The Anti-Fouling Systems Convention restricts harmful substances used in coatings that prevent organisms attaching to hulls. Such restrictions reduce ecological damage caused by toxic chemicals released into marine environments.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following countries and regional organizations:</p>",
+"parts": [
+"<p>African Union</p>",
+"<p>Nigeria</p>",
+"<p>Türkiye</p>",
+"<p>Spain</p>"
+],
+"prompt": "<p>Which of the above are members of the Group of Twenty (G20), as distinct from invited participants?</p>",
+"a": "<p>1, 2 and 3 only</p>",
+"b": "<p>2 and 4 only</p>",
+"c": "<p>1, 3 and 4 only</p>",
+"d": "<p>1 and 3 only</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Item 1 is correct:</strong> The African Union became a full member of the Group of Twenty during India's presidency at the New Delhi Summit in 2023. Its admission strengthened institutional representation of African countries in global economic discussions.</li>\n<li><strong>Item 2 is incorrect:</strong> Nigeria is not an individual G20 member. Participation in meetings as an invited country or membership of the African Union does not confer separate membership of the G20.</li>\n<li><strong>Item 3 is correct:</strong> Türkiye is among the original sovereign members of the forum and participates directly in its processes.</li>\n<li><strong>Item 4 is incorrect:</strong> Spain enjoys the status of a <strong>permanent invitee</strong>, distinct from membership, even though it regularly participates in meetings.</li>\n<li>The G20 comprises nineteen countries and two regional organizations, namely the European Union and African Union. South Africa remains its only individual African member. The distinction between membership and guest participation is important when interpreting summit attendance lists.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}
