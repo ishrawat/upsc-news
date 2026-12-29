@@ -6,6 +6,7 @@ A free, clutter-free daily current affairs reader for UPSC/IAS preparation. It r
 - **Full Wire:** every raw item fetched that day from every enabled source, newest first, with source, search and sort controls. Nothing is hidden.
 - **Deprioritized tray:** low-signal headlines sit in a collapsible tray at the bottom of Smart Exam View. Use **Promote to Smart** on any tray or Full Wire item to move it into Smart Exam View on this device.
 - **Sync health chip:** the header shows the last sync time in IST, how many sources were OK, and whether AI curation is on. Click it for per-source details: status, items fetched, new items, last OK time, errors, and PIB freshness for today.
+- **Sync now button:** sits next to the sync chip on every page. Press it to start a fresh sync at once. The button waits, then the page reloads by itself when the new edition is live. A page left open also shows a small "New edition is ready · Refresh" link when a newer edition arrives.
 - **Reading and revision controls:** mark items read, bookmark stories or items into a **Revision Queue**, and export the queue as JSON or Markdown. The controls are saved in your browser.
 - **Date navigation:** the reader has a day list (Today and past days). Past days open from `archive/`.
 
@@ -54,7 +55,7 @@ Smart Exam View needs a free LLM API key. The default config uses Google Gemini'
 
 To use another provider (any OpenAI-compatible chat completions API), edit the `llm` block in `sources.json`: change `base_url`, `model`, and if needed `api_key_env`. Example for Groq: `"base_url": "https://api.groq.com/openai/v1"`. Keep `llm.enabled` as `true`. To turn AI off completely, set `"enabled": false`; Full Wire and the tray still work.
 
-Free tiers have request limits. With the default 2 calls per run and 6 runs a day, the build uses at most 12 calls a day. Change `max_calls_per_run` or the workflow `cron` if you need fewer calls.
+Free tiers have request limits. With the default 2 calls per run and up to 8 runs a day, the build uses at most 16 calls a day. A run only calls the AI when new items arrived for a day that is not curated yet, so most runs use no calls. Change `max_calls_per_run` or the workflow `cron` if you need fewer calls.
 
 ## One-time GitHub setup
 
@@ -71,13 +72,35 @@ Free tiers have request limits. With the default 2 calls per run and 6 runs a da
    ```
 
 3. In the repo: **Settings → Pages** → Source: *Deploy from a branch* → Branch: `main`, folder `/ (root)` → Save.
-4. In the repo: **Settings → Actions → General** → Workflow permissions: *Read and write permissions* → Save.
-5. Optional but recommended: add the `LLM_API_KEY` secret as described above.
-6. In the repo: **Actions** tab → "Daily UPSC edition" → *Run workflow*. Wait a few minutes (first run fetches all feeds, PIB times, InsightsIAS notes and quiz).
+4. In the repo: **Settings → General → Features** → tick **Issues**. The "Sync now" button uses a private issue to start a sync when no extra setup is done.
+5. In the repo: **Settings → Actions → General** → Workflow permissions: *Read and write permissions* → Save.
+6. Optional but recommended: add the `LLM_API_KEY` secret as described above.
+7. In the repo: **Actions** tab → "Daily UPSC edition" → *Run workflow*. Wait a few minutes (first run fetches all feeds, PIB times, InsightsIAS notes and quiz).
 
 Your site is then at `https://<your-username>.github.io/<repo>/`.
 
-The workflow runs 6 times a day (9:00 AM to 11:00 PM IST) and commits `index.html`, `archive`, `pib`, `pib.html`, `insights`, `insights.html`, `quiz`, `quiz.html`, `wire` and `sync`.
+The workflow runs 8 times a day (8:47 AM to 10:47 PM IST, every 2 hours) and commits `index.html`, `archive`, `pib`, `pib.html`, `insights`, `insights.html`, `quiz`, `quiz.html`, `wire` and `sync`. GitHub's free scheduler can run late or skip a slot when its servers are busy. Use the **Sync now** button when you want fresh news at once.
+
+## Sync now button
+
+The header of every page has a **Sync now** button. It works on the free plan with no server of your own.
+
+How it works:
+
+- **Default (nothing to set up):** the button opens a GitHub page with a ready-made issue, titled `sync: update`. Sign in to GitHub as the repo owner and click **Submit new issue**. The workflow starts, closes the issue by itself, rebuilds the site, and the open page reloads when the new edition is live. Only the repo owner (`ishrawat`) and only titles that start with `sync:` can start a run this way. Issues must be enabled in the repo (see one-time setup).
+- **One-click (optional, needs a free Cloudflare account):** deploy the small worker in `sync-button/worker.js`. The button then calls the worker, and the worker starts the workflow with a GitHub token that never appears in the page. One click, no GitHub tab.
+
+  Setup for the worker (about 5 minutes, once):
+
+  1. Create a fine-grained GitHub token at https://github.com/settings/personal-access-tokens/new with access to only the `upsc-news` repo and the permission **Actions: Read and write**. Copy the token.
+  2. Sign up free at https://dash.cloudflare.com, then open **Workers & Pages → Create → Worker**. Name it (for example `upsc-sync`), deploy it, then click **Edit code** and paste the contents of `sync-button/worker.js`. Save and deploy.
+  3. In the worker: **Settings → Variables and Secrets → Add** → type **Secret**, name `GITHUB_TOKEN`, paste the token. Save.
+  4. Copy the worker address (it looks like `https://upsc-sync.<your-name>.workers.dev`).
+  5. Put it in `sources.json` under `sync_now.endpoint` and run the workflow once (or send it to your helper to set). The button now works with one click.
+
+  The worker only accepts requests from `https://ishrawat.github.io` and lets one sync start every 3 minutes. If the worker is down, the button shows an error and you can still start a sync from the GitHub Actions tab.
+
+To change the GitHub address used by the default button, edit `sync_now.issue_url` in `sources.json`. Set `sync_now.enabled` to `false` to hide the button.
 
 ## Run a manual sync locally
 
@@ -108,6 +131,7 @@ Edit `sources.json`:
 - **PIB retry and timeout:** edit `pib.timeout` (seconds), `pib.attempts` and `pib.enrich_limit` (max release pages read for publish times per run).
 - **LLM settings:** edit `llm.model`, `llm.base_url`, `llm.max_items_per_call`, `llm.max_calls_per_run`, `llm.timeout`.
 - **Archive depth:** edit `wire.archive_days` (how many past days get archive pages; default 60) and `wire.nav_days` (day list length).
+- **Sync now button:** edit `sync_now.endpoint` (worker address, empty for the default GitHub issue method), `sync_now.issue_url` and `sync_now.enabled` in `sources.json`.
 
 Do not put API keys in `sources.json`. Use environment variables and GitHub secrets.
 

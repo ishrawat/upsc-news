@@ -22,6 +22,11 @@
     "max_calls_per_run": 2,
     "temperature": 0.2
   },
+  "sync_now": {
+    "enabled": true,
+    "endpoint": "",
+    "issue_url": "https://github.com/ishrawat/upsc-news/issues/new?title=sync%3A%20update&body=Click%20%22Submit%20new%20issue%22%20to%20refresh%20the%20site%20now.%20This%20issue%20closes%20by%20itself."
+  },
   "sources": [
     {
       "id": "pib",

@@ -2,13 +2,16 @@ name: Daily UPSC edition
 
 on:
   schedule:
-    # PIB posts its releases after 9 AM IST, so rebuild several times a day.
-    # 03:30, 06:30, 09:30, 12:30, 15:30, 17:30 UTC = 9:00 AM, 12:00, 3:00 PM, 6:00, 9:00, 11:00 PM IST
-    - cron: "30 3,6,9,12,15,17 * * *"
+    # 03:17, 05:17, ... 17:17 UTC = 8:47 AM, 10:47 AM, 12:47 PM, 2:47 PM, 4:47 PM, 6:47 PM, 8:47 PM, 10:47 PM IST
+    # GitHub's free scheduler can still run late. The "Sync now" button on the site starts a run at once.
+    - cron: "17 3,5,7,9,11,13,15,17 * * *"
   workflow_dispatch: {}
+  issues:
+    types: [opened]
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: daily-edition
@@ -16,9 +19,17 @@ concurrency:
 
 jobs:
   build:
+    # Issue trigger (the site's "Sync now" button): only the repo owner, and only with a "sync:" title.
+    if: github.event_name != 'issues' || (github.event.issue.user.login == 'ishrawat' && startsWith(github.event.issue.title, 'sync:'))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Close sync request issue
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh issue close ${{ github.event.issue.number }} --comment "Sync started. Fresh pages will be live in a few minutes."
 
       - uses: actions/setup-python@v5
         with:

@@ -1899,8 +1899,81 @@ def build_sync_status(cfg, rows, llm_info, pib_days, curated, wire_days, today_s
     }
 
 
-def sync_widget(status):
-    """Small header chip. Click opens per-source sync details. Pure HTML, no JS."""
+SYNC_JS = r"""(function(){
+  var btn=document.getElementById('sync-now');
+  if(!btn) return;
+  var endpoint=btn.getAttribute('data-endpoint')||'';
+  var issue=btn.getAttribute('data-issue')||'';
+  var statusUrl=btn.getAttribute('data-status')||'sync/status.json';
+  var msg=document.getElementById('sync-msg');
+  var current=btn.getAttribute('data-updated')||'';
+  var timer=null, deadline=0, busy=false, autoShown=false;
+  function setMsg(t){ if(msg) msg.textContent=t||''; }
+  function loadStatus(cb){
+    fetch(statusUrl+'?t='+Date.now(),{cache:'no-store'})
+      .then(function(r){ return r.ok?r.json():null; })
+      .then(function(j){ if(j&&j.updated_iso) cb(j); })
+      .catch(function(){});
+  }
+  function stop(text){
+    if(timer){ clearInterval(timer); timer=null; }
+    busy=false; btn.disabled=false; btn.textContent='Sync now';
+    if(text) setMsg(text);
+  }
+  function poll(){
+    if(Date.now()>deadline){
+      stop('This is taking longer than usual. Refresh the page in a few minutes.');
+      return;
+    }
+    loadStatus(function(j){
+      if(j.updated_iso!==current){
+        setMsg('New edition ready. Reloading…'); stop('');
+        setTimeout(function(){ location.reload(); },900);
+      }
+    });
+  }
+  btn.addEventListener('click',function(){
+    if(busy) return;
+    busy=true; autoShown=false; btn.disabled=true; btn.textContent='Syncing…'; setMsg('');
+    deadline=Date.now()+600000;
+    if(endpoint){
+      setMsg('Starting sync…');
+      fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'sync'})})
+        .then(function(r){ return r.json().catch(function(){return {};}).then(function(j){ return {ok:r.ok,j:j}; }); })
+        .then(function(res){
+          if(!res.ok||res.j.ok===false){
+            stop('Sync could not start. '+((res.j&&res.j.error)||'Please try again in a minute.'));
+            return;
+          }
+          setMsg('Sync started. New items usually arrive in 2–4 minutes…');
+          timer=setInterval(poll,10000);
+        })
+        .catch(function(){ stop('Sync could not start. Check your connection and try again.'); });
+    } else if(issue){
+      window.open(issue,'_blank','noopener');
+      setMsg('GitHub opened in a new tab. Click “Submit new issue” there to start the sync.');
+      timer=setInterval(poll,10000);
+    } else {
+      stop('Sync button is not set up yet. See README.');
+    }
+  });
+  setInterval(function(){
+    if(busy||autoShown||document.hidden) return;
+    loadStatus(function(j){
+      if(busy||autoShown||j.updated_iso===current||!msg) return;
+      autoShown=true;
+      msg.textContent='New edition is ready. ';
+      var a=document.createElement('a');
+      a.href='#'; a.textContent='Refresh';
+      a.addEventListener('click',function(e){ e.preventDefault(); location.reload(); });
+      msg.appendChild(a);
+    });
+  },180000);
+})()"""
+
+
+def sync_widget(status, status_url="sync/status.json"):
+    """Small header chip with per-source details, plus a "Sync now" button."""
     if not status:
         return ""
     ok_all = status.get("overall") == "ok"
@@ -1947,7 +2020,7 @@ def sync_widget(status):
             pib_line = f"<b>PIB freshness:</b> {pib.get('count', 0)} releases stored for today ({esc(day_pretty(pib.get('day') or ''))})."
         else:
             pib_line = f"<b>PIB freshness:</b> no releases stored for today yet. Latest stored day: {esc(day_pretty(pib.get('day') or '') or 'none')}."
-    return (
+    details = (
         f"<details class='sync'><summary><span class='dot{'' if ok_all else ' warn'}'></span>{esc(summary)}</summary>"
         "<div class='sync-panel'>"
         f"<div class='sync-line'><b>Last sync:</b> {esc(status.get('updated_ist', ''))} · <b>Raw items in today's wire:</b> {status.get('wire_items_today', 0)}</div>"
@@ -1959,6 +2032,20 @@ def sync_widget(status):
         "No fetched item is deleted: older items stay in the archive and in Full Wire for their day.</div>"
         "</div></details>"
     )
+    sn = {}
+    try:
+        sn = load_config().get("sync_now") or {}
+    except Exception:  # noqa
+        sn = {}
+    btn = ""
+    if sn.get("enabled", True):
+        btn = (
+            f"<button type='button' id='sync-now' class='sync-now' data-endpoint='{esc(sn.get('endpoint') or '')}' "
+            f"data-issue='{esc(sn.get('issue_url') or '')}' data-status='{esc(status_url)}' "
+            f"data-updated='{esc(status.get('updated_iso') or '')}'>Sync now</button>"
+            "<span class='sync-msg' id='sync-msg' role='status' aria-live='polite'></span>"
+        )
+    return f"<div class='sync-row'>{details}{btn}</div>" + (f"<script>{SYNC_JS}</script>" if btn else "")
 
 
 def build_wire_payload(day_str, wire_days, curated, cfg, today_str, root_page):
@@ -2166,6 +2253,13 @@ WIRE_CSS = """
 .sync>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:#fff;color:#555;user-select:none;max-width:100%}
 .sync>summary::-webkit-details-marker{display:none}
 .sync>summary:hover{border-color:var(--accent);color:var(--ink)}
+.sync-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
+.sync-row .sync{margin-top:0}
+.sync-now{font:600 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;color:#fff;background:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:7px 13px;cursor:pointer}
+.sync-now:hover{filter:brightness(1.1)}
+.sync-now:disabled{opacity:.65;cursor:default}
+.sync-msg{font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted)}
+.sync-msg a{color:var(--accent);font-weight:600}
 .sync .dot{width:7px;height:7px;border-radius:50%;background:#2e7d32;flex:0 0 auto}
 .sync .dot.warn{background:#c77700}
 .sync-panel{position:absolute;left:0;top:calc(100% + 6px);z-index:40;width:min(720px,88vw);background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);padding:12px 14px;color:var(--ink);font-size:12px;line-height:1.45}
@@ -3196,7 +3290,7 @@ def render_page(date_obj, today_str, is_today, pib=None, pib_day=None,
         f"<style>{CSS}</style></head><body><div class='wrap'>",
         "<header><div class='kicker'>UPSC Daily</div>",
         f"<h1>What matters today</h1><div class='date'>{esc(pretty)}</div>",
-        sync_widget(sync),
+        sync_widget(sync, "sync/status.json" if is_today else "../sync/status.json"),
         f"<nav><a href='{home}'>Today</a><a href='{pib_home}'>PIB</a><a href='{ins_home}'>Insights</a><a href='{quiz_home}'>Quiz</a><a href='{arch}'>Archive</a></nav>",
         "</header>",
         "<div class='layout'><main class='main'>",
@@ -3246,7 +3340,7 @@ def render_pib_page(items, day_str, today_str, root_page, cal=None, sync=None):
         f"<style>{CSS}</style></head><body><div class='wrap'>",
         "<header><div class='kicker'>UPSC Daily · PIB</div>",
         f"<h1>PIB Press Releases</h1><div class='date'>{esc(pretty)} · {len(items)} releases</div>",
-        sync_widget(sync),
+        sync_widget(sync, "sync/status.json" if root_page else "../sync/status.json"),
         f"<nav><a href='{home}'>Today</a><a href='{pib_home}'>PIB</a><a href='{ins_home}'>Insights</a><a href='{quiz_home}'>Quiz</a><a href='{arch}'>Archive</a></nav>",
         "</header>",
         "<div class='layout'><main class='main'>",
@@ -3275,7 +3369,7 @@ def render_pib_index(days, today_str, cal=None, sync=None):
         f"<style>{CSS}</style></head><body><div class='wrap'>",
         "<header><div class='kicker'>UPSC Daily · PIB</div>",
         f"<h1>All PIB Press Releases</h1><div class='date'>{len(all_items)} releases from {len(days)} day(s)</div>",
-        sync_widget(sync),
+        sync_widget(sync, "../sync/status.json"),
         "<nav><a href='../index.html'>Today</a><a href='../pib.html'>PIB</a><a href='../insights.html'>Insights</a><a href='../quiz.html'>Quiz</a><a href='../archive/index.html'>Archive</a></nav>",
         "</header>",
         "<div class='layout'><main class='main'>",
@@ -3413,7 +3507,7 @@ def render_insights_page(day_str, info, today_str, root_page, cal=None, sync=Non
         f"<style>{CSS}</style></head><body><div class='wrap'>",
         "<header><div class='kicker'>UPSC Daily · InsightsIAS</div>",
         f"<h1>InsightsIAS Prelims</h1><div class='date'>{esc(pretty)} · {len(topics)} topics</div>",
-        sync_widget(sync),
+        sync_widget(sync, "sync/status.json" if root_page else "../sync/status.json"),
         f"<nav><a href='{home}'>Today</a><a href='{pib_home}'>PIB</a><a href='{ins_home}'>Insights</a><a href='{quiz_home}'>Quiz</a><a href='{arch}'>Archive</a></nav>",
         "</header>",
         "<div class='layout'><main class='main'>",
@@ -3455,7 +3549,7 @@ def render_insights_index(days, today_str, cal=None, sync=None):
         f"<style>{CSS}</style></head><body><div class='wrap'>",
         "<header><div class='kicker'>UPSC Daily · InsightsIAS</div>",
         f"<h1>All InsightsIAS Prelims Notes</h1><div class='date'>{len(all_topics)} topics from {len(days)} day(s)</div>",
-        sync_widget(sync),
+        sync_widget(sync, "../sync/status.json"),
         "<nav><a href='../index.html'>Today</a><a href='../pib.html'>PIB</a><a href='../insights.html'>Insights</a><a href='../quiz.html'>Quiz</a><a href='../archive/index.html'>Archive</a></nav>",
         "</header>",
         "<div class='layout'><main class='main'>",
@@ -3524,7 +3618,7 @@ def render_quiz_page(day_str, info, today_str, root_page, cal=None, sync=None):
         f"<style>{CSS}</style></head><body><div class='wrap'>",
         "<header><div class='kicker'>UPSC Daily · Quiz</div>",
         f"<h1>InsightsIAS Daily Quiz</h1><div class='date'>{esc(pretty)} · {len(qs)} questions</div>",
-        sync_widget(sync),
+        sync_widget(sync, "sync/status.json" if root_page else "../sync/status.json"),
         f"<nav><a href='{home}'>Today</a><a href='{pib_home}'>PIB</a><a href='{ins_home}'>Insights</a><a href='{quiz_home}'>Quiz</a><a href='{arch}'>Archive</a></nav>",
         "</header>",
         "<div class='layout'><main class='main'>",
@@ -3567,7 +3661,7 @@ def render_quiz_index(days, today_str, cal=None, sync=None):
         f"<style>{CSS}</style></head><body><div class='wrap'>",
         "<header><div class='kicker'>UPSC Daily · Quiz</div>",
         f"<h1>InsightsIAS Daily Quizzes</h1><div class='date'>{len(days)} quiz(zes) stored</div>",
-        sync_widget(sync),
+        sync_widget(sync, "../sync/status.json"),
         "<nav><a href='../index.html'>Today</a><a href='../pib.html'>PIB</a><a href='../insights.html'>Insights</a><a href='../quiz.html'>Quiz</a><a href='../archive/index.html'>Archive</a></nav>",
         "</header>",
         "<div class='layout'><main class='main'>",
@@ -3620,7 +3714,7 @@ def write_archive_index(today_str, wire_days=None, curated=None, sync=None):
         f"<title>UPSC Daily — Archive</title><style>{CSS}</style></head><body><div class='wrap'>"
         "<header><div class='kicker'>UPSC Daily</div><h1>Archive</h1>"
         "<div class='date'>Every past edition</div>"
-        + sync_widget(sync) +
+        + sync_widget(sync, "../sync/status.json") +
         "<nav><a href='../index.html'>Today</a><a href='../pib.html'>PIB</a><a href='../insights.html'>Insights</a><a href='../quiz.html'>Quiz</a><a href='index.html'>Archive</a></nav></header>"
         f"<ul class='archive'>{''.join(lis) or '<li><a>No editions yet</a></li>'}</ul>"
         "</div></body></html>"
