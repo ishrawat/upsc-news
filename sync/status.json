@@ -1,6 +1,6 @@
 {
-"updated_ist": "29 Dec 2026, 4:54 PM IST",
-"updated_iso": "2026-12-29T16:54:40+05:30",
+"updated_ist": "29 Dec 2026, 7:08 PM IST",
+"updated_iso": "2026-12-29T19:08:54+05:30",
 "day": "2026-12-29",
 "overall": "warn",
 "sources_ok": 13,
@@ -11,12 +11,12 @@
 "name": "PIB",
 "state": "OK",
 "ok": true,
-"fetched": 43,
-"new": 43,
+"fetched": 79,
+"new": 36,
 "errors": [],
-"note": "43 releases",
-"ms": 6776,
-"last_ok_ist": "29 Dec 2026, 4:54 PM IST",
+"note": "79 releases",
+"ms": 18742,
+"last_ok_ist": "29 Dec 2026, 7:08 PM IST",
 "kind": "official"
 },
 {
@@ -24,12 +24,12 @@
 "name": "The Hindu",
 "state": "OK",
 "ok": true,
-"fetched": 231,
-"new": 90,
+"fetched": 232,
+"new": 32,
 "errors": [],
 "note": "4/4 feeds OK",
-"ms": 845,
-"last_ok_ist": "29 Dec 2026, 4:54 PM IST",
+"ms": 502,
+"last_ok_ist": "29 Dec 2026, 7:08 PM IST",
 "kind": "news"
 },
 {
@@ -38,7 +38,7 @@
 "state": "PARTIAL",
 "ok": true,
 "fetched": 100,
-"new": 47,
+"new": 11,
 "errors": [
 "HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]",
 "HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]",
@@ -46,8 +46,8 @@
 "HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]"
 ],
 "note": "1/7 fallback feed(s) OK - main feed blocked",
-"ms": 27840,
-"last_ok_ist": "29 Dec 2026, 4:54 PM IST",
+"ms": 27890,
+"last_ok_ist": "29 Dec 2026, 7:08 PM IST",
 "kind": "news"
 },
 {
@@ -59,8 +59,8 @@
 "new": 0,
 "errors": [],
 "note": "20 articles",
-"ms": 1442,
-"last_ok_ist": "29 Dec 2026, 4:54 PM IST",
+"ms": 1522,
+"last_ok_ist": "29 Dec 2026, 7:08 PM IST",
 "kind": "analysis"
 },
 {
@@ -68,12 +68,12 @@
 "name": "Down To Earth",
 "state": "OK",
 "ok": true,
-"fetched": 1,
-"new": 1,
+"fetched": 3,
+"new": 2,
 "errors": [],
 "note": "",
-"ms": 189,
-"last_ok_ist": "29 Dec 2026, 4:54 PM IST",
+"ms": 191,
+"last_ok_ist": "29 Dec 2026, 7:08 PM IST",
 "kind": "news"
 },
 {
@@ -82,11 +82,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 20,
-"new": 2,
+"new": 0,
 "errors": [],
 "note": "",
-"ms": 96,
-"last_ok_ist": "29 Dec 2026, 4:54 PM IST",
+"ms": 116,
+"last_ok_ist": "29 Dec 2026, 7:08 PM IST",
 "kind": "news"
 },
 {
@@ -100,7 +100,7 @@
 "HTTPError: HTTP Error 403: Forbidden [business-standard.com/economy-policy-10201.rss]"
 ],
 "note": "",
-"ms": 4585,
+"ms": 4950,
 "last_ok_ist": "29 Dec 2026, 5:45 AM IST",
 "kind": "news"
 },
@@ -110,11 +110,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 35,
-"new": 2,
+"new": 1,
 "errors": [],
 "note": "",
-"ms": 158,
-"last_ok_ist": "29 Dec 2026, 4:54 PM IST",
+"ms": 87,
+"last_ok_ist": "29 Dec 2026, 7:08 PM IST",
 "kind": "news"
 },
 {
@@ -123,11 +123,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 10,
-"new": 5,
+"new": 4,
 "errors": [],
 "note": "",
-"ms": 109,
-"last_ok_ist": "29 Dec 2026, 4:54 PM IST",
+"ms": 964,
+"last_ok_ist": "29 Dec 2026, 7:08 PM IST",
 "kind": "official"
 },
 {
@@ -135,14 +135,14 @@
 "name": "MEA",
 "state": "PARTIAL",
 "ok": true,
-"fetched": 52,
-"new": 3,
+"fetched": 47,
+"new": 0,
 "errors": [
 "HTTPError: HTTP Error 403: Forbidden"
 ],
 "note": "1/1 fallback feed(s) OK - main feed blocked",
-"ms": 5135,
-"last_ok_ist": "29 Dec 2026, 4:54 PM IST",
+"ms": 5369,
+"last_ok_ist": "29 Dec 2026, 7:08 PM IST",
 "kind": "official"
 },
 {
@@ -154,8 +154,8 @@
 "new": 0,
 "errors": [],
 "note": "25 press releases",
-"ms": 353,
-"last_ok_ist": "29 Dec 2026, 4:54 PM IST",
+"ms": 769,
+"last_ok_ist": "29 Dec 2026, 7:08 PM IST",
 "kind": "official"
 },
 {
@@ -164,11 +164,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 5,
-"new": 5,
+"new": 0,
 "errors": [],
 "note": "",
-"ms": 791,
-"last_ok_ist": "29 Dec 2026, 4:54 PM IST",
+"ms": 667,
+"last_ok_ist": "29 Dec 2026, 7:08 PM IST",
 "kind": "prep"
 },
 {
@@ -177,11 +177,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 10,
-"new": 4,
+"new": 6,
 "errors": [],
 "note": "",
-"ms": 2206,
-"last_ok_ist": "29 Dec 2026, 4:54 PM IST",
+"ms": 3201,
+"last_ok_ist": "29 Dec 2026, 7:08 PM IST",
 "kind": "prep"
 },
 {
@@ -190,11 +190,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 10,
-"new": 1,
+"new": 0,
 "errors": [],
 "note": "",
-"ms": 1266,
-"last_ok_ist": "29 Dec 2026, 4:54 PM IST",
+"ms": 1166,
+"last_ok_ist": "29 Dec 2026, 7:08 PM IST",
 "kind": "prep"
 }
 ],
@@ -202,8 +202,8 @@
 "enabled": true,
 "today": true,
 "day": "2026-12-29",
-"count": 43,
-"last_ok_ist": "29 Dec 2026, 4:54 PM IST"
+"count": 79,
+"last_ok_ist": "29 Dec 2026, 7:08 PM IST"
 },
 "llm": {
 "enabled": true,
@@ -218,5 +218,5 @@
 "mode": "fallback",
 "stories_today": 0
 },
-"wire_items_today": 337
+"wire_items_today": 429
 }

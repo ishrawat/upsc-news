@@ -161,6 +161,13 @@ mark{background:#fde9a8;color:inherit;padding:0 1px;border-radius:2px}
 .sync>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:#fff;color:#555;user-select:none;max-width:100%}
 .sync>summary::-webkit-details-marker{display:none}
 .sync>summary:hover{border-color:var(--accent);color:var(--ink)}
+.sync-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
+.sync-row .sync{margin-top:0}
+.sync-now{font:600 12px/1 -apple-system,'Segoe UI',Arial,sans-serif;color:#fff;background:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:7px 13px;cursor:pointer}
+.sync-now:hover{filter:brightness(1.1)}
+.sync-now:disabled{opacity:.65;cursor:default}
+.sync-msg{font:12px/1.4 -apple-system,'Segoe UI',Arial,sans-serif;color:var(--muted)}
+.sync-msg a{color:var(--accent);font-weight:600}
 .sync .dot{width:7px;height:7px;border-radius:50%;background:#2e7d32;flex:0 0 auto}
 .sync .dot.warn{background:#c77700}
 .sync-panel{position:absolute;left:0;top:calc(100% + 6px);z-index:40;width:min(720px,88vw);background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);padding:12px 14px;color:var(--ink);font-size:12px;line-height:1.45}
@@ -251,7 +258,77 @@ mark{background:#fde9a8;color:inherit;padding:0 1px;border-radius:2px}
 </style></head><body><div class='wrap'>
 <header><div class='kicker'>UPSC Daily · InsightsIAS</div>
 <h1>InsightsIAS Prelims</h1><div class='date'>Friday, 25 December 2026 · 6 topics</div>
-<details class='sync'><summary><span class='dot warn'></span>Synced 29 Dec 2026, 4:54 PM IST · 13/14 sources OK · AI off</summary><div class='sync-panel'><div class='sync-line'><b>Last sync:</b> 29 Dec 2026, 4:54 PM IST · <b>Raw items in today's wire:</b> 337</div><div class='sync-line'><b>AI curation:</b> off — no API key found. Add LLM_API_KEY to turn on Smart Exam View (see README).</div><div class='sync-line'><b>PIB freshness:</b> 43 releases stored for today (29 Dec 2026).</div><div class='sync-wrap'><table><thead><tr><th>Source</th><th>Status</th><th>Fetched</th><th>New</th><th>Last OK (IST)</th><th>Note</th></tr></thead><tbody><tr><td><b>PIB</b></td><td class='st-ok'>OK</td><td>43</td><td>43</td><td>29 Dec 2026, 4:54 PM IST</td><td class='err'>today: 43 releases · 43 releases</td></tr><tr><td><b>The Hindu</b></td><td class='st-ok'>OK</td><td>231</td><td>90</td><td>29 Dec 2026, 4:54 PM IST</td><td class='err'>4/4 feeds OK</td></tr><tr><td><b>Indian Express</b></td><td class='st-warn'>PARTIAL</td><td>100</td><td>47</td><td>29 Dec 2026, 4:54 PM IST</td><td class='err'>1/7 fallback feed(s) OK - main feed blocked · HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]; HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]; HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]; HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]</td></tr><tr><td><b>PRS Legislative Research</b></td><td class='st-ok'>OK</td><td>20</td><td>0</td><td>29 Dec 2026, 4:54 PM IST</td><td class='err'>20 articles</td></tr><tr><td><b>Down To Earth</b></td><td class='st-ok'>OK</td><td>1</td><td>1</td><td>29 Dec 2026, 4:54 PM IST</td><td class='err'></td></tr><tr><td><b>Mongabay India</b></td><td class='st-ok'>OK</td><td>20</td><td>2</td><td>29 Dec 2026, 4:54 PM IST</td><td class='err'></td></tr><tr><td><b>Business Standard</b></td><td class='st-fail'>FAILED</td><td>0</td><td>0</td><td>29 Dec 2026, 5:45 AM IST</td><td class='err'>HTTPError: HTTP Error 403: Forbidden [business-standard.com/economy-policy-10201.rss]</td></tr><tr><td><b>Mint</b></td><td class='st-ok'>OK</td><td>35</td><td>2</td><td>29 Dec 2026, 4:54 PM IST</td><td class='err'></td></tr><tr><td><b>RBI</b></td><td class='st-ok'>OK</td><td>10</td><td>5</td><td>29 Dec 2026, 4:54 PM IST</td><td class='err'></td></tr><tr><td><b>MEA</b></td><td class='st-warn'>PARTIAL</td><td>52</td><td>3</td><td>29 Dec 2026, 4:54 PM IST</td><td class='err'>1/1 fallback feed(s) OK - main feed blocked · HTTPError: HTTP Error 403: Forbidden</td></tr><tr><td><b>ISRO</b></td><td class='st-ok'>OK</td><td>25</td><td>0</td><td>29 Dec 2026, 4:54 PM IST</td><td class='err'>25 press releases</td></tr><tr><td><b>InsightsIAS</b></td><td class='st-ok'>OK</td><td>5</td><td>5</td><td>29 Dec 2026, 4:54 PM IST</td><td class='err'></td></tr><tr><td><b>ForumIAS</b></td><td class='st-ok'>OK</td><td>10</td><td>4</td><td>29 Dec 2026, 4:54 PM IST</td><td class='err'></td></tr><tr><td><b>Civilsdaily</b></td><td class='st-ok'>OK</td><td>10</td><td>1</td><td>29 Dec 2026, 4:54 PM IST</td><td class='err'></td></tr></tbody></table></div><div class='sync-note'>Fetched = items returned by this run. New = items added to the wire today. No fetched item is deleted: older items stay in the archive and in Full Wire for their day.</div></div></details>
+<div class='sync-row'><details class='sync'><summary><span class='dot warn'></span>Synced 29 Dec 2026, 7:08 PM IST · 13/14 sources OK · AI off</summary><div class='sync-panel'><div class='sync-line'><b>Last sync:</b> 29 Dec 2026, 7:08 PM IST · <b>Raw items in today's wire:</b> 429</div><div class='sync-line'><b>AI curation:</b> off — no API key found. Add LLM_API_KEY to turn on Smart Exam View (see README).</div><div class='sync-line'><b>PIB freshness:</b> 79 releases stored for today (29 Dec 2026).</div><div class='sync-wrap'><table><thead><tr><th>Source</th><th>Status</th><th>Fetched</th><th>New</th><th>Last OK (IST)</th><th>Note</th></tr></thead><tbody><tr><td><b>PIB</b></td><td class='st-ok'>OK</td><td>79</td><td>36</td><td>29 Dec 2026, 7:08 PM IST</td><td class='err'>today: 79 releases · 79 releases</td></tr><tr><td><b>The Hindu</b></td><td class='st-ok'>OK</td><td>232</td><td>32</td><td>29 Dec 2026, 7:08 PM IST</td><td class='err'>4/4 feeds OK</td></tr><tr><td><b>Indian Express</b></td><td class='st-warn'>PARTIAL</td><td>100</td><td>11</td><td>29 Dec 2026, 7:08 PM IST</td><td class='err'>1/7 fallback feed(s) OK - main feed blocked · HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]; HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]; HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]; HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]</td></tr><tr><td><b>PRS Legislative Research</b></td><td class='st-ok'>OK</td><td>20</td><td>0</td><td>29 Dec 2026, 7:08 PM IST</td><td class='err'>20 articles</td></tr><tr><td><b>Down To Earth</b></td><td class='st-ok'>OK</td><td>3</td><td>2</td><td>29 Dec 2026, 7:08 PM IST</td><td class='err'></td></tr><tr><td><b>Mongabay India</b></td><td class='st-ok'>OK</td><td>20</td><td>0</td><td>29 Dec 2026, 7:08 PM IST</td><td class='err'></td></tr><tr><td><b>Business Standard</b></td><td class='st-fail'>FAILED</td><td>0</td><td>0</td><td>29 Dec 2026, 5:45 AM IST</td><td class='err'>HTTPError: HTTP Error 403: Forbidden [business-standard.com/economy-policy-10201.rss]</td></tr><tr><td><b>Mint</b></td><td class='st-ok'>OK</td><td>35</td><td>1</td><td>29 Dec 2026, 7:08 PM IST</td><td class='err'></td></tr><tr><td><b>RBI</b></td><td class='st-ok'>OK</td><td>10</td><td>4</td><td>29 Dec 2026, 7:08 PM IST</td><td class='err'></td></tr><tr><td><b>MEA</b></td><td class='st-warn'>PARTIAL</td><td>47</td><td>0</td><td>29 Dec 2026, 7:08 PM IST</td><td class='err'>1/1 fallback feed(s) OK - main feed blocked · HTTPError: HTTP Error 403: Forbidden</td></tr><tr><td><b>ISRO</b></td><td class='st-ok'>OK</td><td>25</td><td>0</td><td>29 Dec 2026, 7:08 PM IST</td><td class='err'>25 press releases</td></tr><tr><td><b>InsightsIAS</b></td><td class='st-ok'>OK</td><td>5</td><td>0</td><td>29 Dec 2026, 7:08 PM IST</td><td class='err'></td></tr><tr><td><b>ForumIAS</b></td><td class='st-ok'>OK</td><td>10</td><td>6</td><td>29 Dec 2026, 7:08 PM IST</td><td class='err'></td></tr><tr><td><b>Civilsdaily</b></td><td class='st-ok'>OK</td><td>10</td><td>0</td><td>29 Dec 2026, 7:08 PM IST</td><td class='err'></td></tr></tbody></table></div><div class='sync-note'>Fetched = items returned by this run. New = items added to the wire today. No fetched item is deleted: older items stay in the archive and in Full Wire for their day.</div></div></details><button type='button' id='sync-now' class='sync-now' data-endpoint='' data-issue='https://github.com/ishrawat/upsc-news/issues/new?title=sync%3A%20update&amp;body=Click%20%22Submit%20new%20issue%22%20to%20refresh%20the%20site%20now.%20This%20issue%20closes%20by%20itself.' data-status='../sync/status.json' data-updated='2026-12-29T19:08:54+05:30'>Sync now</button><span class='sync-msg' id='sync-msg' role='status' aria-live='polite'></span></div><script>(function(){
+  var btn=document.getElementById('sync-now');
+  if(!btn) return;
+  var endpoint=btn.getAttribute('data-endpoint')||'';
+  var issue=btn.getAttribute('data-issue')||'';
+  var statusUrl=btn.getAttribute('data-status')||'sync/status.json';
+  var msg=document.getElementById('sync-msg');
+  var current=btn.getAttribute('data-updated')||'';
+  var timer=null, deadline=0, busy=false, autoShown=false;
+  function setMsg(t){ if(msg) msg.textContent=t||''; }
+  function loadStatus(cb){
+    fetch(statusUrl+'?t='+Date.now(),{cache:'no-store'})
+      .then(function(r){ return r.ok?r.json():null; })
+      .then(function(j){ if(j&&j.updated_iso) cb(j); })
+      .catch(function(){});
+  }
+  function stop(text){
+    if(timer){ clearInterval(timer); timer=null; }
+    busy=false; btn.disabled=false; btn.textContent='Sync now';
+    if(text) setMsg(text);
+  }
+  function poll(){
+    if(Date.now()>deadline){
+      stop('This is taking longer than usual. Refresh the page in a few minutes.');
+      return;
+    }
+    loadStatus(function(j){
+      if(j.updated_iso!==current){
+        setMsg('New edition ready. Reloading…'); stop('');
+        setTimeout(function(){ location.reload(); },900);
+      }
+    });
+  }
+  btn.addEventListener('click',function(){
+    if(busy) return;
+    busy=true; autoShown=false; btn.disabled=true; btn.textContent='Syncing…'; setMsg('');
+    deadline=Date.now()+600000;
+    if(endpoint){
+      setMsg('Starting sync…');
+      fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'sync'})})
+        .then(function(r){ return r.json().catch(function(){return {};}).then(function(j){ return {ok:r.ok,j:j}; }); })
+        .then(function(res){
+          if(!res.ok||res.j.ok===false){
+            stop('Sync could not start. '+((res.j&&res.j.error)||'Please try again in a minute.'));
+            return;
+          }
+          setMsg('Sync started. New items usually arrive in 2–4 minutes…');
+          timer=setInterval(poll,10000);
+        })
+        .catch(function(){ stop('Sync could not start. Check your connection and try again.'); });
+    } else if(issue){
+      window.open(issue,'_blank','noopener');
+      setMsg('GitHub opened in a new tab. Click “Submit new issue” there to start the sync.');
+      timer=setInterval(poll,10000);
+    } else {
+      stop('Sync button is not set up yet. See README.');
+    }
+  });
+  setInterval(function(){
+    if(busy||autoShown||document.hidden) return;
+    loadStatus(function(j){
+      if(busy||autoShown||j.updated_iso===current||!msg) return;
+      autoShown=true;
+      msg.textContent='New edition is ready. ';
+      var a=document.createElement('a');
+      a.href='#'; a.textContent='Refresh';
+      a.addEventListener('click',function(e){ e.preventDefault(); location.reload(); });
+      msg.appendChild(a);
+    });
+  },180000);
+})()</script>
 <nav><a href='../index.html'>Today</a><a href='../pib.html'>PIB</a><a href='../insights.html'>Insights</a><a href='../quiz.html'>Quiz</a><a href='../archive/index.html'>Archive</a></nav>
 </header>
 <div class='layout'><main class='main'>
