@@ -1,0 +1,181 @@
+{
+"date": "2026-12-28",
+"url": "https://www.insightsonindia.com/2026/12/28/upsc-current-affairs-quiz-28-december-2026-daily-prelims-quiz/",
+"quiz_id": "556",
+"title": "UPSC Current Affairs Quiz : 28 December 2026",
+"time_limit": 960,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>A sitting member of the Lok Sabha belonging to the ruling political party, who does not hold any ministerial position, submits a notice to introduce a Bill on clean drinking water. Which one of the following correctly describes the status of the Bill?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>It is classified as a Government Bill if endorsed by the parliamentary party of the ruling party.</p>",
+"b": "<p>It requires prior approval of the Union Cabinet before its introduction.</p>",
+"c": "<p>It is treated as a Private Member’s Bill irrespective of the political affiliation of the member.</p>",
+"d": "<p>Its classification depends on whether its implementation involves expenditure from the Consolidated Fund of India.</p>",
+"ans": "c",
+"expl": "<ul>\n<li>A <strong>private member</strong> is a member of either House of Parliament who is not a Minister. The Lok Sabha Rules define the term by reference to the office held by the member.</li>\n<li>The Bill is therefore a <strong>Private Member’s Bill</strong>. A legislator belonging to the ruling party can introduce such a Bill, as can an opposition member or an independent member.</li>\n<li>A Minister introduces a Government Bill on behalf of the government. Support from the ruling party, endorsement by a Minister or overlap with an existing government programme does not by itself change the classification of a proposal introduced by a private member.</li>\n<li>Cabinet approval is not a general prerequisite for introducing a Private Member’s Bill. Separate constitutional requirements may apply depending on its contents. For instance, certain financial proposals require the President’s recommendation before introduction. The subject of drinking water alone does not establish whether such a requirement applies.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to India’s Carbon Credit Trading Scheme (CCTS) and the United Kingdom’s Emissions Trading Scheme (ETS), consider the following statements:</p>",
+"parts": [
+"<p>India’s compliance mechanism prescribes emission intensity targets per unit of output.</p>",
+"<p>The United Kingdom’s trading system places an overall cap on emission allowances for covered activities.</p>",
+"<p>India’s mechanism uses tradable emission allowances, whereas the United Kingdom issues Carbon Credit Certificates to entities outperforming their emission intensity targets.</p>"
+],
+"prompt": "<p>How many of the statements given above are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> Under the compliance mechanism of India’s Carbon Credit Trading Scheme, an obligated entity receives a target expressed in terms of greenhouse gas emissions per unit of equivalent product.</li>\n<li>An installation can reduce emissions per tonne of output while increasing its total emissions. This happens when production grows sufficiently to outweigh the improvement in emissions intensity.</li>\n<li><strong>Statement 2 is correct.</strong> The United Kingdom Emissions Trading Scheme sets an overall cap on allowances for covered activities. Operators must surrender enough allowances to cover their verified emissions for each compliance period. Trading allows individual operators to acquire additional allowances from other participants.</li>\n<li><strong>Statement 3 is incorrect.</strong> In India, an entity that performs better than its assigned intensity target may receive Carbon Credit Certificates. An entity that misses its target must surrender certificates to meet the shortfall. The British scheme uses allowances, each representing one tonne of carbon dioxide equivalent.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the classical dance-drama tradition of Kathakali, consider the following statements:</p>",
+"parts": [
+"<p>Its dramatic scripts, known as Attakathas, draw primarily from Buddhist Jataka tales.</p>",
+"<p>Performers rely extensively on hand gestures codified in the Hastalakshana Deepika and facial expressions.</p>",
+"<p>The Mizhavu and Maddalam constitute the principal percussion instruments of its traditional musical ensemble.</p>"
+],
+"prompt": "<p>Which of the statements given above is/are correct?</p>",
+"a": "<p>2 only</p>",
+"b": "<p>1 and 2 only</p>",
+"c": "<p>2 and 3 only</p>",
+"d": "<p>1 and 3 only</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect.</strong> Kathakali is a classical form of dance drama from Kerala. Its dramatic texts, called Attakathas, draw extensively on the Ramayana, the Mahabharata and the Puranas. Nalacharitham, for example, retells the story of Nala and Damayanti from the Mahabharata, focusing on their prolonged separation and eventual reunion.</li>\n<li><strong>Statement 2 is correct.</strong> The Hastalakshana Deepika provides an important basis for the hand gestures used in Kathakali. Performers combine these gestures with controlled movements of the eyes, eyebrows and facial muscles to convey meaning and emotion.</li>\n<li>Vocalists sing the verses while the actors interpret them through movement and expression. An actor can elaborate on a brief passage by depicting a character’s changing thoughts and reactions.</li>\n<li><strong>Statement 3 is incorrect.</strong> The principal drums in a traditional Kathakali ensemble are the chenda and maddalam. The chengila, a metal gong, and the ilathalam, a pair of cymbals, help maintain the rhythmic framework.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/Kathakali_.png' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/Kathakali_.png' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>A retired Central Government employee residing in rural Kerala prefers obtaining pension-related information through spoken queries in Malayalam. Under the proposed One Pensioner, One Portal initiative, which one of the following is intended to directly address this requirement?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Bhavishya Portal</p>",
+"b": "<p>Centralised Pension Grievances Redress and Monitoring System</p>",
+"c": "<p>Jeevan Pramaan</p>",
+"d": "<p>BHASHINI-enabled Sankalp Dashboard</p>",
+"ans": "d",
+"expl": "<ul>\n<li>The proposed <strong>Sankalp Dashboard</strong> under One Pensioner, One Portal is designed to support voice interaction in the languages listed in the Eighth Schedule to the Constitution. Malayalam is among these languages.</li>\n<li><strong>BHASHINI</strong> provides language technologies that can support such interaction. Speech recognition converts a spoken query into text. Language processing helps the system interpret the request, while speech synthesis can deliver the response aloud.</li>\n<li>The distinction matters for a pensioner who can speak Malayalam comfortably but finds typing difficult. A translated menu alone would still require the user to navigate the interface and enter information manually.</li>\n<li>Bhavishya supports pension processing and tracking. CPENGRAMS handles pension grievances, while Jeevan Pramaan enables pensioners to submit digital life certificates without appearing in person before a pension disbursing authority. These services address different administrative needs. The government has announced a phased integration plan, with the multilingual dashboard scheduled for a later stage of implementation.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>An attacker misuses a company’s stolen cloud credentials to run expensive large language model workloads, while the associated charges are borne by the company.</p>\n<p>Which one of the following terms best describes this activity?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Cryptojacking</p>",
+"b": "<p>Prompt injection</p>",
+"c": "<p>LLMjacking</p>",
+"d": "<p>Phishing</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>LLMjacking</strong> describes the unauthorised use of another party’s access to a hosted large language model. The legitimate account holder incurs charges for requests made by someone else through the compromised account without the account holder’s informed consent.</li>\n<li>Cloud providers commonly charge for model usage according to the volume of input and output processed. Consequently, a company may face a substantial bill even when its own employees have made few requests.</li>\n<li><strong>Cryptojacking</strong> also involves unauthorised consumption of computing resources. Its distinguishing objective is mining cryptocurrency. In the situation described, the resources are being used to obtain responses from a language model.</li>\n<li><strong>Prompt injection</strong> involves manipulating the instructions a model receives to influence its behaviour. Phishing involves deception to obtain sensitive information or induce an action. Although phishing could explain how credentials were stolen, the question concerns the subsequent misuse of the paid service. That distinction makes LLMjacking the most precise classification.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the functioning of the Indian Parliament, consider the following:</p>\n<table>\n<thead>\n<tr>\n<th>Parliamentary procedure</th>\n<th>Authority</th>\n<th>Procedural effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Adjournment</td>\n<td>Presiding Officer of the House</td>\n<td>Suspends a sitting until a specified time or date</td>\n</tr>\n<tr>\n<td>2. Adjournment sine die of the Lok Sabha</td>\n<td>Speaker of the Lok Sabha</td>\n<td>Ends a sitting without fixing a date for reassembly</td>\n</tr>\n<tr>\n<td>3. Prorogation</td>\n<td>President of India</td>\n<td>Ends a session and causes Bills pending in the Lok Sabha to lapse</td>\n</tr>\n<tr>\n<td>4. Dissolution of the Lok Sabha</td>\n<td>President of India</td>\n<td>Terminates the life of the existing Lok Sabha</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>In how many of the above rows is the given information correctly matched?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>Only three</p>",
+"d": "<p>All four</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Row 1 is correctly matched.</strong> An adjournment suspends a sitting of the House. The presiding officer may announce when the House will meet again, either later that day or on another specified date.</li>\n<li><strong>Row 2 is correctly matched.</strong> When the Speaker adjourns the Lok Sabha sine die, no date is fixed for the next sitting. The Speaker may nevertheless call another sitting before the President prorogues the House.</li>\n<li><strong>Row 3 is incorrectly matched.</strong> Under Article 85, the President may prorogue either House. Prorogation ends a session, but Article 107 expressly protects a pending Bill from lapsing merely because a House has been prorogued.</li>\n<li><strong>Row 4 is correctly matched.</strong> The President may dissolve the Lok Sabha under Article 85. Dissolution ends the life of that House. The Rajya Sabha is a continuing body and is not subject to dissolution. This distinction matters when determining the fate of Bills pending before Parliament.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements:</p>",
+"parts": [
+"<p>Statement I: Autonomous Underwater Vehicles commonly rely on acoustic communication for exchanging information over considerable distances underwater.</p>",
+"<p>Statement II: Conventional radio waves undergo rapid attenuation while travelling through saline oceanic waters.</p>",
+"<p>Statement III: India’s High Endurance Autonomous Underwater Vehicle has demonstrated autonomous navigation using an indigenously developed autopilot.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement II and Statement III are correct and both of them explain Statement I</p>",
+"b": "<p>Both Statement II and Statement III are correct but only one of them explains Statement I</p>",
+"c": "<p>Only one of the Statements II and III is correct and that explains Statement I</p>",
+"d": "<p>Neither Statement II nor Statement III is correct</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement I is correct.</strong> Autonomous underwater vehicles commonly use acoustic signals to exchange information with a support vessel or another submerged platform over appreciable distances. These signals travel through water as pressure waves.</li>\n<li><strong>Statement II is correct and explains Statement I.</strong> Dissolved salts make seawater electrically conductive. Conventional radio signals lose strength rapidly in this medium, limiting their useful range underwater. Sound can travel considerably farther under suitable conditions.</li>\n<li>Acoustic communication also has limitations. Sound travels much more slowly than radio waves travel through air, so exchanging messages over long distances involves a noticeable delay between sending a signal and receiving confirmation.</li>\n<li><strong>Statement III is correct.</strong> During trials in the Arabian Sea, India’s High Endurance Autonomous Underwater Vehicle demonstrated autonomous navigation, guidance and control using an indigenously developed autopilot. This establishes the vehicle’s ability to control its movement independently. It does not explain the physical advantages of acoustic communication underwater.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements:</p>",
+"parts": [
+"<p>Statement I: An INTERPOL Silver Notice does not, by itself, freeze a suspect’s foreign bank accounts.</p>",
+"<p>Statement II: The freezing and confiscation of assets remain subject to the applicable domestic laws of the country concerned.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement I and Statement II are correct and Statement II is the correct explanation for Statement I</p>",
+"b": "<p>Both Statement I and Statement II are correct and Statement II is not the correct explanation for Statement I</p>",
+"c": "<p>Statement I is correct but Statement II is incorrect</p>",
+"d": "<p>Statement I is incorrect but Statement II is correct</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement I is correct.</strong> An INTERPOL Silver Notice enables police authorities to seek information about assets linked to criminal activity. These assets may include bank accounts, real estate, vehicles and interests in businesses.</li>\n<li>A notice can help investigators establish where an asset is located, who controls it and how it is connected to a suspected offence. Identifying an account abroad does not itself prevent the account holder from withdrawing funds.</li>\n<li><strong>Statement II is correct.</strong> The competent authorities of the country where the asset is located must act in accordance with applicable domestic law. They may require a judicial order or a formal request for mutual legal assistance before taking restrictive measures against assets identified through the notice.</li>\n<li><strong>Statement II explains Statement I.</strong> INTERPOL facilitates international police cooperation and information exchange. The power to freeze or confiscate property rests with the competent national authorities, which must follow the relevant legal procedures.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the political and physical geography of Sudan, consider the following statements:</p>",
+"parts": [
+"<p>Sudan shares land boundaries with Uganda and Kenya along its southern frontier.</p>",
+"<p>Khartoum is situated at the confluence of the Blue Nile and the White Nile.</p>",
+"<p>Sudan is the largest country in Africa in terms of area.</p>"
+],
+"prompt": "<p>Which of the statements given above is/are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2 only</p>",
+"c": "<p>2 and 3 only</p>",
+"d": "<p>1 and 3 only</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect.</strong> South Sudan lies between Sudan and the territories of Uganda and Kenya. Both Uganda and Kenya share land boundaries with South Sudan. Neither country shares a land boundary with Sudan.</li>\n<li>Sudan borders Egypt to the north and Libya to the northwest. Chad and the Central African Republic lie to the west and southwest, while Ethiopia and Eritrea lie to the southeast and east respectively.</li>\n<li><strong>Statement 2 is correct.</strong> The White Nile approaches Khartoum from the south, while the Blue Nile flows from the Ethiopian Highlands. Their confluence at Khartoum forms the main Nile, which continues northwards through Sudan into Egypt.</li>\n<li><strong>Statement 3 is incorrect.</strong> Sudan was Africa’s largest country by area before South Sudan became independent in 2011. Algeria subsequently became the largest country in Africa.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/sudan_8.jpg' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/sudan_8.jpg' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the political and physical geography of Sudan, consider the following statements:</p>",
+"parts": [
+"<p>Sudan shares land boundaries with Uganda and Kenya along its southern frontier.</p>",
+"<p>Khartoum is situated at the confluence of the Blue Nile and the White Nile.</p>",
+"<p>Sudan is the largest country in Africa in terms of area.</p>"
+],
+"prompt": "<p>Which of the statements given above is/are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2 only</p>",
+"c": "<p>2 and 3 only</p>",
+"d": "<p>1 and 3 only</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect.</strong> South Sudan lies between Sudan and the territories of Uganda and Kenya. Both Uganda and Kenya share land boundaries with South Sudan. Neither country shares a land boundary with Sudan.</li>\n<li>Sudan borders Egypt to the north and Libya to the northwest. Chad and the Central African Republic lie to the west and southwest, while Ethiopia and Eritrea lie to the southeast and east respectively.</li>\n<li><strong>Statement 2 is correct.</strong> The White Nile approaches Khartoum from the south, while the Blue Nile flows from the Ethiopian Highlands. Their confluence at Khartoum forms the main Nile, which continues northwards through Sudan into Egypt.</li>\n<li><strong>Statement 3 is incorrect.</strong> Sudan was Africa’s largest country by area before South Sudan became independent in 2011. Algeria subsequently became the largest country in Africa.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/sudan_8.jpg' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/sudan_8.jpg' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to Private Members’ Bills in the Indian Parliament, consider the following statements:</p>",
+"parts": [
+"<p>An ordinary Private Member’s Bill originating in the Rajya Sabha requires prior approval of the Lok Sabha before its introduction.</p>",
+"<p>The Rules of Procedure of the Lok Sabha ordinarily prescribe seven days’ advance notice for introducing a Private Member’s Bill.</p>",
+"<p>The first two and a half hours of a Friday sitting of the Lok Sabha are ordinarily reserved for private members’ business.</p>"
+],
+"prompt": "<p>How many of the statements given above are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect.</strong> Private members can introduce ordinary Bills in either House of Parliament. Restrictions on the House in which certain Bills may originate arise from constitutional provisions governing their subject matter.</li>\n<li><strong>Statement 2 is incorrect.</strong> Under Rule 65 of the Lok Sabha Rules of Procedure, a private member ordinarily gives one month’s notice of a motion for leave to introduce a Bill. The Speaker may permit a shorter notice period for the introduction of a Bill.</li>\n<li><strong>Statement 3 is incorrect.</strong> Rule 26 ordinarily reserves the last two and a half hours of a Friday sitting for private members’ business. The Speaker may make alternative arrangements in accordance with the rules.</li>\n<li>Private members’ business includes both Bills and resolutions. Different Fridays may be allotted to these categories. Consequently, the allocation of time for private members’ business does not guarantee that a particular Bill will be discussed on that Friday.</li>\n</ul>\n<p>&nbsp;</p>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}

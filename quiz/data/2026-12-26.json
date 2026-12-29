@@ -1,0 +1,166 @@
+{
+"date": "2026-12-26",
+"url": "https://www.insightsonindia.com/2026/12/26/upsc-current-affairs-quiz-26-december-2026-daily-prelims-quiz/",
+"quiz_id": "552",
+"title": "UPSC Current Affairs Quiz : 26 December 2026",
+"time_limit": 960,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>With reference to Geographical Indications (GIs), recently in the news in the context of Nagauri Paan Methi, consider the following statements:</p>",
+"parts": [
+"<p>An association representing the interests of producers can apply for GI registration.</p>",
+"<p>A registered GI can be commercially licensed with the consent of the registered proprietor.</p>",
+"<p>GI registration can be renewed for successive periods of ten years.</p>",
+"<p>The TRIPS Agreement provides additional protection to geographical indications identifying wines and spirits.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2, 3 and 4 only</p>",
+"c": "",
+"d": "<p>1, 3 and 4 only</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> A geographical indication identifies goods whose quality, reputation or other characteristic is linked to their geographical origin. An association representing producers can apply for registration on their behalf. Nagauri Paan Methi is registered in India for an agricultural product associated with Rajasthan.</li>\n<li><strong>Statement 2 is incorrect.</strong> Section 24 of the Indian GI Act prohibits licensing, assignment, transfer, pledging and mortgaging of rights in a registered indication. A producer seeking recognition as an authorised user must follow the statutory registration procedure.</li>\n<li><strong>Statement 3 is correct.</strong> Registration lasts for ten years. The registered proprietor may apply for renewal for successive periods of ten years on payment of the prescribed fee.</li>\n<li><strong>Statement 4 is correct.</strong> Article 22 of the TRIPS Agreement provides general protection against misleading use and unfair competition. Article 23 gives wines and spirits additional protection even where the true origin is indicated, subject to specified exceptions.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>A firm packs fenugreek grown outside Rajasthan in Nagaur and misleadingly markets it as ‘Nagauri Paan Methi’. Meanwhile, local farmers exchange unbranded seeds harvested from a protected plant variety. Which one of the following correctly describes the legal position in India?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>The firm infringes the registered GI, while farmers retain their right to exchange seeds.</p>",
+"b": "<p>The firm can use the GI since packing takes place within the designated region.</p>",
+"c": "<p>Both activities require prior authorisation from the respective registered rights holders.</p>",
+"d": "<p>The firm can obtain a commercial GI licence, while farmers can exchange seeds only with registered growers.</p>",
+"ans": "a",
+"expl": "<ul>\n<li>The firm misleads buyers about where the fenugreek was grown. Under <strong>Section 22 of the Geographical Indications of Goods Act</strong>, an unauthorised person infringes a registered indication by presenting goods in a manner that misleads consumers about their geographical origin.</li>\n<li>Packing the produce in Nagaur does not change its place of cultivation. The firm cannot acquire the right to use the registered name through a private licence from the registered proprietor.</li>\n<li><strong>Section 39 of the Protection of Plant Varieties and Farmers’ Rights Act</strong> permits farmers to save, sow, resow, exchange and share seed harvested from a protected variety. Farmers may also sell their farm produce, including seed, subject to a restriction on selling branded seed of the protected variety.</li>\n<li>The farmers are exchanging unbranded seed from their own harvest. Their exchange remains permissible. Registration of a geographical indication does not itself establish that a plant variety has been separately registered.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the Research, Development and Innovation (RDI) Scheme and the Technology Development Board (TDB), consider the following statements:</p>",
+"parts": [
+"<p>The RDI Scheme operates through a Special Purpose Fund established within the Anusandhan National Research Foundation.</p>",
+"<p>The Technology Development Board is a statutory body that promotes the commercialisation of indigenous technology.</p>",
+"<p>Financial assistance under the RDI Scheme is confined to debt financing, excluding equity participation.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> The Research, Development and Innovation Scheme uses a financing structure with two levels. A Special Purpose Fund within the Anusandhan National Research Foundation holds the funds and allocates them to approved fund managers.</li>\n<li><strong>Statement 2 is correct.</strong> Parliament provided for the Technology Development Board through the Technology Development Board Act, 1995. Its mandate includes helping Indian enterprises commercialise indigenous technology and adapt imported technology for wider domestic use.</li>\n<li><strong>Statement 3 is incorrect.</strong> The scheme allows fund managers to provide equity financing, particularly to Indian startups. They can also extend loans at low or zero interest rates over long periods.</li>\n<li>The distinction matters for technology companies because developing a working prototype into a commercially viable product can take years. A loan requires repayment even when it carries no interest. Equity financing gives the investor an ownership stake and allows the enterprise to develop without immediate debt repayments.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Consider the following statements regarding the development of higher education in colonial India:</p>",
+"parts": [
+"<p>Statement I: Banaras Hindu University was established with the objective of combining modern scientific education with Indian intellectual traditions.</p>",
+"<p>Statement II: Madan Mohan Malaviya served as Vice-Chancellor of Banaras Hindu University.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement I and Statement II are correct and Statement II explains Statement I.</p>",
+"b": "<p>Both Statement I and Statement II are correct but Statement II does not explain Statement I.</p>",
+"c": "<p>Statement I is correct but Statement II is incorrect.</p>",
+"d": "<p>Statement I is incorrect but Statement II is correct.</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement I is correct.</strong> Madan Mohan Malaviya envisaged Banaras Hindu University as a place where students could study India’s intellectual traditions alongside modern science and technology. The university’s educational objectives included the study of Sanskrit and Indian literature as well as scientific and technical education.</li>\n<li>The <strong>Banaras Hindu University Act of 1915</strong> provided for a teaching and residential university at Banaras. The institution was established in 1916. Its educational aims formed part of the founding project.</li>\n<li><strong>Statement II is also correct.</strong> Malaviya subsequently served as Vice-Chancellor of the university. He assumed that office in 1919 and helped guide the institution during its formative years.</li>\n<li>The sequence is important. Malaviya’s later appointment placed him in a position to implement the educational programme. The reasons for combining different traditions of learning are found in his earlier educational proposals. The appointment itself therefore does not explain the founding objective described in Statement I.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Which one of the following countries lies to the east of Cuba, across the Windward Passage?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Jamaica</p>",
+"b": "<p>Mexico</p>",
+"c": "<p>Dominican Republic</p>",
+"d": "<p>Haiti</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Haiti</strong> lies immediately to the east of Cuba, across the Windward Passage. It occupies the western portion of the island of Hispaniola, while the Dominican Republic occupies its eastern portion.</li>\n<li>The <strong>Windward Passage</strong> is an important maritime passage connecting the Atlantic Ocean with the Caribbean Sea. It separates the eastern tip of Cuba from the northwestern coast of Haiti.</li>\n<li><strong>Jamaica</strong> lies to the south of Cuba in the Caribbean Sea. Both Jamaica and Cuba form part of the Greater Antilles, along with Hispaniola and Puerto Rico.</li>\n<li><strong>Mexico’s Yucatán Peninsula</strong> lies to the west of Cuba. The Yucatán Channel separates the two and connects the Caribbean Sea with the Gulf of Mexico.</li>\n<li>The <strong>Dominican Republic</strong> lies farther east of Cuba, beyond Haiti. Although it shares the island of Hispaniola with Haiti, its territory does not directly face Cuba across the Windward Passage, making Haiti the correct geographical choice among the given options.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/cuba_3.png' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/cuba_3.png' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>An ordinary Bill is pending in the Lok Sabha when the House is adjourned sine die. Subsequently, the President prorogues the House. Which one of the following correctly describes the constitutional position of the Bill?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>It lapses unless the Speaker directs its restoration in the next session.</p>",
+"b": "<p>It survives only if it has already been referred to a parliamentary committee.</p>",
+"c": "<p>It remains pending and may be taken up in a subsequent session.</p>",
+"d": "<p>It must be reintroduced, although the earlier stages of consideration remain valid.</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Adjournment sine die</strong> means that the presiding officer ends a sitting without fixing a date for the next sitting. The expression concerns when the House will meet again. It does not determine whether a pending Bill survives.</li>\n<li><strong>Prorogation</strong> ends a session of Parliament. Under Article 85, the President may prorogue either House. The same Lok Sabha can meet again in a subsequent session and continue its legislative business.</li>\n<li><strong>Article 107(3)</strong> expressly provides that a Bill pending in Parliament does not lapse because of prorogation. The ordinary Bill in the question has already been introduced. It therefore remains pending and can be taken up again without fresh introduction or a special presidential message.</li>\n<li><strong>Dissolution</strong> has a different consequence. Under Article 107(5), a Bill pending in the Lok Sabha ordinarily lapses on dissolution. A Bill pending in the Rajya Sabha that the Lok Sabha has yet to pass survives under Article 107(4).</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to institutions concerned with human rights and access to justice in India, consider the following statements:</p>",
+"parts": [
+"<p>The National Human Rights Commission is a statutory body constituted under the Protection of Human Rights Act, 1993.</p>",
+"<p>The Chairperson of the National Human Rights Commission holds office for five years or until attaining seventy years of age, whichever is earlier.</p>",
+"<p>The Supreme Court Legal Services Committee is chaired by a sitting judge of the Supreme Court.</p>",
+"<p>Both the National Human Rights Commission and the Supreme Court Legal Services Committee were constituted specifically to implement Article 39A of the Constitution.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1, 2 and 3 only</p>",
+"b": "<p>2 and 4 only</p>",
+"c": "<p>1, 3 and 4 only</p>",
+"d": "<p>1 and 3 only</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> Section 3 of the Protection of Human Rights Act, 1993 provides for the constitution of the National Human Rights Commission. The Commission can inquire into complaints of human rights violations and recommend measures to the authorities concerned.</li>\n<li><strong>Statement 2 is incorrect.</strong> Under the amended Section 6, the Chairperson holds office for three years from the date of assuming office or until attaining seventy years of age, whichever is earlier. The earlier provision prescribed five years, subject to the age limit.</li>\n<li><strong>Statement 3 is correct.</strong> Section 3A of the Legal Services Authorities Act, 1987 provides for the Supreme Court Legal Services Committee. A sitting Supreme Court judge chairs this Committee.</li>\n<li><strong>Statement 4 is incorrect.</strong> Article 39A directs the State to promote equal justice and provide free legal aid. The Committee advances this objective. The Commission derives its statutory mandate from separate legislation dealing with human rights protection.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the cost concepts used by the Commission for Agricultural Costs and Prices (CACP), consider the following pairs:</p>\n<table>\n<thead>\n<tr>\n<th>Cost concept</th>\n<th>Components included</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. A2</td>\n<td>Paid-out expenses, including rent paid for leased land</td>\n</tr>\n<tr>\n<td>2. A2 + FL</td>\n<td>Paid-out expenses and the imputed rental value of owned land</td>\n</tr>\n<tr>\n<td>3. C2</td>\n<td>A2 + FL, rental value of owned land and interest on owned fixed capital excluding land</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>How many of the above pairs are correctly matched?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Pair 1 is correctly matched.</strong> A2 includes expenses incurred in cash or kind for cultivation. These include the cost of purchased seeds, fertilisers, hired labour and irrigation, along with rent actually paid for land taken on lease.</li>\n<li><strong>Pair 2 is incorrectly matched.</strong> Adding FL to A2 accounts for the estimated value of unpaid work performed by members of the farming household. The rental value of land owned by the farmer enters the calculation at a different stage.</li>\n<li><strong>Pair 3 is correctly matched.</strong> C2 includes A2 and the imputed value of family labour. It also includes the rental value of owned land and interest on owned fixed capital other than land.</li>\n<li>Consider a farmer cultivating an owned plot alongside a leased plot. The rent paid for the leased plot enters A2. The estimated rent forgone by cultivating the owned plot enters C2. This distinction prevents the two costs from being confused.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Researchers have fitted satellite transmitters to Olive Ridley turtles nesting along the Odisha coast. Some of the tagged turtles subsequently move into the waters of neighbouring countries. In this context, consider the following statements:</p>",
+"parts": [
+"<p>Repeated tracking of turtles can help identify marine migratory corridors requiring international cooperation.</p>",
+"<p>The permanent loss of signals from a transmitter near fishing grounds establishes that the turtle has died due to fishing activity.</p>",
+"<p>Comparing turtle movement data with fishing activity can help identify areas of potential bycatch.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>2 and 3 only</p>",
+"c": "<p>2 only</p>",
+"d": "<p>1 and 3 only</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> Satellite transmitters provide successive locations of tagged turtles. When several tracks pass through the same waters at similar times, researchers can identify a possible seasonal migration corridor shared by neighbouring countries.</li>\n<li><strong>Statement 2 is incorrect.</strong> A transmitter may stop sending signals because its battery has failed, the tag has detached or the turtle has died. The last recorded position alone cannot establish which event occurred or whether the turtle was caught in a trawl.</li>\n<li>Even if transmissions cease near fishing grounds, researchers need supporting evidence before attributing deaths to fishing gear. Reports from observers aboard fishing vessels and examinations of recovered carcasses can help assess that possibility.</li>\n<li><strong>Statement 3 is correct.</strong> Comparing turtle movements with the location and timing of fishing activity helps identify places where encounters are more likely. Authorities can use this information to focus inspections and coordinate seasonal protection measures across maritime boundaries.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the selection and appointment of the United Nations Secretary-General, consider the following statements:</p>",
+"parts": [
+"<p>The right to nominate candidates is restricted to the permanent members of the Security Council.</p>",
+"<p>The appointment of the Secretary-General requires a two-thirds majority in the General Assembly in every case.</p>",
+"<p>Interactive dialogues allow Member States to examine the qualifications and priorities of candidates.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement 1 is incorrect.</strong>Under the current selection procedure, any United Nations Member State may nominate a candidate, either individually or jointly with other Member States. The five permanent members of the Security Council have no exclusive right to nominate candidates.</li>\n<li><strong>Article 97 of the UN Charter</strong>assigns different roles to the two principal organs. The Security Council recommends a candidate, and the General Assembly makes the appointment. A permanent member can block a recommendation by exercising its veto.</li>\n<li><strong>Statement 2 is incorrect.</strong>If the General Assembly votes on the appointment, a simple majority of members present and voting is sufficient unless the Assembly decides to require a two-thirds majority. Appointment by acclamation is possible.</li>\n<li><strong>Statement 3 is correct.</strong>Interactive dialogues allow Member States to question candidates about their experience, leadership and priorities. Candidates present their vision for the United Nations and explain how they would address major international challenges.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}
