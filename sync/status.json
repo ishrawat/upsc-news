@@ -1,24 +1,22 @@
 {
-"updated_ist": "30 Dec 2026, 3:20 AM IST",
-"updated_iso": "2026-12-30T03:20:53+05:30",
+"updated_ist": "30 Dec 2026, 4:18 PM IST",
+"updated_iso": "2026-12-30T16:18:41+05:30",
 "day": "2026-12-30",
 "overall": "warn",
-"sources_ok": 11,
+"sources_ok": 13,
 "sources_total": 14,
 "sources": [
 {
 "id": "pib",
 "name": "PIB",
-"state": "FAILED",
-"ok": false,
-"fetched": 0,
-"new": 0,
-"errors": [
-"PIB page had no press releases"
-],
-"note": "PIB fetch failed",
-"ms": 6655,
-"last_ok_ist": "29 Dec 2026, 7:08 PM IST",
+"state": "OK",
+"ok": true,
+"fetched": 36,
+"new": 36,
+"errors": [],
+"note": "36 releases (2 without publish time)",
+"ms": 23676,
+"last_ok_ist": "30 Dec 2026, 4:18 PM IST",
 "kind": "official"
 },
 {
@@ -26,12 +24,12 @@
 "name": "The Hindu",
 "state": "OK",
 "ok": true,
-"fetched": 234,
-"new": 62,
+"fetched": 236,
+"new": 104,
 "errors": [],
 "note": "4/4 feeds OK",
-"ms": 684,
-"last_ok_ist": "30 Dec 2026, 3:20 AM IST",
+"ms": 197,
+"last_ok_ist": "30 Dec 2026, 4:18 PM IST",
 "kind": "news"
 },
 {
@@ -40,7 +38,7 @@
 "state": "PARTIAL",
 "ok": true,
 "fetched": 100,
-"new": 26,
+"new": 41,
 "errors": [
 "HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]",
 "HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]",
@@ -48,8 +46,8 @@
 "HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]"
 ],
 "note": "1/7 fallback feed(s) OK - main feed blocked",
-"ms": 28560,
-"last_ok_ist": "30 Dec 2026, 3:20 AM IST",
+"ms": 27826,
+"last_ok_ist": "30 Dec 2026, 4:18 PM IST",
 "kind": "news"
 },
 {
@@ -61,23 +59,21 @@
 "new": 0,
 "errors": [],
 "note": "20 articles",
-"ms": 1702,
-"last_ok_ist": "30 Dec 2026, 3:20 AM IST",
+"ms": 1610,
+"last_ok_ist": "30 Dec 2026, 4:18 PM IST",
 "kind": "analysis"
 },
 {
 "id": "down-to-earth",
 "name": "Down To Earth",
-"state": "FAILED",
-"ok": false,
-"fetched": 0,
-"new": 0,
-"errors": [
-"ValueError: feed had no usable items [downtoearth.org.in/feed]"
-],
+"state": "OK",
+"ok": true,
+"fetched": 5,
+"new": 5,
+"errors": [],
 "note": "",
-"ms": 344,
-"last_ok_ist": "29 Dec 2026, 7:08 PM IST",
+"ms": 226,
+"last_ok_ist": "30 Dec 2026, 4:18 PM IST",
 "kind": "news"
 },
 {
@@ -89,8 +85,8 @@
 "new": 2,
 "errors": [],
 "note": "",
-"ms": 185,
-"last_ok_ist": "30 Dec 2026, 3:20 AM IST",
+"ms": 90,
+"last_ok_ist": "30 Dec 2026, 4:18 PM IST",
 "kind": "news"
 },
 {
@@ -104,7 +100,7 @@
 "HTTPError: HTTP Error 403: Forbidden [business-standard.com/economy-policy-10201.rss]"
 ],
 "note": "",
-"ms": 4896,
+"ms": 4847,
 "last_ok_ist": "29 Dec 2026, 5:45 AM IST",
 "kind": "news"
 },
@@ -114,11 +110,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 35,
-"new": 2,
+"new": 7,
 "errors": [],
 "note": "",
-"ms": 247,
-"last_ok_ist": "30 Dec 2026, 3:20 AM IST",
+"ms": 86,
+"last_ok_ist": "30 Dec 2026, 4:18 PM IST",
 "kind": "news"
 },
 {
@@ -127,11 +123,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 10,
-"new": 3,
+"new": 5,
 "errors": [],
 "note": "",
-"ms": 127,
-"last_ok_ist": "30 Dec 2026, 3:20 AM IST",
+"ms": 5137,
+"last_ok_ist": "30 Dec 2026, 4:18 PM IST",
 "kind": "official"
 },
 {
@@ -139,14 +135,14 @@
 "name": "MEA",
 "state": "PARTIAL",
 "ok": true,
-"fetched": 59,
-"new": 7,
+"fetched": 61,
+"new": 6,
 "errors": [
 "HTTPError: HTTP Error 403: Forbidden"
 ],
 "note": "1/1 fallback feed(s) OK - main feed blocked",
-"ms": 7501,
-"last_ok_ist": "30 Dec 2026, 3:20 AM IST",
+"ms": 5092,
+"last_ok_ist": "30 Dec 2026, 4:18 PM IST",
 "kind": "official"
 },
 {
@@ -158,8 +154,8 @@
 "new": 0,
 "errors": [],
 "note": "25 press releases",
-"ms": 529,
-"last_ok_ist": "30 Dec 2026, 3:20 AM IST",
+"ms": 281,
+"last_ok_ist": "30 Dec 2026, 4:18 PM IST",
 "kind": "official"
 },
 {
@@ -168,11 +164,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 5,
-"new": 0,
+"new": 5,
 "errors": [],
 "note": "",
-"ms": 758,
-"last_ok_ist": "30 Dec 2026, 3:20 AM IST",
+"ms": 3061,
+"last_ok_ist": "30 Dec 2026, 4:18 PM IST",
 "kind": "prep"
 },
 {
@@ -181,11 +177,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 10,
-"new": 7,
+"new": 10,
 "errors": [],
 "note": "",
-"ms": 2120,
-"last_ok_ist": "30 Dec 2026, 3:20 AM IST",
+"ms": 1922,
+"last_ok_ist": "30 Dec 2026, 4:18 PM IST",
 "kind": "prep"
 },
 {
@@ -197,17 +193,17 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 1354,
-"last_ok_ist": "30 Dec 2026, 3:20 AM IST",
+"ms": 85,
+"last_ok_ist": "30 Dec 2026, 4:18 PM IST",
 "kind": "prep"
 }
 ],
 "pib": {
 "enabled": true,
-"today": false,
-"day": "2026-12-29",
-"count": 79,
-"last_ok_ist": "29 Dec 2026, 7:08 PM IST"
+"today": true,
+"day": "2026-12-30",
+"count": 36,
+"last_ok_ist": "30 Dec 2026, 4:18 PM IST"
 },
 "llm": {
 "enabled": true,
@@ -222,5 +218,5 @@
 "mode": "fallback",
 "stories_today": 0
 },
-"wire_items_today": 109
+"wire_items_today": 330
 }

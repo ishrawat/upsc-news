@@ -1,0 +1,164 @@
+{
+"date": "2026-12-29",
+"url": "https://www.insightsonindia.com/2026/12/29/upsc-current-affairs-quiz-29-december-2026-daily-prelims-quiz/",
+"quiz_id": "560",
+"title": "UPSC Current Affairs Quiz : 29 December 2026",
+"time_limit": 960,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>A scheduled commercial bank suffers a network breach after attackers compromise a routine software update distributed by a third-party vendor. Subsequently, the attackers encrypt files on branch servers and demand cryptocurrency to restore access.</p>\n<p>Which one of the following pairs of cyber threats best describes this sequence?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Phishing followed by ransomware</p>",
+"b": "<p>Supply chain attack followed by distributed denial of service</p>",
+"c": "<p>Supply chain attack followed by ransomware</p>",
+"d": "<p>Insider attack followed by data extortion</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>The first stage is a software supply chain attack.</strong> The bank receives malicious code through an update distributed by a trusted vendor. The attackers have compromised a product before it reaches the organisation that uses it.</li>\n<li><strong>The second stage is ransomware.</strong> The attackers encrypt files on branch servers and demand payment to restore access. The demand for payment in exchange for restoring access distinguishes this incident from several other forms of disruption.</li>\n<li><strong>Phishing</strong> typically involves a deceptive message that induces a recipient to disclose information or perform an unsafe action. The question specifies that the vendor distributed the compromised update through its normal channel.</li>\n<li>A <strong>distributed denial of service attack</strong> disrupts availability by overwhelming a service with traffic or requests. A data extortion attack can involve a threat to publish stolen records. Here, the attackers demand payment specifically for unlocking the encrypted files. Payment in cryptocurrency is incidental to classification.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to energy storage technologies in India, consider the following statements:</p>",
+"parts": [
+"<p>Pumped hydro storage converts surplus electricity into gravitational potential energy using elevated reservoirs.</p>",
+"<p>Lithium-ion battery storage involves greater dependence on imported lithium than conventional pumped hydro storage.</p>",
+"<p>The availability of existing reservoirs makes the suitability of pumped hydro storage largely independent of local topography.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> A pumped storage plant uses electricity to move water from a lower reservoir to an upper reservoir. Raising the water increases its gravitational potential energy. When demand rises, water flows downhill through turbines that drive generators.</li>\n<li><strong>Statement 2 is correct.</strong> Lithium ion batteries use lithium compounds in their cells. India relies on imports for much of its lithium supply. A conventional pumped storage plant stores energy by raising water and therefore has no corresponding requirement for lithium in its storage medium.</li>\n<li><strong>Statement 3 is incorrect.</strong> Even when both reservoirs already exist, the difference in their water levels determines how much energy a given volume of water can store. Engineers must also assess the route connecting the reservoirs.</li>\n<li>Battery installations require suitable land, safety arrangements and grid access. Their operation, however, does not depend on a difference in elevation between two sites. This gives developers greater flexibility.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the Pradhan Mantri Rashtriya Bal Puraskar (PMRBP), consider the following statements:</p>",
+"parts": [
+"<p>Eligible children who are Indian citizens residing in India may nominate themselves through the Rashtriya Puraskar Portal.</p>",
+"<p>The selection committee is chaired by the Union Minister for Women and Child Development.</p>",
+"<p>Achievements occurring within five years preceding the last date for receiving nominations are eligible for consideration.</p>"
+],
+"prompt": "<p>Which of the statements given above is/are correct?</p>",
+"a": "<p>1 only</p>",
+"b": "<p>1 and 2 only</p>",
+"c": "<p>2 and 3 only</p>",
+"d": "<p>3 only</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> The Ministry of Women and Child Development permits eligible children to nominate themselves through the Rashtriya Puraskar Portal. For the 2026 award, applicants had to be Indian citizens residing in India and above five years of age but no older than eighteen on 31 July 2026.</li>\n<li><strong>Statement 2 is incorrect.</strong> The Secretary of the Ministry of Women and Child Development chairs the committee that recommends children for the award. The President of India confers the award on the selected children.</li>\n<li><strong>Statement 3 is incorrect.</strong> The qualifying act, contribution or achievement must fall within the two years preceding the closing date for nominations. An achievement completed three years before that date would fall outside the prescribed period.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the statutory oversight of railway safety in India, consider the following statements:</p>",
+"parts": [
+"<p>Statement I: The Commission of Railway Safety functions under the administrative control of the Ministry of Railways.</p>",
+"<p>Statement II: A Commissioner of Railway Safety is responsible for inspecting railway lines to determine their fitness for opening to passenger traffic and reporting the findings to the Central Government.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement I and Statement II are correct and Statement II explains Statement I.</p>",
+"b": "<p>Both Statement I and Statement II are correct but Statement II does not explain Statement I.</p>",
+"c": "<p>Statement I is correct but Statement II is incorrect.</p>",
+"d": "<p>Statement I is incorrect but Statement II is correct.</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Statement I is incorrect.</strong> The Commission of Railway Safety functions under the administrative control of the Ministry of Civil Aviation. The Ministry of Railways is responsible for the operation of Indian Railways. This administrative separation allows the Commission to scrutinise safety matters independently of the railway operator.</li>\n<li><strong>Statement II is correct.</strong> Section 6 of the Railways Act, 1989, requires a Commissioner of Railway Safety to inspect a railway, including the track and associated structures, to determine whether it is fit to carry passengers and to report the findings to the Central Government as prescribed.</li>\n<li>The Commissioner also conducts inquiries into railway accidents when required under the Act. These duties cover both preventive inspection and examination of accidents that have already occurred.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the western hoolock gibbon and its habitat in India, consider the following statements:</p>",
+"parts": [
+"<p>Western hoolock gibbons typically form small territorial family groups consisting of pair-bonded adults and their offspring.</p>",
+"<p>Their ability to undertake terrestrial movement makes them relatively less vulnerable to discontinuities in the forest canopy.</p>",
+"<p>Hollongapar Gibbon Wildlife Sanctuary supports western hoolock gibbons alongside the Bengal slow loris.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>1 and 3 only</p>",
+"c": "<p>2 and 3 only</p>",
+"d": "<p>1, 2 and 3</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> Western hoolock gibbons typically live in small family groups consisting of an adult pair and their offspring. Their loud calls help neighbouring groups locate one another and maintain territorial boundaries in dense forest.</li>\n<li><strong>Statement 2 is incorrect.</strong> Western hoolock gibbons spend most of their time in trees. They commonly move by swinging from branch to branch using their long arms, a form of locomotion called brachiation. Even a narrow break in the canopy can restrict movement between adjoining forest patches.</li>\n<li><strong>Statement 3 is correct.</strong> Hollongapar Gibbon Wildlife Sanctuary in the Jorhat district of Assam supports both the western hoolock gibbon and the Bengal slow loris. The latter is a nocturnal primate.</li>\n<li>A railway line divides the sanctuary. The Wildlife Institute of India has studied canopy bridges here to help gibbons cross the gap without having to descend to the ground, where they are vulnerable to predators.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Which one of the following communities is covered under the Andaman and Nicobar Islands (Protection of Aboriginal Tribes) Regulation, 1956, but is not classified as a Particularly Vulnerable Tribal Group (PVTG)?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Great Andamanese</p>",
+"b": "<p>Shompen</p>",
+"c": "<p>Onges</p>",
+"d": "<p>Nicobarese</p>",
+"ans": "d",
+"expl": "<ul>\n<li>The <strong>Shompen</strong> live on Great Nicobar Island and are among the communities expressly covered by the Andaman and Nicobar Islands (Protection of Aboriginal Tribes) Regulation, 1956. The Ministry of Tribal Affairs also lists them as a Particularly Vulnerable Tribal Group.</li>\n<li>The <strong>Nicobarese</strong> also come within the definition of an aboriginal tribe under the Regulation. However, they do not appear on the Ministry’s list of Particularly Vulnerable Tribal Groups for the Union Territory. The Nicobarese are therefore the correct choice here.</li>\n<li>The other four island communities on that list are the <strong>Great Andamanese, Jarawas, Onges and Sentinelese. </strong>Together with the Shompen, they account for five of the six communities named in the Regulation.</li>\n<li>The Regulation empowers the administration to declare reserved areas and regulate entry into them. The scope of this legal protection cannot be determined simply by consulting the list of Particularly Vulnerable Tribal Groups. These classifications serve different purposes.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the Reserve Bank of India’s cybersecurity directions for commercial banks, consider the following statements:</p>",
+"parts": [
+"<p>Statement I: Commercial banks are required to report cyber incidents through DAKSH even when no immediate monetary loss occurs.</p>",
+"<p>Statement II: The Reserve Bank of India defines a cyber incident on the basis of its adverse impact on the cybersecurity of an information asset, irrespective of whether it results from malicious activity.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement I and Statement II are correct and Statement II explains Statement I.</p>",
+"b": "<p>Both Statement I and Statement II are correct but Statement II does not explain Statement I.</p>",
+"c": "<p>Statement I is correct but Statement II is incorrect.</p>",
+"d": "<p>Statement I is incorrect but Statement II is correct.</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement I is correct.</strong> Under the Reserve Bank of India’s 2026 cybersecurity directions for commercial banks, a covered bank must report a cyber incident through DAKSH within six hours of detection. The reporting period begins when the bank detects the incident.</li>\n<li><strong>Statement II is correct.</strong> The directions define a cyber incident as an event that adversely affects the cybersecurity of an information asset. The event may arise from malicious activity or from an unintended action.</li>\n<li>For example, an accidental change in access permissions could expose confidential customer records to unauthorised users. The resulting loss of confidentiality is a security impact even if every account balance remains unchanged.</li>\n<li><strong>Statement II explains Statement I.</strong> Since the definition turns on the adverse effect on an information asset, the bank need not establish that money was stolen before reporting the incident. Waiting for confirmation of fraud could delay reporting beyond the prescribed reporting period.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the Tenth Schedule of the Constitution of India, consider the following statements:</p>",
+"parts": [
+"<p>An independently elected member incurs disqualification upon joining any political party after election.</p>",
+"<p>A nominated member who was unaffiliated at the time of nomination incurs disqualification upon joining a political party within six months of taking their seat.</p>",
+"<p>For the purposes of the merger exemption, at least two-thirds of the members of the legislature party concerned must agree to the merger.</p>",
+"<p>A Speaker who gives up membership of a political party upon election to that office and remains unaffiliated during the tenure is protected from disqualification upon rejoining the original party after leaving office.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1, 2 and 3 only</p>",
+"b": "<p>1, 3 and 4 only</p>",
+"c": "<p>2 and 4 only</p>",
+"d": "<p>2, 3 and 4 only</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> Paragraph 2(2) disqualifies a member elected as an independent if that member joins a political party after the election. The period of six months for nominated members does not apply to independents.</li>\n<li><strong>Statement 2 is incorrect.</strong> Under Paragraph 2(3), a nominated member who was unaffiliated on nomination may join a party within six months of taking the seat. Joining a party after that period attracts disqualification.</li>\n<li><strong>Statement 3 is correct.</strong> Paragraph 4 requires at least two-thirds of the members of the legislature party concerned to agree to the merger. The relevant group comprises that party’s members in the House concerned.</li>\n<li><strong>Statement 4 is correct.</strong> Paragraph 5 protects a Speaker who gives up party membership because of election to that office, remains unaffiliated while holding office and rejoins the original party after leaving office. The exemption also covers certain other presiding officers in Parliament and State Legislatures.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>In the context of military command reforms and theatreisation in India, which one of the following best describes the principle of ‘unity of command’?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Different service commanders coordinate their operations towards a common objective while retaining independent operational authority.</p>",
+"b": "<p>A joint planning staff determines operational priorities while individual service headquarters exercise command over their respective forces.</p>",
+"c": "<p>A single commander exercises operational authority over all forces assigned to accomplish a particular mission.</p>",
+"d": "<p>Operational command is allocated among the participating services according to their respective areas of specialisation.</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Unity of command</strong> means that one commander has the authority to direct all forces assigned to a particular mission. The commander is responsible for achieving the objective and can determine how those forces contribute to it.</li>\n<li>In a joint operation, units from the Army, Navy and Air Force may serve under one operational commander while their respective services continue to handle personnel administration, training and other support functions.</li>\n<li><strong>Unity of effort</strong> is a related principle. Separate commanders can coordinate their activities towards a common objective while retaining independent authority over their forces. Such cooperation can exist even without unity of command.</li>\n<li>A common headquarters or a joint planning staff can improve communication and help reconcile competing priorities. Neither arrangement by itself establishes who can issue binding operational orders. The decisive question is whether one commander can direct all the forces assigned to the mission, even when several services are involved.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the National Action for Mechanised Sanitation Ecosystem (NAMASTE), consider the following pairs:</p>\n<table>\n<thead>\n<tr>\n<th>Initiative</th>\n<th>Primary purpose</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Emergency Response Sanitation Units</td>\n<td>Providing capital subsidies for purchasing sanitation vehicles</td>\n</tr>\n<tr>\n<td>2. Swachhta Udyami Yojana</td>\n<td>Facilitating the acquisition of mechanised sanitation equipment</td>\n</tr>\n<tr>\n<td>3. Ayushman Bharat–PMJAY</td>\n<td>Providing compensation for loss of wages during occupational training</td>\n</tr>\n<tr>\n<td>4. Skill development programmes</td>\n<td>Training sanitation workers in the safe operation of cleaning equipment</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>Which of the above pairs are correctly matched?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>1 and 3 only</p>",
+"c": "<p>3 and 4 only</p>",
+"d": "<p>2 and 4 only</p>",
+"ans": "d",
+"expl": "<ul>\n<li><strong>Swachhta Udyami Yojana is the relevant initiative.</strong> Under the National Action for Mechanised Sanitation Ecosystem (NAMASTE), eligible sanitation workers and their groups can receive capital subsidy support for purchasing sanitation equipment and vehicles.</li>\n<li>A capital subsidy reduces the amount that workers must finance to acquire an asset. For example, a group could use the assistance to purchase a suction machine and offer septic tank cleaning services to households or municipal bodies.</li>\n<li>The National Safai Karamcharis Finance and Development Corporation implements NAMASTE. The Ministry of Social Justice and Empowerment and the Ministry of Housing and Urban Affairs jointly oversee the scheme.</li>\n<li><strong>Emergency Response Sanitation Units</strong> coordinate responses to hazardous sanitation situations. Health coverage under Ayushman Bharat provides financial protection against eligible hospitalisation expenses. Training equips workers to operate machinery safely. Each intervention serves a distinct purpose within the broader effort to improve working conditions and reduce workers’ exposure to hazardous waste.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}

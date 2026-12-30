@@ -1,0 +1,160 @@
+{
+"date": "2026-12-30",
+"url": "https://www.insightsonindia.com/2026/12/30/upsc-current-affairs-quiz-30-december-2026-daily-prelims-quiz/",
+"quiz_id": "564",
+"title": "UPSC Current Affairs Quiz : 30 December 2026",
+"time_limit": 960,
+"pos": 2.0,
+"neg": 0.66,
+"questions": [
+{
+"q": "<p>With reference to graduates’ and teachers’ constituencies in India, consider the following statements:</p>",
+"parts": [
+"<p>A person may qualify for enrolment in both graduates’ and teachers’ constituencies simultaneously.</p>",
+"<p>Teaching experience in recognised primary schools qualifies a person for teachers’ constituency enrolment.</p>",
+"<p>Ordinary residence within the respective constituency is required for registration in its electoral roll.</p>"
+],
+"prompt": "<p>Which of the statements given above are correct?</p>",
+"a": "<p>1 and 2 only</p>",
+"b": "<p>1 and 3 only</p>",
+"c": "<p>2 and 3 only</p>",
+"d": "<p>1, 2 and 3</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> Article 171 of the Constitution provides for separate electorates of graduates and teachers in States having Legislative Councils. A person who meets both sets of qualifications may register in both constituencies.</li>\n<li>For example, a graduate teaching in a specified secondary school may apply for inclusion in both rolls. Enrolment in one roll does not automatically secure entry in the other. Applicants must establish eligibility for each separately.</li>\n<li><strong>Statement 2 is incorrect.</strong> The institution must be of a standard at least equivalent to a secondary school. Recognition of a primary school does not satisfy this requirement, even if the teacher holds a postgraduate degree.</li>\n<li><strong>Statement 3 is correct.</strong> Section 27 of the Representation of the People Act, 1950, requires ordinary residence in the constituency concerned. Eligible teachers must have taught for an aggregate of at least three years during the six years immediately preceding the qualifying date.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>A village has provided tap connections to all rural households. However, water supply becomes irregular during summer, and several households receive water containing excessive fluoride. In the context of the Jal Jeevan Mission, which one of the following is the most appropriate assessment?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>The village achieves functional coverage if the prescribed quantity is supplied during the majority of the year.</p>",
+"b": "<p>The village achieves functional coverage if its annual average water supply meets the prescribed quantity.</p>",
+"c": "<p>The village achieves physical coverage but falls short of the prescribed functional service requirements.</p>",
+"d": "<p>The village achieves functional coverage if alternative sources of potable water are available during periods of disruption.</p>",
+"ans": "c",
+"expl": "<ul>\n<li>The <strong>Jal Jeevan Mission</strong> assesses a household tap connection on three aspects of water delivery. Households should receive water in adequate quantity, of the prescribed quality and on a regular basis.</li>\n<li>The village has achieved complete physical coverage because every rural household has a tap connection. The summer interruptions show that households cannot consistently rely on those connections for their water needs.</li>\n<li><strong>Excessive fluoride</strong> constitutes a separate failure of water quality. Even households receiving an adequate volume of water every day would fall short of the prescribed service standards if fluoride concentrations exceeded permissible limits.</li>\n<li>An annual average can conceal seasonal shortages. Abundant supplies during the monsoon may offset summer deficits on paper while families still experience prolonged interruptions. Access to a nearby safe community source may help during shortages, but it cannot establish that the household taps themselves deliver safe water regularly. Both deficiencies therefore require separate corrective measures.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>In the Himalayan foothills around the Corbett landscape, several streams disappear beneath the surface and reappear farther south. Which one of the following best explains this phenomenon?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>Finer foothill sediments facilitate infiltration, while coarser deposits farther south restrict groundwater movement.</p>",
+"b": "<p>Seasonal fluctuations in river discharge produce temporary underground channels through the erosion of alluvial deposits.</p>",
+"c": "<p>A gradual increase in the permeability of sediments towards the plains causes groundwater to rise towards the surface.</p>",
+"d": "<p>Coarse foothill deposits permit infiltration, while finer sediments farther south favour groundwater emergence.</p>",
+"ans": "d",
+"expl": "<ul>\n<li>The <strong>Bhabar and Terai</strong> form adjoining belts along the Himalayan foothills. The disappearance and subsequent emergence of streams reflect differences in the permeability of their deposits and the depth of the water table.</li>\n<li>As mountain streams reach gentler slopes, their ability to transport large fragments declines. They deposit boulders, pebbles and gravel along the foothills, forming the Bhabar belt.</li>\n<li>Large, interconnected spaces between these fragments allow water to infiltrate rapidly. A small stream may lose its entire visible flow through its bed while water continues moving underground towards the plains.</li>\n<li>Farther south, finer alluvial deposits restrict groundwater movement. Where the water table intersects the land surface, groundwater emerges and feeds streams in the Terai. This also helps explain the marshy conditions characteristic of the belt. A continuous impermeable layer beneath the streambed would impede the initial infiltration required for this sequence. This pattern is particularly evident along the Shivalik foothills.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/bhabar.jpg' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/bhabar.jpg' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>A manufacturing industry reports an increase in the monetary value of its production owing to higher selling prices. Its physical output remains unchanged during the same period. Other things remaining the same, how should this development be reflected in the Index of Industrial Production (IIP)?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>The index should increase in proportion to the rise in the monetary value of production.</p>",
+"b": "<p>The index should increase if the industry reports its production in monetary terms instead of physical units.</p>",
+"c": "<p>The index should increase in proportion to the industry’s weight and the rise in its selling prices.</p>",
+"d": "<p>The index should remain broadly unchanged after accounting for the effect of prices.</p>",
+"ans": "d",
+"expl": "<ul>\n<li>The <strong>Index of Industrial Production</strong> measures changes in the volume of output in mining, manufacturing and electricity. It enables comparison of industrial activity across different periods even when the prices of industrial products change.</li>\n<li>The value of production depends on both the quantity produced and the price per unit. A factory producing the same number of identical machines can report a higher production value simply because each machine commands a higher price.</li>\n<li>When production is reported in physical units, the unchanged number of machines directly indicates unchanged output. Where production is reported in monetary terms, statisticians use an appropriate price index to remove the effect of price changes. This process is called <strong>deflation</strong>.</li>\n<li>An industry’s weight determines how strongly changes in its output influence the aggregate index. With output unchanged across industries, a higher selling price alone contributes nothing to industrial volume growth. The overall index should therefore remain unchanged.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Parliament enacts a law regulating driving licences. Subsequently, a State Legislature passes a conflicting provision on the same subject. The State Bill is reserved for the President’s consideration and receives presidential assent in respect of the inconsistency. Which one of the following correctly describes the constitutional position?</p>",
+"parts": [],
+"prompt": "",
+"a": "<p>The State law may prevail within that State, subject to subsequent parliamentary legislation.</p>",
+"b": "<p>The parliamentary law continues to prevail since presidential assent permits State legislation only on matters unaddressed by Parliament.</p>",
+"c": "<p>The State law prevails within that State only if Parliament subsequently approves the conflicting provision.</p>",
+"d": "<p>The State law prevails within that State and its subsequent modification by Parliament requires the State Legislature’s consent.</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Entry 35 of the Concurrent List</strong> covers mechanically propelled vehicles. Both Parliament and State Legislatures can therefore enact laws regulating driving licences, subject to the constitutional provisions governing conflicts between their laws.</li>\n<li><strong>Article 254(1)</strong> lays down the usual rule. Where a State provision conflicts irreconcilably with a valid parliamentary law on a concurrent subject, the parliamentary law prevails. The State law becomes void to the extent of the inconsistency.</li>\n<li><strong>Article 254(2)</strong> creates an exception. When the State Bill is reserved for the President’s consideration and receives assent in respect of the conflict, the State provision prevails over the earlier parliamentary provision within that State.</li>\n<li>The earlier parliamentary law continues to operate elsewhere. Parliament also retains the power to legislate again on the same matter. It may add to, amend, vary or repeal the State law without obtaining the State Legislature’s consent. Presidential assent thus gives the State provision limited priority.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the Gaganyaan programme, consider the following statements:</p>",
+"parts": [
+"<p>Statement I: The Crew Module requires thermal protection during its return through the Earth’s atmosphere.</p>",
+"<p>Statement II: Rapid compression of atmospheric gases ahead of the returning spacecraft produces intense heating.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement I and Statement II are correct and Statement II explains Statement I.</p>",
+"b": "<p>Both Statement I and Statement II are correct but Statement II does not explain Statement I.</p>",
+"c": "<p>Statement I is correct but Statement II is incorrect.</p>",
+"d": "<p>Statement I is incorrect but Statement II is correct.</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement I is correct.</strong> Gaganyaan’s Crew Module must protect its occupants and equipment during atmospheric re-entry. Its thermal protection system limits the heat reaching the underlying structure and the pressurised cabin.</li>\n<li><strong>Statement II is correct.</strong> The returning capsule travels through the atmosphere at hypersonic speed. Air ahead of its blunt surface cannot move aside smoothly, and a strong shock wave forms ahead of the capsule.</li>\n<li>As air crosses this shock wave, it slows abruptly relative to the capsule and undergoes rapid compression. Much of the energy associated with its directed motion becomes internal energy, raising the temperature of the gas.</li>\n<li>The hot gas transfers energy to the exposed surface of the Crew Module. A heat shield limits how much of this energy reaches the interior. <strong>Statement II therefore explains Statement I</strong> because thermal protection is essential during the atmospheric return of the Crew Module. Parachutes slow the capsule later during its descent.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/gagayana.png' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/gagayana.png' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>Match the following traditional water management systems with their principal functions:</p>\n<table>\n<thead>\n<tr>\n<th>List I (System)</th>\n<th>List II (Function)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>A. Khadin</td>\n<td>1. Collecting groundwater through horizontal tunnels</td>\n</tr>\n<tr>\n<td>B. Surangam</td>\n<td>2. Utilising flowing water for mechanical operations</td>\n</tr>\n<tr>\n<td>C. Gharat</td>\n<td>3. Conserving runoff as soil moisture for cultivation</td>\n</tr>\n<tr>\n<td>D. Naula</td>\n<td>4. Collecting water emerging from natural springs</td>\n</tr>\n</tbody>\n</table>",
+"parts": [],
+"prompt": "<p>Select the correct answer using the code given below:</p>",
+"a": "<p>A–3, B–4, C–2, D–1</p>",
+"b": "<p>A–3, B–1, C–2, D–4</p>",
+"c": "<p>A–4, B–1, C–3, D–2</p>",
+"d": "<p>A–1, B–3, C–4, D–2</p>",
+"ans": "b",
+"expl": "<ul>\n<li><strong>A matches 3.</strong> A khadin is a traditional farming system of western Rajasthan. An earthen embankment holds runoff from a rocky catchment over adjoining farmland. After the water recedes, farmers sow crops using moisture retained in the soil.</li>\n<li><strong>B matches 1.</strong> A surangam is a gently sloping tunnel dug into a hillside, often in the lateritic terrain of northern Kerala. Groundwater seeps into the tunnel and flows towards its opening under gravity.</li>\n<li><strong>C matches 2.</strong> A gharat is a traditional Himalayan watermill. A channel directs flowing water onto a wheel. The rotating shaft drives a millstone that grinds grain into flour.</li>\n<li><strong>D matches 4.</strong> A naula is a traditional water collection structure found in Uttarakhand. A stone chamber encloses a point where groundwater naturally emerges or seeps out. The chamber protects the source and allows water to accumulate for domestic use. Naulas and surangams therefore tap groundwater in different ways.</li>\n</ul>\n<p><a href='https://www.insightsonindia.com/wp-content/uploads/2026/12/traditional-water.jpg' target='_blank' rel='noopener'><img src='https://www.insightsonindia.com/wp-content/uploads/2026/12/traditional-water.jpg' alt='' loading='lazy'></a></p>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the composition of State Legislative Councils, consider the following statements:</p>",
+"parts": [
+"<p>Members elected by local authorities and Legislative Assembly members constitute approximately equal proportions.</p>",
+"<p>Graduates’ and teachers’ constituencies together account for approximately one-sixth of the Council’s membership.</p>",
+"<p>Members elected by graduates and teachers are chosen through the first-past-the-post electoral system.</p>"
+],
+"prompt": "<p>Which of the statements given above is/are incorrect?</p>",
+"a": "<p>3 only</p>",
+"b": "<p>1 and 2 only</p>",
+"c": "<p>2 and 3 only</p>",
+"d": "<p>1 and 3 only</p>",
+"ans": "a",
+"expl": "<ul>\n<li><strong>Statement 1 is correct.</strong> Under Article 171, members of specified local authorities elect approximately one third of a State Legislative Council. Members of the Legislative Assembly elect another third from among persons who do not belong to that Assembly.</li>\n<li><strong>Statement 2 is correct.</strong> Graduates elect approximately one twelfth of the Council’s members, while teachers elect another twelfth. Together, these two electorates therefore account for approximately one sixth of the total membership.</li>\n<li><strong>Statement 3 is incorrect.</strong> Article 171(4) prescribes proportional representation by means of the single transferable vote for all four elected categories. Voters indicate preferences among candidates, and votes may be transferred according to later preferences under the counting rules.</li>\n<li>The Governor nominates the remaining members. They must possess special knowledge or practical experience in literature, science, art, the cooperative movement or social service. The elected categories together account for approximately five sixths of the membership of a Legislative Council.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to wildlife corridors in the Terai Arc Landscape, consider the following statements:</p>",
+"parts": [
+"<p>Statement I: Maintaining wildlife corridors can reduce the long-term extinction risk of isolated tiger populations.</p>",
+"<p>Statement II: Dispersing tigers can introduce new genetic material into populations occupying neighbouring forest patches through successful breeding.</p>",
+"<p>Statement III: Territorial exclusion among adult tigers is generally stronger between individuals of opposite sexes than between individuals of the same sex.</p>"
+],
+"prompt": "<p>Which one of the following is correct in respect of the above statements?</p>",
+"a": "<p>Both Statement II and Statement III are correct and both of them explain Statement I.</p>",
+"b": "<p>Both Statement II and Statement III are correct but only one of them explains Statement I.</p>",
+"c": "<p>Only one of the Statements II and III is correct and that explains Statement I.</p>",
+"d": "<p>Neither Statement II nor Statement III is correct.</p>",
+"ans": "c",
+"expl": "<ul>\n<li><strong>Statement I is correct.</strong> Wildlife corridors connect areas of suitable habitat separated by farms, roads or settlements. They allow dispersing tigers to reach other forest patches, helping small populations persist when local numbers decline.</li>\n<li><strong>Statement II is correct and explains Statement I.</strong> When a tiger moves into another population and breeds successfully, it introduces genetic material from its original population. Such gene flow can reduce inbreeding and help maintain genetic diversity.</li>\n<li><strong>Statement III is incorrect.</strong> The territory of an adult male tiger may overlap the territories of several females. Territorial exclusion is generally stronger between adults of the same sex, particularly between competing males.</li>\n<li>The distinction matters because a tiger may move through a corridor without establishing a territory or breeding. Evidence of movement confirms that animals use the route. Establishing genetic exchange requires evidence that migrants have contributed offspring to the receiving population. Corridors create opportunities for such exchange.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+},
+{
+"q": "<p>With reference to the Sagarmala 2.0 programme, consider the following statements:</p>",
+"parts": [
+"<p>Financial assistance under the scheme is linked to institutional reforms undertaken by participating States.</p>",
+"<p>Island development projects in the Andaman and Nicobar Islands and Lakshadweep are subject to the same ceiling on Central financial assistance as port modernisation projects on the mainland.</p>",
+"<p>Eligible projects are selected through a competitive challenge mode rather than automatic State allocations.</p>"
+],
+"prompt": "<p>How many of the above statements are correct?</p>",
+"a": "<p>Only one</p>",
+"b": "<p>Only two</p>",
+"c": "<p>All three</p>",
+"d": "<p>None</p>",
+"ans": "b",
+"expl": "<ul>\n<li>The <strong>Ministry of Ports, Shipping and Waterways</strong> administers Sagarmala 2.0 to promote port modernisation, improve connectivity and support the development of coastal and island infrastructure.</li>\n<li><strong>Statement 1 is correct.</strong> The Ministry identifies the reforms that participating States and Union Territories must undertake. A Memorandum of Understanding with each participating government specifies the required reforms and other conditions for receiving financial assistance.</li>\n<li><strong>Statement 2 is incorrect.</strong> Central assistance ordinarily covers up to <strong>50% of the total project cost</strong>. Island development projects in the Andaman and Nicobar Islands and Lakshadweep may receive up to <strong>100% central assistance</strong>. This higher ceiling allows the Centre to meet the entire cost of an eligible project without making full funding compulsory.</li>\n<li><strong>Statement 3 is correct.</strong> The scheme uses a <strong>competitive challenge mode</strong> to select projects for funding. Participating governments must submit proposals for consideration. Meeting the reform conditions alone does not guarantee selection of a project.</li>\n</ul>",
+"pos": 2.0,
+"neg": 0.66
+}
+]
+}
