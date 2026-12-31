@@ -1,9 +1,9 @@
 {
-"updated_ist": "30 Dec 2026, 11:59 PM IST",
-"updated_iso": "2026-12-30T23:59:10+05:30",
-"day": "2026-12-30",
+"updated_ist": "31 Dec 2026, 4:29 PM IST",
+"updated_iso": "2026-12-31T16:29:40+05:30",
+"day": "2026-12-31",
 "overall": "warn",
-"sources_ok": 11,
+"sources_ok": 12,
 "sources_total": 14,
 "sources": [
 {
@@ -11,12 +11,12 @@
 "name": "PIB",
 "state": "OK",
 "ok": true,
-"fetched": 136,
-"new": 100,
+"fetched": 18,
+"new": 18,
 "errors": [],
-"note": "136 releases (56 without publish time)",
-"ms": 13819,
-"last_ok_ist": "30 Dec 2026, 11:59 PM IST",
+"note": "18 releases",
+"ms": 3619,
+"last_ok_ist": "31 Dec 2026, 4:29 PM IST",
 "kind": "official"
 },
 {
@@ -24,12 +24,12 @@
 "name": "The Hindu",
 "state": "OK",
 "ok": true,
-"fetched": 236,
-"new": 74,
+"fetched": 229,
+"new": 102,
 "errors": [],
 "note": "4/4 feeds OK",
-"ms": 260,
-"last_ok_ist": "30 Dec 2026, 11:59 PM IST",
+"ms": 501,
+"last_ok_ist": "31 Dec 2026, 4:29 PM IST",
 "kind": "news"
 },
 {
@@ -38,11 +38,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 1200,
-"new": 84,
+"new": 37,
 "errors": [],
 "note": "6/6 feeds OK",
-"ms": 7255,
-"last_ok_ist": "30 Dec 2026, 11:59 PM IST",
+"ms": 5291,
+"last_ok_ist": "31 Dec 2026, 4:29 PM IST",
 "kind": "news"
 },
 {
@@ -54,8 +54,8 @@
 "new": 0,
 "errors": [],
 "note": "20 articles",
-"ms": 1224,
-"last_ok_ist": "30 Dec 2026, 11:59 PM IST",
+"ms": 1474,
+"last_ok_ist": "31 Dec 2026, 4:29 PM IST",
 "kind": "analysis"
 },
 {
@@ -69,7 +69,7 @@
 "ValueError: feed had no usable items [downtoearth.org.in/feed]"
 ],
 "note": "",
-"ms": 125,
+"ms": 195,
 "last_ok_ist": "30 Dec 2026, 4:18 PM IST",
 "kind": "news"
 },
@@ -79,11 +79,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 20,
-"new": 0,
+"new": 2,
 "errors": [],
 "note": "",
-"ms": 102,
-"last_ok_ist": "30 Dec 2026, 11:59 PM IST",
+"ms": 107,
+"last_ok_ist": "31 Dec 2026, 4:29 PM IST",
 "kind": "news"
 },
 {
@@ -97,7 +97,7 @@
 "HTTPError: HTTP Error 403: Forbidden [business-standard.com/economy-policy-10201.rss]"
 ],
 "note": "",
-"ms": 5018,
+"ms": 4698,
 "last_ok_ist": "29 Dec 2026, 5:45 AM IST",
 "kind": "news"
 },
@@ -107,11 +107,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 35,
-"new": 0,
+"new": 5,
 "errors": [],
 "note": "",
-"ms": 40,
-"last_ok_ist": "30 Dec 2026, 11:59 PM IST",
+"ms": 307,
+"last_ok_ist": "31 Dec 2026, 4:29 PM IST",
 "kind": "news"
 },
 {
@@ -120,11 +120,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 10,
-"new": 0,
+"new": 7,
 "errors": [],
 "note": "",
-"ms": 90,
-"last_ok_ist": "30 Dec 2026, 11:59 PM IST",
+"ms": 211,
+"last_ok_ist": "31 Dec 2026, 4:29 PM IST",
 "kind": "official"
 },
 {
@@ -136,8 +136,8 @@
 "new": 0,
 "errors": [],
 "note": "30 releases",
-"ms": 8793,
-"last_ok_ist": "30 Dec 2026, 11:59 PM IST",
+"ms": 9995,
+"last_ok_ist": "31 Dec 2026, 4:29 PM IST",
 "kind": "official"
 },
 {
@@ -149,23 +149,21 @@
 "new": 0,
 "errors": [],
 "note": "25 press releases",
-"ms": 273,
-"last_ok_ist": "30 Dec 2026, 11:59 PM IST",
+"ms": 300,
+"last_ok_ist": "31 Dec 2026, 4:29 PM IST",
 "kind": "official"
 },
 {
 "id": "insightsias",
 "name": "InsightsIAS",
-"state": "FAILED",
-"ok": false,
-"fetched": 0,
-"new": 0,
-"errors": [
-"ParseError: mismatched tag: line 93, column 2 [insightsonindia.com/feed]"
-],
+"state": "OK",
+"ok": true,
+"fetched": 5,
+"new": 5,
+"errors": [],
 "note": "",
-"ms": 244,
-"last_ok_ist": "30 Dec 2026, 4:18 PM IST",
+"ms": 840,
+"last_ok_ist": "31 Dec 2026, 4:29 PM IST",
 "kind": "prep"
 },
 {
@@ -177,8 +175,8 @@
 "new": 10,
 "errors": [],
 "note": "",
-"ms": 1645,
-"last_ok_ist": "30 Dec 2026, 11:59 PM IST",
+"ms": 2154,
+"last_ok_ist": "31 Dec 2026, 4:29 PM IST",
 "kind": "prep"
 },
 {
@@ -190,17 +188,17 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 1569,
-"last_ok_ist": "30 Dec 2026, 11:59 PM IST",
+"ms": 90,
+"last_ok_ist": "31 Dec 2026, 4:29 PM IST",
 "kind": "prep"
 }
 ],
 "pib": {
 "enabled": true,
 "today": true,
-"day": "2026-12-30",
-"count": 136,
-"last_ok_ist": "30 Dec 2026, 11:59 PM IST"
+"day": "2026-12-31",
+"count": 18,
+"last_ok_ist": "31 Dec 2026, 4:29 PM IST"
 },
 "llm": {
 "enabled": true,
@@ -215,5 +213,5 @@
 "mode": "fallback",
 "stories_today": 0
 },
-"wire_items_today": 598
+"wire_items_today": 186
 }
