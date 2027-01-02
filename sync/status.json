@@ -1,24 +1,22 @@
 {
-"updated_ist": "02 Jan 2027, 12:23 AM IST",
-"updated_iso": "2027-01-02T00:23:23+05:30",
+"updated_ist": "02 Jan 2027, 3:57 PM IST",
+"updated_iso": "2027-01-02T15:57:31+05:30",
 "day": "2027-01-02",
 "overall": "warn",
-"sources_ok": 9,
+"sources_ok": 12,
 "sources_total": 14,
 "sources": [
 {
 "id": "pib",
 "name": "PIB",
-"state": "FAILED",
-"ok": false,
-"fetched": 0,
-"new": 0,
-"errors": [
-"PIB page had no press releases"
-],
-"note": "PIB fetch failed",
-"ms": 5535,
-"last_ok_ist": "01 Jan 2027, 4:39 PM IST",
+"state": "OK",
+"ok": true,
+"fetched": 18,
+"new": 18,
+"errors": [],
+"note": "18 releases",
+"ms": 4882,
+"last_ok_ist": "02 Jan 2027, 3:57 PM IST",
 "kind": "official"
 },
 {
@@ -26,25 +24,30 @@
 "name": "The Hindu",
 "state": "OK",
 "ok": true,
-"fetched": 233,
-"new": 67,
+"fetched": 234,
+"new": 89,
 "errors": [],
 "note": "4/4 feeds OK",
-"ms": 585,
-"last_ok_ist": "02 Jan 2027, 12:23 AM IST",
+"ms": 969,
+"last_ok_ist": "02 Jan 2027, 3:57 PM IST",
 "kind": "news"
 },
 {
 "id": "indian-express",
 "name": "Indian Express",
-"state": "OK",
+"state": "PARTIAL",
 "ok": true,
-"fetched": 1200,
-"new": 19,
-"errors": [],
-"note": "6/6 feeds OK",
-"ms": 5282,
-"last_ok_ist": "02 Jan 2027, 12:23 AM IST",
+"fetched": 100,
+"new": 71,
+"errors": [
+"HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]",
+"HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]",
+"HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]",
+"HTTPError: HTTP Error 403: Forbidden [indianexpress.com/feed]"
+],
+"note": "1/7 fallback feed(s) OK - main feed blocked",
+"ms": 28588,
+"last_ok_ist": "02 Jan 2027, 3:57 PM IST",
 "kind": "news"
 },
 {
@@ -56,23 +59,21 @@
 "new": 0,
 "errors": [],
 "note": "20 articles",
-"ms": 1565,
-"last_ok_ist": "02 Jan 2027, 12:23 AM IST",
+"ms": 1664,
+"last_ok_ist": "02 Jan 2027, 3:57 PM IST",
 "kind": "analysis"
 },
 {
 "id": "down-to-earth",
 "name": "Down To Earth",
-"state": "FAILED",
-"ok": false,
-"fetched": 0,
-"new": 0,
-"errors": [
-"ValueError: feed had no usable items [downtoearth.org.in/feed]"
-],
+"state": "OK",
+"ok": true,
+"fetched": 2,
+"new": 2,
+"errors": [],
 "note": "",
-"ms": 275,
-"last_ok_ist": "01 Jan 2027, 4:39 PM IST",
+"ms": 354,
+"last_ok_ist": "02 Jan 2027, 3:57 PM IST",
 "kind": "news"
 },
 {
@@ -84,8 +85,8 @@
 "new": 0,
 "errors": [],
 "note": "",
-"ms": 174,
-"last_ok_ist": "02 Jan 2027, 12:23 AM IST",
+"ms": 193,
+"last_ok_ist": "02 Jan 2027, 3:57 PM IST",
 "kind": "news"
 },
 {
@@ -99,7 +100,7 @@
 "HTTPError: HTTP Error 403: Forbidden [business-standard.com/economy-policy-10201.rss]"
 ],
 "note": "",
-"ms": 4836,
+"ms": 4824,
 "last_ok_ist": "29 Dec 2026, 5:45 AM IST",
 "kind": "news"
 },
@@ -109,11 +110,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 35,
-"new": 2,
+"new": 0,
 "errors": [],
 "note": "",
-"ms": 234,
-"last_ok_ist": "02 Jan 2027, 12:23 AM IST",
+"ms": 172,
+"last_ok_ist": "02 Jan 2027, 3:57 PM IST",
 "kind": "news"
 },
 {
@@ -127,21 +128,23 @@
 "ParseError: not well-formed (invalid token): line 1, column 54 [rbi.org.in/pressreleases_rss.xml]"
 ],
 "note": "",
-"ms": 3489,
+"ms": 4365,
 "last_ok_ist": "01 Jan 2027, 12:18 AM IST",
 "kind": "official"
 },
 {
 "id": "mea",
 "name": "MEA",
-"state": "OK",
+"state": "PARTIAL",
 "ok": true,
-"fetched": 30,
-"new": 2,
-"errors": [],
-"note": "30 releases",
-"ms": 9649,
-"last_ok_ist": "02 Jan 2027, 12:23 AM IST",
+"fetched": 100,
+"new": 26,
+"errors": [
+"HTTPError: HTTP Error 403: Forbidden"
+],
+"note": "1/1 fallback feed(s) OK - main feed blocked",
+"ms": 6002,
+"last_ok_ist": "02 Jan 2027, 3:57 PM IST",
 "kind": "official"
 },
 {
@@ -150,26 +153,24 @@
 "state": "OK",
 "ok": true,
 "fetched": 25,
-"new": 0,
+"new": 1,
 "errors": [],
 "note": "25 press releases",
-"ms": 662,
-"last_ok_ist": "02 Jan 2027, 12:23 AM IST",
+"ms": 248,
+"last_ok_ist": "02 Jan 2027, 3:57 PM IST",
 "kind": "official"
 },
 {
 "id": "insightsias",
 "name": "InsightsIAS",
-"state": "FAILED",
-"ok": false,
-"fetched": 0,
-"new": 0,
-"errors": [
-"ParseError: mismatched tag: line 93, column 2 [insightsonindia.com/feed]"
-],
+"state": "OK",
+"ok": true,
+"fetched": 5,
+"new": 5,
+"errors": [],
 "note": "",
-"ms": 1149,
-"last_ok_ist": "01 Jan 2027, 12:18 AM IST",
+"ms": 733,
+"last_ok_ist": "02 Jan 2027, 3:57 PM IST",
 "kind": "prep"
 },
 {
@@ -178,11 +179,11 @@
 "state": "OK",
 "ok": true,
 "fetched": 10,
-"new": 0,
+"new": 4,
 "errors": [],
 "note": "",
-"ms": 2087,
-"last_ok_ist": "02 Jan 2027, 12:23 AM IST",
+"ms": 1981,
+"last_ok_ist": "02 Jan 2027, 3:57 PM IST",
 "kind": "prep"
 },
 {
@@ -191,20 +192,20 @@
 "state": "OK",
 "ok": true,
 "fetched": 10,
-"new": 0,
+"new": 1,
 "errors": [],
 "note": "",
-"ms": 141,
-"last_ok_ist": "02 Jan 2027, 12:23 AM IST",
+"ms": 1562,
+"last_ok_ist": "02 Jan 2027, 3:57 PM IST",
 "kind": "prep"
 }
 ],
 "pib": {
 "enabled": true,
-"today": false,
-"day": "2027-01-01",
-"count": 10,
-"last_ok_ist": "01 Jan 2027, 4:39 PM IST"
+"today": true,
+"day": "2027-01-02",
+"count": 18,
+"last_ok_ist": "02 Jan 2027, 3:57 PM IST"
 },
 "llm": {
 "enabled": true,
@@ -219,5 +220,5 @@
 "mode": "fallback",
 "stories_today": 0
 },
-"wire_items_today": 90
+"wire_items_today": 307
 }
